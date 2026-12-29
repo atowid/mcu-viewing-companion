@@ -1,0 +1,1031 @@
+[
+  {
+    "id": "wandavision-s1",
+    "releaseIndex": 24,
+    "movieNumber": null,
+    "tvSeason": "Season 1",
+    "title": "WandaVision",
+    "type": "tv",
+    "phase": 4,
+    "releaseDate": "2021-01-15",
+    "releaseDateDisplay": "Jan 15 – Mar 5, 2021",
+    "chronologicalPlacement": "November 2023 (3 weeks post-Endgame)",
+    "chronologicalOrder": 23,
+    "tier": "essential",
+    "runtimeOrEpisodes": "9 episodes",
+    "keyCast": [
+      { "actor": "Elizabeth Olsen", "character": "Wanda Maximoff / Scarlet Witch" },
+      { "actor": "Paul Bettany", "character": "Vision / White Vision" },
+      { "actor": "Kathryn Hahn", "character": "Agatha Harkness" },
+      { "actor": "Teyonah Parris", "character": "Monica Rambeau" },
+      { "actor": "Randall Park", "character": "Agent Jimmy Woo" },
+      { "actor": "Kat Dennings", "character": "Dr. Darcy Lewis" }
+    ],
+    "preWatchRefresher": [
+      "Remember Wanda lost her brother Pietro in Age of Ultron (#11) and watched Vision die twice in Infinity War (#19)—and while The Blip returned Wanda in Endgame (#22), Vision stayed dead.",
+      "Recall young Monica Rambeau from Captain Marvel (#21), FBI agent Jimmy Woo from Ant-Man and the Wasp (#20), and astrophysicist Darcy Lewis from Thor (#4, #8).",
+      "Season finale (Episode 9) has both a mid-credits scene and a post-credits scene."
+    ],
+    "skipTvRecap": "Consumed by grief weeks after Endgame, Wanda Maximoff unconsciously casts a reality-warping sitcom \"Hex\" over Westview, New Jersey, recreating Vision and twin sons Billy and Tommy. S.W.O.R.D. sends in Monica Rambeau (who gains light-absorbing powers crossing the barrier), alongside Jimmy Woo and Darcy Lewis. Witch Agatha Harkness exposes Wanda's chaos magic as the Scarlet Witch. Wanda defeats Agatha, reluctantly dissolves the Hex (sacrificing her imagined Vision and sons), frees S.W.O.R.D.'s rebuilt White Vision (with restored memories), and claims the Darkhold spellbook.",
+    "creditsAlert": "Finale (Ep 9): 1 Mid-Credits Scene, 1 Post-Credits Scene — Stay to the very end.",
+    "afterWatchDebrief": {
+      "headlineTakeaways": [
+        "Grieving Vision just weeks after Endgame, Wanda Maximoff accidentally wraps Westview, New Jersey inside \"The Hex,\" trapping residents in decades-spanning sitcom illusions alongside a recreated Vision and twin sons Billy and Tommy.",
+        "S.W.O.R.D. investigates from outside; Monica Rambeau pushes through the energy barrier twice and develops electromagnetic light-based powers, aided by Jimmy Woo and Darcy Lewis.",
+        "Neighbor \"Agnes\" reveals herself as centuries-old witch Agatha Harkness, forcing Wanda to confront her trauma and awaken her true myth—the Scarlet Witch, wielder of Chaos Magic.",
+        "S.W.O.R.D. activates a rebuilt White Vision; Westview's Vision restores his memories before White Vision flies away, and Wanda takes down the Hex—saying goodbye to her constructed family.",
+        "Leaving Westview in disgrace, Wanda hides in a remote cabin holding the Darkhold, an ancient book of forbidden magic."
+      ],
+      "callbacksToPrevious": [
+        {
+          "fromEntryId": "avengers-infinity-war",
+          "connectionText": "Wanda's unbearable grief directly stems from being forced to destroy Vision's Mind Stone before Thanos rewound time and killed him again."
+        },
+        {
+          "fromEntryId": "avengers-endgame",
+          "connectionText": "Takes place just three weeks after Smart Hulk's Blip restored Wanda."
+        },
+        {
+          "fromEntryId": "captain-marvel",
+          "connectionText": "Introduces the grown-up Monica Rambeau, coping with her mother Maria's death during the five-year Blip."
+        },
+        {
+          "fromEntryId": "ant-man-and-the-wasp",
+          "connectionText": "Brings back FBI agent Jimmy Woo alongside Darcy Lewis from Thor (#4, #8)."
+        }
+      ],
+      "newConceptsIntroduced": [
+        {
+          "term": "The Scarlet Witch & Chaos Magic",
+          "explanation": "A mythic magic user capable of spontaneous reality creation, surpassing even the legends of Kamar-Taj."
+        },
+        {
+          "term": "The Darkhold",
+          "explanation": "The ancient Book of the Damned taken by Wanda from Agatha Harkness."
+        },
+        {
+          "term": "S.W.O.R.D.",
+          "explanation": "Sentient Weapon Observation and Response Division—an intelligence agency founded by Maria Rambeau."
+        },
+        {
+          "term": "White Vision",
+          "explanation": "The reassembled physical body of the original Vision, unlocked with his memories and now flying free somewhere on Earth."
+        }
+      ],
+      "creditsBreakdown": [
+        {
+          "index": 1,
+          "timing": "mid-credits",
+          "label": "Episode 9 Mid-Credits Scene",
+          "summary": "A disguised agent takes Monica Rambeau into an empty Westview theater, shifts into a Skrull, and tells her an old friend of her mother's wants to see her—pointing up toward space.",
+          "significance": "Connects Monica's new powers straight to Nick Fury's orbital operation."
+        },
+        {
+          "index": 2,
+          "timing": "post-credits",
+          "label": "Episode 9 Post-Credits Scene",
+          "summary": "Inside a serene mountain cabin, Wanda calmly makes tea while her astral form studies the Darkhold—suddenly hearing the distant voices of her twin sons, Billy and Tommy, crying for help.",
+          "significance": "Shows Wanda immersing herself in forbidden magic and believing her sons may still exist somewhere."
+        }
+      ],
+      "openQuestionsAtThisPoint": [
+        "How dangerous will the Darkhold prove as Wanda reads deeper into it?",
+        "Where did the restored White Vision fly off to?",
+        "What does Nick Fury need with Monica Rambeau in space?"
+      ]
+    }
+  },
+  {
+    "id": "falcon-winter-soldier-s1",
+    "releaseIndex": 25,
+    "movieNumber": null,
+    "tvSeason": "Season 1",
+    "title": "The Falcon and the Winter Soldier",
+    "type": "tv",
+    "phase": 4,
+    "releaseDate": "2021-03-19",
+    "releaseDateDisplay": "Mar 19 – Apr 23, 2021",
+    "chronologicalPlacement": "Spring 2024 (6 months post-Endgame)",
+    "chronologicalOrder": 24,
+    "tier": "essential",
+    "runtimeOrEpisodes": "6 episodes",
+    "keyCast": [
+      { "actor": "Anthony Mackie", "character": "Sam Wilson / Captain America" },
+      { "actor": "Sebastian Stan", "character": "Bucky Barnes" },
+      { "actor": "Wyatt Russell", "character": "John Walker / U.S. Agent" },
+      { "actor": "Erin Kellyman", "character": "Karli Morgenthau" },
+      { "actor": "Danny Ramirez", "character": "Joaquin Torres" },
+      { "actor": "Carl Lumbly", "character": "Isaiah Bradley" },
+      { "actor": "Daniel Brühl", "character": "Helmut Zemo" },
+      { "actor": "Emily VanCamp", "character": "Sharon Carter" },
+      { "actor": "Julia Louis-Dreyfus", "character": "Valentina Allegra de Fontaine" }
+    ],
+    "preWatchRefresher": [
+      "Remember Avengers: Endgame (#22) ended with elderly Steve Rogers passing his shield to Sam Wilson.",
+      "Recall Bucky Barnes was cured of HYDRA's brainwashing in Wakanda (#18), Helmut Zemo was imprisoned in Civil War (#13), and Sharon Carter has been on the run since helping Steve (#13).",
+      "Season finale (Episode 6) has one mid-credits scene."
+    ],
+    "skipTvRecap": "Six months after Endgame, Sam Wilson initially donates Steve's shield to the Smithsonian, only for the U.S. government to name decorated soldier John Walker the new Captain America. Teaming reluctantly with Bucky Barnes, Sam confronts anti-border Flag Smashers (powered by recreated Super Soldier Serum), frees Helmut Zemo temporarily for leads, meets forgotten Korean War Black super-soldier Isaiah Bradley, and witnesses Walker publicly murder a surrendered Flag Smasher. Reclaiming the shield, Sam accepts the mantle of Captain America, honors Isaiah Bradley, and leaves his Falcon wings with Air Force ally Joaquin Torres. Meanwhile, mysterious operative Valentina Allegra de Fontaine recruits the disgraced Walker as \"U.S. Agent.\"",
+    "creditsAlert": "Finale (Ep 6): 1 Mid-Credits Scene — No post-credits scene.",
+    "afterWatchDebrief": {
+      "headlineTakeaways": [
+        "Feeling unworthy of Steve's legacy, Sam surrenders the shield—only for the government to install John Walker as a replacement Captain America, forcing Sam and Bucky back into action together.",
+        "The duo uncovers the Flag Smashers (led by Karli Morgenthau) using stolen Super Soldier Serum, encounters forgotten Korean War veteran Isaiah Bradley, and crosses paths with Helmut Zemo (reclaimed by Wakanda's Dora Milaje) and exiled Sharon Carter (secretly the Power Broker).",
+        "After taking the serum himself and publicly executing a Flag Smasher in grief over his partner Lemar, John Walker is stripped of the title; Valentina Allegra de Fontaine recruits him as \"U.S. Agent.\"",
+        "Sam reclaims the shield, steps up publicly in a Wakandan-crafted suit as Captain America, ensures Isaiah Bradley is honored at the Smithsonian, and tells Joaquin Torres to keep the damaged Falcon wings.",
+        "Bucky finally begins making amends with people hurt during his years as the Winter Soldier."
+      ],
+      "callbacksToPrevious": [
+        {
+          "fromEntryId": "avengers-endgame",
+          "connectionText": "Explores the weight of Steve Rogers handing the shield to Sam Wilson and the global border crises following The Blip."
+        },
+        {
+          "fromEntryId": "captain-america-civil-war",
+          "connectionText": "Brings back Helmut Zemo and Sharon Carter and shows the consequences of Sharon helping Steve."
+        },
+        {
+          "fromEntryId": "black-panther",
+          "connectionText": "Features Ayo and the Dora Milaje retrieving Zemo for murdering King T'Chaka, and Shuri crafting Sam's new suit."
+        }
+      ],
+      "newConceptsIntroduced": [
+        {
+          "term": "Sam Wilson as Captain America",
+          "explanation": "Sam officially embraces Steve Rogers's mantle and shield, choosing to defend people without taking Super Soldier Serum."
+        },
+        {
+          "term": "Isaiah Bradley",
+          "explanation": "A Korean War super soldier secretly imprisoned and experimented on by the U.S. government for 30 years."
+        },
+        {
+          "term": "U.S. Agent & Valentina Allegra de Fontaine",
+          "explanation": "The mysterious recruiter Valentina gives disgraced soldier John Walker a black suit and the codename U.S. Agent."
+        },
+        {
+          "term": "Joaquin Torres",
+          "explanation": "A sharp Air Force lieutenant who assists Sam and inherits his old Falcon wings."
+        }
+      ],
+      "creditsBreakdown": [
+        {
+          "index": 1,
+          "timing": "mid-credits",
+          "label": "Episode 6 Mid-Credits Scene",
+          "summary": "After receiving a full U.S. pardon and returning to her old intelligence post, Sharon Carter steps outside and places a phone call offering buyers access to classified government secrets, prototypes, and weapons.",
+          "significance": "Reveals the Power Broker now sits directly inside U.S. intelligence with a full pardon."
+        }
+      ],
+      "openQuestionsAtThisPoint": [
+        "Who is Valentina Allegra de Fontaine, and what kind of team is she assembling?",
+        "What does Sharon Carter plan to sell from inside U.S. intelligence?",
+        "How will the world accept Sam Wilson as the new Captain America?"
+      ]
+    }
+  },
+  {
+    "id": "loki-s1",
+    "releaseIndex": 26,
+    "movieNumber": null,
+    "tvSeason": "Season 1",
+    "title": "Loki",
+    "type": "tv",
+    "phase": 4,
+    "releaseDate": "2021-06-09",
+    "releaseDateDisplay": "Jun 9 – Jul 14, 2021",
+    "chronologicalPlacement": "Outside Time (branches from 2012 New York)",
+    "chronologicalOrder": 25,
+    "tier": "essential",
+    "runtimeOrEpisodes": "6 episodes",
+    "keyCast": [
+      { "actor": "Tom Hiddleston", "character": "Loki (2012 Variant)" },
+      { "actor": "Owen Wilson", "character": "Mobius M. Mobius" },
+      { "actor": "Sophia Di Martino", "character": "Sylvie" },
+      { "actor": "Gugu Mbatha-Raw", "character": "Ravonna Renslayer" },
+      { "actor": "Wunmi Mosaku", "character": "Hunter B-15" },
+      { "actor": "Jonathan Majors", "character": "He Who Remains" }
+    ],
+    "preWatchRefresher": [
+      "Remember in Avengers: Endgame (#22), the 2012 New York version of Loki picked up the Tesseract and vanished in a flash of blue light.",
+      "Recall that the original main-timeline Loki died at Thanos's hands in Infinity War (#19)—this series follows the 2012 escaped variant.",
+      "Broadcast overlap note: Loki S1 premiered before Black Widow (Jul 9, 2021) and finished 5 days after; it is spoiler-safe in this premiere-order slot."
+    ],
+    "skipTvRecap": "Moments after escaping with the Tesseract in 2012, Loki is arrested by the Time Variance Authority (TVA), an agency policing the \"Sacred Timeline\" by pruning alternate variants. Partnered with analyst Mobius, Loki meets female variant Sylvie, survives pruning in The Void (guarded by storm-beast Alioth), and uncovers the truth: the TVA is run by a lone human called He Who Remains, who warns that his death will unleash dangerous variants of himself and trigger a multiversal war. Sylvie rejects the warning, pushes Loki through a portal, and kills He Who Remains—causing the Sacred Timeline to shatter into infinite branches. Loki returns to a changed TVA where Mobius no longer recognizes him.",
+    "creditsAlert": "Finale (Ep 6): 1 Mid-Credits Card — No post-credits scene.",
+    "afterWatchDebrief": {
+      "headlineTakeaways": [
+        "Right after grabbing the Tesseract in 2012, Loki is arrested by the Time Variance Authority (TVA)—where Infinity Stones are useless paperweights—for creating a rogue branch off the \"Sacred Timeline.\"",
+        "Teaming up with TVA analyst Mobius M. Mobius and Hunter B-15 (who learns TVA workers are brainwashed variants themselves), Loki hunts female Loki variant Sylvie.",
+        "Pruned into The Void at the end of time—a wasteland consumed by the cloud monster Alioth—Loki and Sylvie enchant Alioth to reach the Citadel at the End of Time.",
+        "Inside, He Who Remains explains he ended a chaotic multiversal war between his own variants by isolating a single Sacred Timeline; if killed, countless ruthless variants will emerge.",
+        "Sylvie shoves Loki back to the TVA and executes He Who Remains—instantly fracturing the Sacred Timeline into an uncontrolled branching Multiverse. Loki lands in a TVA where Mobius and B-15 don't recognize him and a giant statue of He Who Remains dominates the hall."
+      ],
+      "callbacksToPrevious": [
+        {
+          "fromEntryId": "avengers-endgame",
+          "connectionText": "Picks up the exact instant 2012 Loki escaped with the Tesseract during the Battle of New York heist."
+        },
+        {
+          "fromEntryId": "avengers-infinity-war",
+          "connectionText": "Shows 2012 Loki witnessing his own main-timeline future—including his death at Thanos's hands—on a TVA reel."
+        },
+        {
+          "fromEntryId": "doctor-strange",
+          "connectionText": "Expands the concept of the Multiverse from mystical dimensions into infinitely branching timelines."
+        }
+      ],
+      "newConceptsIntroduced": [
+        {
+          "term": "Time Variance Authority (TVA)",
+          "explanation": "A bureaucratic agency existing outside normal time that prunes unauthorized timeline branches and variants."
+        },
+        {
+          "term": "Sacred Timeline & The Void",
+          "explanation": "The single curated timeline maintained by He Who Remains, with pruned castoffs dumped into The Void to be devoured by Alioth."
+        },
+        {
+          "term": "He Who Remains",
+          "explanation": "A brilliant, eccentric temporal ruler whose death unleashes an infinite branching Multiverse and warns of worse variants."
+        }
+      ],
+      "creditsBreakdown": [
+        {
+          "index": 1,
+          "timing": "mid-credits",
+          "label": "Episode 6 Mid-Credits Card",
+          "summary": "A red TVA stamp slams onto Loki's case file reading: \"Loki will return in Season 2.\"",
+          "significance": "Confirms the story of the shattered timeline continues."
+        }
+      ],
+      "openQuestionsAtThisPoint": [
+        "Which TVA is Loki trapped in now that Mobius and B-15 don't recognize him?",
+        "How dangerous are the variants He Who Remains warned would emerge?",
+        "How will the sudden shattering of the Sacred Timeline affect the rest of the Multiverse?"
+      ]
+    }
+  },
+  {
+    "id": "black-widow",
+    "releaseIndex": 27,
+    "movieNumber": 24,
+    "tvSeason": null,
+    "title": "Black Widow",
+    "type": "movie",
+    "phase": 4,
+    "releaseDate": "2021-07-09",
+    "chronologicalPlacement": "Spring 2016 (post-credits: Late 2024)",
+    "chronologicalOrder": 27,
+    "tier": "bridge",
+    "runtimeOrEpisodes": "134 min",
+    "keyCast": [
+      { "actor": "Scarlett Johansson", "character": "Natasha Romanoff / Black Widow" },
+      { "actor": "Florence Pugh", "character": "Yelena Belova" },
+      { "actor": "David Harbour", "character": "Alexei Shostakov / Red Guardian" },
+      { "actor": "Rachel Weisz", "character": "Melina Vostokoff" },
+      { "actor": "Ray Winstone", "character": "General Dreykov" },
+      { "actor": "Olga Kurylenko", "character": "Antonia Dreykov / Taskmaster" },
+      { "actor": "O-T Fagbenle", "character": "Rick Mason" },
+      { "actor": "William Hurt", "character": "Secretary Thaddeus Ross" },
+      { "actor": "Julia Louis-Dreyfus", "character": "Valentina Allegra de Fontaine (post-credits)" }
+    ],
+    "preWatchRefresher": [
+      "Remember this film jumps back to spring 2016 right after Captain America: Civil War (#13), when Natasha Romanoff went on the run from Secretary Thaddeus Ross.",
+      "Also recall Natasha's sacrifice on Vormir in Avengers: Endgame (#22) and the mysterious recruiter Valentina Allegra de Fontaine from The Falcon and the Winter Soldier (#25).",
+      "Pay attention to the opening montage and stay after all credits for a major scene."
+    ],
+    "creditsAlert": "Opening Credits Montage + 1 Post-Credits Scene — Stay to the very end.",
+    "afterWatchDebrief": {
+      "headlineTakeaways": [
+        "Hiding after Civil War, Natasha reunites with her childhood undercover Russian \"family\"—sister Yelena Belova, father figure Alexei Shostakov (Red Guardian), and mother figure Melina Vostokoff.",
+        "They discover General Dreykov survived Natasha's old Budapest assassination attempt and still commands the airborne Red Room, using chemical mind control over an army of Black Widows and his scarred daughter Antonia (Taskmaster).",
+        "Natasha and Yelena destroy the floating Red Room, release the chemical antidote to free the brainwashed Widows and Antonia, and Natasha stays behind briefly to face Thaddeus Ross so her family can escape.",
+        "Natasha heads off with a jet from Rick Mason to help break Steve's team out of The Raft."
+      ],
+      "callbacksToPrevious": [
+        {
+          "fromEntryId": "captain-america-civil-war",
+          "connectionText": "Fills the gap right after Natasha helped Steve and Bucky escape the airport, sending her into hiding from Secretary Ross."
+        },
+        {
+          "fromEntryId": "avengers-endgame",
+          "connectionText": "The post-credits scene jumps ahead to Natasha's grave in the post-Blip world."
+        },
+        {
+          "fromEntryId": "falcon-winter-soldier-s1",
+          "connectionText": "Brings back Valentina Allegra de Fontaine recruiting another volatile operative."
+        }
+      ],
+      "newConceptsIntroduced": [
+        {
+          "term": "Yelena Belova",
+          "explanation": "Natasha's fiercely sharp, sarcastic adoptive sister and fellow ex-Red Room assassin."
+        },
+        {
+          "term": "Red Guardian (Alexei Shostakov)",
+          "explanation": "Russia's aging, boastful super-soldier counterpart to Captain America."
+        },
+        {
+          "term": "Taskmaster (Antonia Dreykov)",
+          "explanation": "A mimic-fighting assassin freed from her father's chip control at the end of the film."
+        }
+      ],
+      "creditsBreakdown": [
+        {
+          "index": 1,
+          "timing": "opening",
+          "label": "Opening Credits Montage",
+          "summary": "An unsettling montage documenting General Dreykov's trafficking and conditioning of young girls in the Red Room.",
+          "significance": "Grounds the dark backstory behind Natasha and Yelena's training."
+        },
+        {
+          "index": 2,
+          "timing": "post-credits",
+          "label": "Post-Credits Scene (Late 2024)",
+          "summary": "At Natasha's gravestone, Valentina Allegra de Fontaine approaches a grieving Yelena Belova and hands her a tablet displaying Clint Barton—falsely telling Yelena he is the man responsible for Natasha's death.",
+          "significance": "Directly aims a lethal assassin at Hawkeye under false pretenses."
+        }
+      ],
+      "openQuestionsAtThisPoint": [
+        "How will Clint Barton react when Yelena Belova comes hunting him?",
+        "Why is Valentina Allegra de Fontaine building ties with both U.S. Agent and Yelena Belova?",
+        "Where did Melina Vostokoff, Red Guardian, and freed Taskmaster go?"
+      ]
+    }
+  },
+  {
+    "id": "shang-chi",
+    "releaseIndex": 28,
+    "movieNumber": 25,
+    "tvSeason": null,
+    "title": "Shang-Chi and the Legend of the Ten Rings",
+    "type": "movie",
+    "phase": 4,
+    "releaseDate": "2021-09-03",
+    "chronologicalPlacement": "Spring 2024",
+    "chronologicalOrder": 28,
+    "tier": "supplementary",
+    "runtimeOrEpisodes": "132 min",
+    "keyCast": [
+      { "actor": "Simu Liu", "character": "Shang-Chi" },
+      { "actor": "Awkwafina", "character": "Katy" },
+      { "actor": "Tony Leung", "character": "Xu Wenwu" },
+      { "actor": "Meng'er Zhang", "character": "Xu Xialing" },
+      { "actor": "Michelle Yeoh", "character": "Ying Nan" },
+      { "actor": "Ben Kingsley", "character": "Trevor Slattery" },
+      { "actor": "Benedict Wong", "character": "Wong" },
+      { "actor": "Tim Roth", "character": "Abomination (cameo)" },
+      { "actor": "Mark Ruffalo", "character": "Bruce Banner (mid-credits)" },
+      { "actor": "Brie Larson", "character": "Carol Danvers (mid-credits)" }
+    ],
+    "preWatchRefresher": [
+      "Remember the Ten Rings name from Iron Man (#1) and Aldrich Killian's fake \"Mandarin\" actor Trevor Slattery from Iron Man 3 (#7).",
+      "Also recall Abomination from The Incredible Hulk (#2) and Wong from Doctor Strange (#14).",
+      "Stay for both a mid-credits scene and a post-credits scene."
+    ],
+    "creditsAlert": "1 Mid-Credits Scene, 1 Post-Credits Scene — Stay to the very end.",
+    "afterWatchDebrief": {
+      "headlineTakeaways": [
+        "Immortal warlord Xu Wenwu—the real founder behind the Ten Rings organization—wields ten mystical armband rings and is tricked by the soul-eating Dweller-in-Darkness into attacking the hidden village of Ta Lo.",
+        "Leaving behind his quiet San Francisco valet life, Shang-Chi joins his best friend Katy, sister Xialing, and captive actor Trevor Slattery to defend Ta Lo alongside guardian dragon The Great Protector.",
+        "Sacrificing himself to save his son from the Dweller-in-Darkness, Wenwu transfers the Ten Rings to Shang-Chi, who destroys the creature.",
+        "Back in San Francisco, Sorcerer Supreme Wong opens a portal and summons Shang-Chi and Katy to Kamar-Taj."
+      ],
+      "callbacksToPrevious": [
+        {
+          "fromEntryId": "iron-man",
+          "connectionText": "Finally reveals the authentic, centuries-old Ten Rings organization behind the cell that captured Tony Stark."
+        },
+        {
+          "fromEntryId": "iron-man-3",
+          "connectionText": "Explains what happened to actor Trevor Slattery after he impersonated the Mandarin."
+        },
+        {
+          "fromEntryId": "incredible-hulk",
+          "connectionText": "Brings back Emil Blonsky (Abomination) sparring in a subterranean fight ring with Wong."
+        }
+      ],
+      "newConceptsIntroduced": [
+        {
+          "term": "Xu Wenwu & The Ten Rings (Artifacts)",
+          "explanation": "Ten ancient, ultra-powerful armband rings granting longevity and concussive energy, far older than recorded history."
+        },
+        {
+          "term": "Ta Lo",
+          "explanation": "A mystical pocket realm populated by guardian creatures like The Great Protector and Morris the Dijiang."
+        }
+      ],
+      "creditsBreakdown": [
+        {
+          "index": 1,
+          "timing": "mid-credits",
+          "label": "Mid-Credits Scene",
+          "summary": "At Kamar-Taj, Wong, Bruce Banner (back in human form with his arm in a sling), and Carol Danvers examine the Ten Rings—finding they aren't Vibranium, Chitauri, or known magic, and are actively transmitting a signal deep into space—before dragging Shang-Chi and Katy out for karaoke.",
+          "significance": "Reveals the Ten Rings are broadcasting a mysterious cosmic beacon of unknown origin."
+        },
+        {
+          "index": 2,
+          "timing": "post-credits",
+          "label": "Post-Credits Scene",
+          "summary": "Instead of shutting down her father's compound as promised, Xialing takes the throne and modernizes the Ten Rings empire. Title card reads: \"The Ten Rings will return.\"",
+          "significance": "Signals the Ten Rings survive under new, ambitious leadership."
+        }
+      ],
+      "openQuestionsAtThisPoint": [
+        "Who—or what—is receiving the ancient cosmic beacon emitted by the Ten Rings?",
+        "Why is Bruce Banner back in human form with a healing arm sling?",
+        "What does Xialing intend to do as the new ruler of the Ten Rings?"
+      ]
+    }
+  },
+  {
+    "id": "eternals",
+    "releaseIndex": 29,
+    "movieNumber": 26,
+    "tvSeason": null,
+    "title": "Eternals",
+    "type": "movie",
+    "phase": 4,
+    "releaseDate": "2021-11-05",
+    "chronologicalPlacement": "Fall 2024",
+    "chronologicalOrder": 29,
+    "tier": "bridge",
+    "runtimeOrEpisodes": "156 min",
+    "keyCast": [
+      { "actor": "Gemma Chan", "character": "Sersi" },
+      { "actor": "Richard Madden", "character": "Ikaris" },
+      { "actor": "Salma Hayek", "character": "Ajak" },
+      { "actor": "Angelina Jolie", "character": "Thena" },
+      { "actor": "Don Lee", "character": "Gilgamesh" },
+      { "actor": "Kumail Nanjiani", "character": "Kingo" },
+      { "actor": "Brian Tyree Henry", "character": "Phastos" },
+      { "actor": "Lauren Ridloff", "character": "Makkari" },
+      { "actor": "Barry Keoghan", "character": "Druig" },
+      { "actor": "Lia McHugh", "character": "Sprite" },
+      { "actor": "Kit Harington", "character": "Dane Whitman" },
+      { "actor": "David Kaye", "character": "Arishem (voice)" },
+      { "actor": "Harry Styles", "character": "Eros / Starfox (mid-credits)" },
+      { "actor": "Patton Oswalt", "character": "Pip the Troll (mid-credits)" },
+      { "actor": "Mahershala Ali", "character": "Blade (post-credits voice)" }
+    ],
+    "preWatchRefresher": [
+      "Remember Celestials were first mentioned in Guardians of the Galaxy (#10), and Smart Hulk's Blip in Endgame (#22) abruptly doubled Earth's population back to normal.",
+      "Chronology note: Marvel's Official Timeline canonically places Eternals in Fall 2024.",
+      "Stay for both a mid-credits scene and an audio-enhanced post-credits scene."
+    ],
+    "creditsAlert": "Opening Text Crawl + 1 Mid-Credits Scene, 1 Post-Credits Scene — Stay to the very end.",
+    "afterWatchDebrief": {
+      "headlineTakeaways": [
+        "Immortal synthetic beings sent to Earth 7,000 years ago by Prime Celestial Arishem, the Eternals discover their hidden mission: protect humanity until population growth (spiked back by The Blip) triggers The Emergence—hatching embryonic Celestial Tiamut and destroying Earth.",
+        "Ikaris betrays the team (having murdered leader Ajak) to obey Arishem; the remaining Eternals link minds via the Uni-Mind so Sersi can turn the emerging Tiamut into solid inert matter jutting out of the Indian Ocean.",
+        "Consumed by guilt, Ikaris flies directly into the sun, while Sprite chooses to become human.",
+        "Arishem descends above Earth, abducts Sersi, Phastos, and Kingo into space, and vows to examine their memories to judge whether humanity deserves to live."
+      ],
+      "callbacksToPrevious": [
+        {
+          "fromEntryId": "guardians-of-the-galaxy",
+          "connectionText": "Massively expands the mythology of the Celestials first glimpsed through Knowhere."
+        },
+        {
+          "fromEntryId": "avengers-endgame",
+          "connectionText": "Directly links The Blip's sudden restoration of billions of lives to the energy surge triggering Tiamut's Emergence."
+        }
+      ],
+      "newConceptsIntroduced": [
+        {
+          "term": "The Emergence & Tiamut",
+          "explanation": "A cosmic birthing cycle inside planets; halted by Sersi, leaving a colossal petrified Celestial hand and head protruding from the Indian Ocean."
+        },
+        {
+          "term": "Arishem the Judge",
+          "explanation": "The colossal Prime Celestial who created the Eternals and Deviants."
+        }
+      ],
+      "creditsBreakdown": [
+        {
+          "index": 1,
+          "timing": "mid-credits",
+          "label": "Mid-Credits Scene",
+          "summary": "Aboard the Domo, Pip the Troll teleports in to announce Eros—\"brother of Thanos\"—who offers Thena, Makkari, and Druig help rescuing their abducted friends.",
+          "significance": "Introduces Thanos's brother Eros and gives the remaining Eternals a cosmic lead."
+        },
+        {
+          "index": 2,
+          "timing": "post-credits",
+          "label": "Post-Credits Scene",
+          "summary": "Dane Whitman hesitates before touching a cursed family sword—the Ebony Blade—when an unseen man's voice (Eric Brooks / Blade) asks if he's really ready for that.",
+          "significance": "Introduces a cursed mystical blade and the voice of a mysterious monster hunter."
+        }
+      ],
+      "openQuestionsAtThisPoint": [
+        "How will humanity deal with a colossal petrified Celestial standing out of the Indian Ocean?",
+        "What verdict will Arishem reach after judging Sersi, Phastos, and Kingo's memories?",
+        "Who was the off-screen voice speaking to Dane Whitman?"
+      ]
+    }
+  },
+  {
+    "id": "hawkeye-s1",
+    "releaseIndex": 30,
+    "movieNumber": null,
+    "tvSeason": "Season 1",
+    "title": "Hawkeye",
+    "type": "tv",
+    "phase": 4,
+    "releaseDate": "2021-11-24",
+    "releaseDateDisplay": "Nov 24 – Dec 22, 2021",
+    "chronologicalPlacement": "December 2024",
+    "chronologicalOrder": 31,
+    "tier": "essential",
+    "runtimeOrEpisodes": "6 episodes",
+    "keyCast": [
+      { "actor": "Jeremy Renner", "character": "Clint Barton / Hawkeye" },
+      { "actor": "Hailee Steinfeld", "character": "Kate Bishop" },
+      { "actor": "Florence Pugh", "character": "Yelena Belova" },
+      { "actor": "Vera Farmiga", "character": "Eleanor Bishop" },
+      { "actor": "Tony Dalton", "character": "Jack Duquesne" },
+      { "actor": "Alaqua Cox", "character": "Maya Lopez" },
+      { "actor": "Vincent D'Onofrio", "character": "Wilson Fisk / Kingpin" }
+    ],
+    "preWatchRefresher": [
+      "Remember Clint Barton spent the five-year Blip as vigilante Ronin in Endgame (#22) and still grieves Natasha Romanoff.",
+      "Recall Black Widow (#24)'s post-credits scene: Valentina Allegra de Fontaine handed Yelena Belova a hit contract blaming Clint for Natasha's death.",
+      "Broadcast overlap note: Eps 1–5 aired before Spider-Man: No Way Home (Dec 17, 2021), finale aired 5 days after; spoiler-safe in this slot."
+    ],
+    "skipTvRecap": "At Christmastime 2024 in New York, skilled young archer Kate Bishop accidentally puts on Clint Barton's old Ronin suit, drawing the Tracksuit Mafia, deaf fighter Maya Lopez, and crime boss Wilson Fisk (Kingpin). Assassination contract in hand, Yelena Belova hunts Clint until he convinces her Natasha sacrificed herself willingly on Vormir. Clint and Kate expose Kate's mother Eleanor as Fisk's associate, defeat the Tracksuits at Rockefeller Center, burn the Ronin suit, and Clint invites Kate home for Christmas.",
+    "creditsAlert": "Finale (Ep 6): 1 Post-Credits Musical Scene — No mid-credits scene.",
+    "afterWatchDebrief": {
+      "headlineTakeaways": [
+        "College archer Kate Bishop accidentally dons Clint's Ronin suit in New York, pulling Clint away from his family Christmas trip to clear his past.",
+        "Yelena Belova arrives to kill Clint under Valentina's contract; during a fierce showdown, Clint breaks through her grief by proving Natasha chose to sacrifice herself.",
+        "Kate learns her own mother Eleanor was secretly indebted to crime lord Wilson Fisk (Kingpin), who survives a tense alley encounter with Maya Lopez.",
+        "Clint burns the Ronin suit for good, embraces Kate Bishop as a true partner, and brings her home to his farm for the holidays."
+      ],
+      "callbacksToPrevious": [
+        {
+          "fromEntryId": "black-widow",
+          "connectionText": "Resolves Valentina's post-credits contract on Clint Barton and gives Yelena Belova closure on Natasha's death."
+        },
+        {
+          "fromEntryId": "avengers-endgame",
+          "connectionText": "Finally confronts and burns away Clint's vigilante Ronin legacy from the five-year Blip."
+        }
+      ],
+      "newConceptsIntroduced": [
+        {
+          "term": "Kate Bishop",
+          "explanation": "A fiercely capable young archer inspired by watching Hawkeye during the 2012 Battle of New York."
+        },
+        {
+          "term": "Wilson Fisk / Kingpin",
+          "explanation": "A towering, ruthless New York crime boss commanding the Tracksuit Mafia."
+        },
+        {
+          "term": "Maya Lopez",
+          "explanation": "A formidable deaf fighter who breaks free from Fisk after learning he orchestrated her father's death."
+        }
+      ],
+      "creditsBreakdown": [
+        {
+          "index": 1,
+          "timing": "post-credits",
+          "label": "Episode 6 Post-Credits Scene",
+          "summary": "The complete, full-length performance of \"Save the City\" from the cheesy in-universe Broadway musical Rogers: The Musical.",
+          "significance": "A purely joyful, lighthearted holiday finale bonus."
+        }
+      ],
+      "openQuestionsAtThisPoint": [
+        "Did Wilson Fisk survive Maya Lopez's gunshot at the end of the episode?",
+        "What comes next for Kate Bishop and Yelena Belova after their unexpected chemistry?"
+      ]
+    }
+  },
+  {
+    "id": "spider-man-no-way-home",
+    "releaseIndex": 31,
+    "movieNumber": 27,
+    "tvSeason": null,
+    "title": "Spider-Man: No Way Home",
+    "type": "movie",
+    "phase": 4,
+    "releaseDate": "2021-12-17",
+    "chronologicalPlacement": "Summer – December 2024",
+    "chronologicalOrder": 30,
+    "tier": "essential",
+    "runtimeOrEpisodes": "148 min",
+    "keyCast": [
+      { "actor": "Tom Holland", "character": "Peter Parker / Spider-Man" },
+      { "actor": "Zendaya", "character": "MJ" },
+      { "actor": "Benedict Cumberbatch", "character": "Doctor Strange" },
+      { "actor": "Jacob Batalon", "character": "Ned Leeds" },
+      { "actor": "Marisa Tomei", "character": "Aunt May" },
+      { "actor": "Jon Favreau", "character": "Happy Hogan" },
+      { "actor": "Willem Dafoe", "character": "Green Goblin" },
+      { "actor": "Alfred Molina", "character": "Doc Ock" },
+      { "actor": "Jamie Foxx", "character": "Electro" },
+      { "actor": "Thomas Haden Church", "character": "Sandman" },
+      { "actor": "Rhys Ifans", "character": "Lizard" },
+      { "actor": "Tobey Maguire", "character": "Peter-Two / Spider-Man" },
+      { "actor": "Andrew Garfield", "character": "Peter-Three / Spider-Man" },
+      { "actor": "Charlie Cox", "character": "Matt Murdock (cameo)" },
+      { "actor": "Benedict Wong", "character": "Wong" },
+      { "actor": "J.K. Simmons", "character": "J. Jonah Jameson" },
+      { "actor": "Tom Hardy", "character": "Eddie Brock / Venom (mid-credits)" }
+    ],
+    "preWatchRefresher": [
+      "Remember Spider-Man: Far From Home (#23)'s mid-credits scene: J. Jonah Jameson framed Spider-Man for murder and unmasked Peter Parker to the whole world.",
+      "Recall Doctor Strange (#14) and Loki S1 (#26) opened the door to the Multiverse and branching timelines.",
+      "Stay for both a mid-credits scene and a post-credits slot."
+    ],
+    "creditsAlert": "1 Mid-Credits Scene, 1 Post-Credits Scene (differs in 2022 Extended Cut) — Stay to the very end.",
+    "afterWatchDebrief": {
+      "headlineTakeaways": [
+        "With his life blown open, Peter gets legal help from blind attorney Matt Murdock, then asks Doctor Strange (reporting to Sorcerer Supreme Wong, appointed during The Blip) to make everyone forget he is Spider-Man.",
+        "Peter's interruptions crack the spell, tearing open the Multiverse and pulling in five villains from alternate Spider-Man worlds (Green Goblin, Doc Ock, Electro, Sandman, Lizard).",
+        "Refusing to send them home to die, Peter attempts cures—until Green Goblin turns deadly and murders Aunt May (delivering \"With great power comes great responsibility\").",
+        "Two alternate Spider-Men (Tobey Maguire and Andrew Garfield) arrive through Ned's sling-ring portals, helping Peter cure every villain at the Statue of Liberty.",
+        "To close a tearing sky of infinite intruders, Peter asks Strange to cast a final spell making everyone forget Peter Parker exists; Peter moves alone into a bare apartment and sews a classic handmade suit."
+      ],
+      "callbacksToPrevious": [
+        {
+          "fromEntryId": "spider-man-far-from-home",
+          "connectionText": "Picks up the exact second after J. Jonah Jameson broadcast Peter's identity across Times Square."
+        },
+        {
+          "fromEntryId": "doctor-strange",
+          "connectionText": "Brings back Doctor Strange and Wong—revealing Wong assumed Sorcerer Supreme while Strange was snapped away."
+        },
+        {
+          "fromEntryId": "loki-s1",
+          "connectionText": "Follows the newfound fragility of the Multiverse after the Sacred Timeline fractured."
+        }
+      ],
+      "newConceptsIntroduced": [
+        {
+          "term": "Multiversal Crossover",
+          "explanation": "Confirms separate film universes—with their own Peter Parkers and villains—exist inside the wider Multiverse."
+        },
+        {
+          "term": "Matt Murdock",
+          "explanation": "A \"really good lawyer\" with impossibly fast reflexes who clears Peter's murder charges."
+        },
+        {
+          "term": "Total Identity Reset",
+          "explanation": "Every person in the MCU—including MJ, Ned, Happy, and Strange—has forgotten Peter Parker entirely, leaving Spider-Man completely solo."
+        }
+      ],
+      "creditsBreakdown": [
+        {
+          "index": 1,
+          "timing": "mid-credits",
+          "label": "Mid-Credits Scene",
+          "summary": "At a beach bar, visiting Eddie Brock (Venom) gets yanked back to his own universe by Strange's spell—accidentally leaving behind a tiny, living black droplet of symbiote on the counter.",
+          "significance": "Leaves an alien symbiote sample stranded inside the main MCU universe."
+        },
+        {
+          "index": 2,
+          "timing": "post-credits",
+          "label": "Post-Credits Scene (Original Dec 2021 vs. Sept 2022 Cut)",
+          "summary": "The original December 2021 release played a teaser trailer for Doctor Strange's next adventure. The September 2022 Extended Edition replaced it with Betty Brant's Midtown High photo slideshow—eerily erasing Peter Parker from every picture.",
+          "significance": "Highlights alternate release cuts and the haunting reality of Strange's final spell."
+        }
+      ],
+      "openQuestionsAtThisPoint": [
+        "What will that stray droplet of Venom symbiote do in this universe?",
+        "How will Peter Parker survive completely broke and anonymous—and will MJ or Ned ever remember him?"
+      ]
+    }
+  },
+  {
+    "id": "doctor-strange-multiverse-of-madness",
+    "releaseIndex": 32,
+    "movieNumber": 28,
+    "tvSeason": null,
+    "title": "Doctor Strange in the Multiverse of Madness",
+    "type": "movie",
+    "phase": 4,
+    "releaseDate": "2022-05-06",
+    "chronologicalPlacement": "November 2024",
+    "chronologicalOrder": 32,
+    "tier": "essential",
+    "runtimeOrEpisodes": "126 min",
+    "keyCast": [
+      { "actor": "Benedict Cumberbatch", "character": "Doctor Strange" },
+      { "actor": "Elizabeth Olsen", "character": "Wanda Maximoff / Scarlet Witch" },
+      { "actor": "Xochitl Gomez", "character": "America Chavez" },
+      { "actor": "Benedict Wong", "character": "Wong" },
+      { "actor": "Rachel McAdams", "character": "Dr. Christine Palmer" },
+      { "actor": "Chiwetel Ejiofor", "character": "Earth-838 Karl Mordo" },
+      { "actor": "Hayley Atwell", "character": "Captain Carter (Earth-838)" },
+      { "actor": "John Krasinski", "character": "Reed Richards (Earth-838)" },
+      { "actor": "Patrick Stewart", "character": "Professor X (Earth-838)" },
+      { "actor": "Lashana Lynch", "character": "Maria Rambeau / Captain Marvel (Earth-838)" },
+      { "actor": "Charlize Theron", "character": "Clea (mid-credits)" },
+      { "actor": "Bruce Campbell", "character": "Pizza Poppa (post-credits)" }
+    ],
+    "preWatchRefresher": [
+      "Remember WandaVision (#24) left Wanda studying the Darkhold in a cabin and hearing her lost sons Billy and Tommy.",
+      "Recall Spider-Man: No Way Home (#27) confirmed Wong is Sorcerer Supreme and that crossing universes is wildly dangerous.",
+      "Stay for both a mid-credits scene and a post-credits scene."
+    ],
+    "creditsAlert": "1 Mid-Credits Scene, 1 Post-Credits Scene — Stay to the very end.",
+    "afterWatchDebrief": {
+      "headlineTakeaways": [
+        "Corrupted by the Darkhold, Scarlet Witch hunts universe-hopping teen America Chavez to steal her power and reach a reality where Billy and Tommy are real.",
+        "Fleeing across the Multiverse to Earth-838 (which officially tags the main MCU as \"Earth-616\"), Strange meets the Illuminati (Mordo, Captain Carter, Black Bolt, Maria Rambeau, Reed Richards, Professor X), who warn about Incursions—fatal collisions between realities.",
+        "Dreamwalking through the Darkhold, Wanda slaughters the Illuminati; Strange uses a dead variant's body to stop her and helps America finally control her star-shaped portals.",
+        "Confronted by terrified Earth-838 versions of her sons, Wanda realizes what she's become and collapses Mount Wundagore—destroying every copy of the Darkhold across the Multiverse.",
+        "Returning to Earth-616, Strange sprouts a Darkhold third eye across his forehead."
+      ],
+      "callbacksToPrevious": [
+        {
+          "fromEntryId": "wandavision-s1",
+          "connectionText": "Continues straight from Wanda hearing Billy and Tommy while reading the Darkhold."
+        },
+        {
+          "fromEntryId": "spider-man-no-way-home",
+          "connectionText": "Briefly references the Spider-Man Multiverse spell and Wong's status as Sorcerer Supreme."
+        },
+        {
+          "fromEntryId": "spider-man-far-from-home",
+          "connectionText": "Makes \"Earth-616\" official canon—after Mysterio jokingly used the same label."
+        }
+      ],
+      "newConceptsIntroduced": [
+        {
+          "term": "Incursions",
+          "explanation": "Catastrophic boundary collisions where two universes destroy one or both realities—the single greatest danger of multiversal travel."
+        },
+        {
+          "term": "America Chavez",
+          "explanation": "A unique teenager with no variants who can punch star-shaped portals between universes."
+        },
+        {
+          "term": "The Illuminati (Earth-838)",
+          "explanation": "Earth-838's secret council of heroes, offering a chilling first look at Reed Richards and Professor X inside an MCU film."
+        },
+        {
+          "term": "Clea",
+          "explanation": "A formidable mystic visitor who slices open a rift to the Dark Dimension in the mid-credits scene."
+        }
+      ],
+      "creditsBreakdown": [
+        {
+          "index": 1,
+          "timing": "mid-credits",
+          "label": "Mid-Credits Scene",
+          "summary": "Walking down a New York street, Strange is intercepted by Clea, who tells him his dreamwalking caused an Incursion and asks if he's afraid. Strange calmly opens his third eye, says \"Not in the least,\" and follows her through a sliced portal into the Dark Dimension.",
+          "significance": "Shows Strange's actions triggered an actual Incursion requiring immediate repair."
+        },
+        {
+          "index": 2,
+          "timing": "post-credits",
+          "label": "Post-Credits Scene",
+          "summary": "Earth-838's street vendor Pizza Poppa (cursed by Strange to punch himself for weeks) finally stops and cheers gleefully: \"It's over!\"",
+          "significance": "A lighthearted Sam Raimi / Bruce Campbell gag."
+        }
+      ],
+      "openQuestionsAtThisPoint": [
+        "Did Wanda Maximoff actually survive collapsing Mount Wundagore?",
+        "How will Doctor Strange and Clea stop the Incursion he caused?",
+        "What happened to Earth-616's Karl Mordo?"
+      ]
+    }
+  },
+  {
+    "id": "ms-marvel-s1",
+    "releaseIndex": 33,
+    "movieNumber": null,
+    "tvSeason": "Season 1",
+    "title": "Ms. Marvel",
+    "type": "tv",
+    "phase": 4,
+    "releaseDate": "2022-06-08",
+    "releaseDateDisplay": "Jun 8 – Jul 13, 2022",
+    "chronologicalPlacement": "Autumn 2025",
+    "chronologicalOrder": 34,
+    "tier": "essential",
+    "runtimeOrEpisodes": "6 episodes",
+    "keyCast": [
+      { "actor": "Iman Vellani", "character": "Kamala Khan / Ms. Marvel" },
+      { "actor": "Matt Lintz", "character": "Bruno Carrelli" },
+      { "actor": "Yasmeen Fletcher", "character": "Nakia Bahadir" },
+      { "actor": "Zenobia Shroff", "character": "Muneeba Khan" },
+      { "actor": "Mohan Kapur", "character": "Yusuf Khan" },
+      { "actor": "Saagar Shaikh", "character": "Aamir Khan" },
+      { "actor": "Brie Larson", "character": "Carol Danvers (mid-credits)" }
+    ],
+    "preWatchRefresher": [
+      "Remember Carol Danvers (Captain Marvel) inspired awe back on Earth (#21, #22), and the Department of Damage Control (DODC) polices enhanced individuals (#16, #31).",
+      "Broadcast overlap note: Eps 1–5 aired before Thor: Love and Thunder (Jul 8, 2022), finale aired 5 days after; spoiler-safe in this slot."
+    ],
+    "skipTvRecap": "Jersey City teen and Avengers fangirl Kamala Khan slips on her grandmother's heirloom bangle and unlocks hard-light crystalline powers. Pursued by interdimensional Clandestines and aggressive DODC agents, she travels to Karachi to uncover her family's Partition history, returns home to defend her community, and learns from best friend Bruno that her DNA carries a unique \"mutation.\" In the finale mid-credits scene, Kamala's glowing bangle violently swaps her straight out of her bedroom with Carol Danvers.",
+    "creditsAlert": "Finale (Ep 6): 1 Mid-Credits Scene — No post-credits scene.",
+    "afterWatchDebrief": {
+      "headlineTakeaways": [
+        "Avengers superfan Kamala Khan puts on her great-grandmother's mysterious bangle, unlocking glowing hard-light stepping stones and constructs.",
+        "Hunted by exiled Clandestines trying to use the bangle to tear back to the Noor Dimension—and by trigger-happy DODC agents—Kamala uncovers her family's deep roots in Karachi.",
+        "Defending Jersey City with her family and friends, Kamala adopts the hero name \"Ms. Marvel.\"",
+        "Her tech-savvy friend Bruno reveals Kamala's powers don't just come from the bangle: her genes contain a rare \"mutation\"—accompanied by a familiar X-Men animated theme sting."
+      ],
+      "callbacksToPrevious": [
+        {
+          "fromEntryId": "captain-marvel",
+          "connectionText": "Celebrates Carol Danvers as Kamala's idol and culminates with Carol's sudden cameo in Kamala's bedroom."
+        },
+        {
+          "fromEntryId": "spider-man-homecoming",
+          "connectionText": "Shows the Department of Damage Control evolving into an aggressive policing force for young enhanced citizens."
+        }
+      ],
+      "newConceptsIntroduced": [
+        {
+          "term": "Kamala's Bangle (Quantum Band)",
+          "explanation": "An ancient golden bracelet recovered from an alien arm in 1942 that reacts violently to energy and unlocks Kamala's hard-light powers."
+        },
+        {
+          "term": "Earth-616 Genetic Mutation",
+          "explanation": "Bruno explicitly identifies a \"mutation\" in Kamala's DNA—the very first explicit nod to mutants inside the main MCU."
+        }
+      ],
+      "creditsBreakdown": [
+        {
+          "index": 1,
+          "timing": "mid-credits",
+          "label": "Episode 6 Mid-Credits Scene",
+          "summary": "Alone in her bedroom, Kamala's bangle suddenly pulses with energy, violently flinging her out of frame—and leaving a thoroughly confused Carol Danvers (Captain Marvel) standing beside Kamala's posters.",
+          "significance": "Links Kamala Khan and Carol Danvers through a sudden, unexplained spatial swap."
+        }
+      ],
+      "openQuestionsAtThisPoint": [
+        "Where did Kamala Khan get swapped to when Carol Danvers appeared in Jersey City?",
+        "Where is the matching twin to Kamala's bangle?",
+        "What does Bruno's discovery of a \"mutation\" mean for Earth-616's future?"
+      ]
+    }
+  },
+  {
+    "id": "thor-love-and-thunder",
+    "releaseIndex": 34,
+    "movieNumber": 29,
+    "tvSeason": null,
+    "title": "Thor: Love and Thunder",
+    "type": "movie",
+    "phase": 4,
+    "releaseDate": "2022-07-08",
+    "chronologicalPlacement": "Autumn 2025",
+    "chronologicalOrder": 35,
+    "tier": "supplementary",
+    "runtimeOrEpisodes": "119 min",
+    "keyCast": [
+      { "actor": "Chris Hemsworth", "character": "Thor" },
+      { "actor": "Natalie Portman", "character": "Jane Foster / Mighty Thor" },
+      { "actor": "Christian Bale", "character": "Gorr the God Butcher" },
+      { "actor": "Tessa Thompson", "character": "King Valkyrie" },
+      { "actor": "Taika Waititi", "character": "Korg (voice)" },
+      { "actor": "Russell Crowe", "character": "Zeus" },
+      { "actor": "Jaimie Alexander", "character": "Lady Sif" },
+      { "actor": "India Rose Hemsworth", "character": "Love" },
+      { "actor": "Brett Goldstein", "character": "Hercules (mid-credits)" },
+      { "actor": "Idris Elba", "character": "Heimdall (post-credits)" }
+    ],
+    "preWatchRefresher": [
+      "Remember Thor handed New Asgard's throne to Valkyrie and left with the Guardians of the Galaxy at the end of Avengers: Endgame (#22).",
+      "Recall Mjolnir was shattered into pieces by Hela in Thor: Ragnarok (#17), and Heimdall died in Infinity War (#19).",
+      "Stay for both a mid-credits scene and a post-credits scene."
+    ],
+    "creditsAlert": "1 Mid-Credits Scene, 1 Post-Credits Scene — Stay to the very end.",
+    "afterWatchDebrief": {
+      "headlineTakeaways": [
+        "Separating amicably from the Guardians, Thor answers distress calls about Gorr the God Butcher—a grief-stricken father wielding All-Black the Necrosword to slaughter gods across the cosmos.",
+        "Terminally ill with Stage 4 cancer, Jane Foster travels to New Asgard where Mjolnir's shards reassemble and empower her as Mighty Thor—though transforming drains her mortal strength.",
+        "Clashing with arrogant Zeus in Omnipotence City (and taking Zeus's Thunderbolt), Thor, Jane, Valkyrie, and Korg chase Gorr to the cosmic altar of Eternity.",
+        "Jane shatters the Necrosword and dies peacefully in Thor's arms; moved by Thor's love, Gorr uses his single wish from Eternity to resurrect his daughter Love instead of killing all gods.",
+        "Thor adopts Love, reclaims the reassembled Mjolnir, and leaves Stormbreaker in Love's hands as a traveling duo."
+      ],
+      "callbacksToPrevious": [
+        {
+          "fromEntryId": "avengers-endgame",
+          "connectionText": "Picks up Thor traveling with the Guardians and New Asgard thriving under King Valkyrie."
+        },
+        {
+          "fromEntryId": "thor-ragnarok",
+          "connectionText": "Reassembles the shattered shards of Mjolnir from Hela's attack in Norway."
+        }
+      ],
+      "newConceptsIntroduced": [
+        {
+          "term": "Omnipotence City & Zeus",
+          "explanation": "A golden cosmic hub gathering gods from countless mythologies, ruled by the vain Greek god Zeus."
+        },
+        {
+          "term": "Eternity",
+          "explanation": "A primordial cosmic being at the center of the universe capable of granting one wish to whoever reaches it first."
+        },
+        {
+          "term": "Valhalla",
+          "explanation": "The golden Asgardian afterlife welcoming fallen warriors."
+        }
+      ],
+      "creditsBreakdown": [
+        {
+          "index": 1,
+          "timing": "mid-credits",
+          "label": "Mid-Credits Scene",
+          "summary": "A wounded Zeus rants bitterly about mortals stopping to fear gods and orders his muscular son Hercules to track down Thor.",
+          "significance": "Sends a powerful Olympian warrior on a revenge hunt for Thor."
+        },
+        {
+          "index": 2,
+          "timing": "post-credits",
+          "label": "Post-Credits Scene",
+          "summary": "Jane Foster arrives at the sunlit gates of Valhalla and is warmly greeted by Heimdall, thanking her for watching over his son. Title card reads: \"Thor will return.\"",
+          "significance": "Gives Jane Foster a moving, dignified farewell."
+        }
+      ],
+      "openQuestionsAtThisPoint": [
+        "When will Hercules catch up to Thor to avenge Zeus?",
+        "How will Thor's new life raising Love shape his next chapter?"
+      ]
+    }
+  },
+  {
+    "id": "black-panther-wakanda-forever",
+    "releaseIndex": 35,
+    "movieNumber": 30,
+    "tvSeason": null,
+    "title": "Black Panther: Wakanda Forever",
+    "type": "movie",
+    "phase": 4,
+    "releaseDate": "2022-11-11",
+    "chronologicalPlacement": "Spring 2025",
+    "chronologicalOrder": 33,
+    "tier": "essential",
+    "runtimeOrEpisodes": "161 min",
+    "keyCast": [
+      { "actor": "Letitia Wright", "character": "Shuri / Black Panther" },
+      { "actor": "Angela Bassett", "character": "Queen Ramonda" },
+      { "actor": "Lupita Nyong'o", "character": "Nakia" },
+      { "actor": "Danai Gurira", "character": "Okoye" },
+      { "actor": "Winston Duke", "character": "M'Baku" },
+      { "actor": "Tenoch Huerta", "character": "Namor" },
+      { "actor": "Dominique Thorne", "character": "Riri Williams / Ironheart" },
+      { "actor": "Martin Freeman", "character": "Everett K. Ross" },
+      { "actor": "Julia Louis-Dreyfus", "character": "CIA Director Valentina Allegra de Fontaine" },
+      { "actor": "Michael B. Jordan", "character": "Killmonger (cameo)" },
+      { "actor": "Divine Love Konadu-Sun", "character": "Toussaint / Prince T'Challa (mid-credits)" }
+    ],
+    "preWatchRefresher": [
+      "Remember Black Panther (#18) left all Heart-Shaped Herbs burned and Wakanda newly open to global scrutiny.",
+      "Recall Valentina Allegra de Fontaine from The Falcon and the Winter Soldier (#25) and Black Widow (#24)—her day job is revealed here.",
+      "Stay for one deeply meaningful mid-credits scene; there is no post-credits scene."
+    ],
+    "creditsAlert": "Silent Tribute Opening Logo + 1 Mid-Credits Scene — No post-credits scene.",
+    "afterWatchDebrief": {
+      "headlineTakeaways": [
+        "Following King T'Challa's off-screen passing from illness, a U.S. expedition using MIT prodigy Riri Williams's Vibranium detector discovers an underwater deposit guarded by Namor—a mutant king leading hidden ocean nation Talokan.",
+        "Namor demands Wakanda hand over Riri; when they refuse, he floods Wakanda and kills Queen Ramonda.",
+        "Valentina Allegra de Fontaine is revealed as CIA Director (and Everett Ross's ex-wife), arresting Ross for leaking intelligence before Okoye frees him.",
+        "Shuri synthesizes a fresh Heart-Shaped Herb, takes up the mantle of Black Panther, defeats Namor with Riri's armored suit, and chooses mercy to forge a tense truce.",
+        "Choosing not to contest leadership, Shuri yields Wakanda's throne challenge to M'Baku."
+      ],
+      "callbacksToPrevious": [
+        {
+          "fromEntryId": "black-panther",
+          "connectionText": "Honors Chadwick Boseman's T'Challa, resolves the loss of the Heart-Shaped Herbs, and brings back Everett Ross and a haunting Ancestral Plane cameo from Killmonger."
+        },
+        {
+          "fromEntryId": "falcon-winter-soldier-s1",
+          "connectionText": "Finally reveals Valentina Allegra de Fontaine's official title: Director of the CIA."
+        }
+      ],
+      "newConceptsIntroduced": [
+        {
+          "term": "Namor & Talokan",
+          "explanation": "A centuries-old underwater Vibranium kingdom ruled by winged mutant Namor."
+        },
+        {
+          "term": "Shuri as Black Panther",
+          "explanation": "T'Challa's brilliant sister synthetically restores the Heart-Shaped Herb and carries forward the Black Panther legacy."
+        },
+        {
+          "term": "Riri Williams (Ironheart)",
+          "explanation": "A genius young MIT inventor capable of crafting Vibranium detectors and Iron Man-inspired armor."
+        }
+      ],
+      "creditsBreakdown": [
+        {
+          "index": 1,
+          "timing": "mid-credits",
+          "label": "Mid-Credits Scene",
+          "summary": "On a quiet beach in Haiti, Nakia introduces Shuri to the young son she secretly raised away from the throne: Toussaint—\"Prince T'Challa, son of King T'Challa.\" Card reads: \"Black Panther will return.\"",
+          "significance": "Reveals T'Challa's legacy lives on through his son."
+        }
+      ],
+      "openQuestionsAtThisPoint": [
+        "How long will the fragile truce between Wakanda and Talokan hold under global pressure for Vibranium?",
+        "Where will fugitive Everett Ross go next now that CIA Director Valentina has targeted him?",
+        "What role will young Prince T'Challa play as he grows up?"
+      ]
+    }
+  }
+]

@@ -1,0 +1,1316 @@
+[
+  {
+    "id": "tony-stark",
+    "name": "Tony Stark / Iron Man",
+    "category": "character",
+    "firstAppearanceReleaseIndex": 1,
+    "milestones": [
+      {
+        "unlockedAtReleaseIndex": 1,
+        "entryId": "iron-man",
+        "title": "I Am Iron Man",
+        "summary": "Surviving captivity in Afghanistan with a chest Arc Reactor, Tony shuts down Stark Industries' weapons division, defeats Obadiah Stane, and publicly reveals he is Iron Man."
+      },
+      {
+        "unlockedAtReleaseIndex": 3,
+        "entryId": "iron-man-2",
+        "title": "Curing Palladium Poisoning",
+        "summary": "Tony names Pepper Potts CEO, decodes a new non-toxic element left by his father Howard Stark, and joins the Avenger Initiative solely as a consultant."
+      },
+      {
+        "unlockedAtReleaseIndex": 6,
+        "entryId": "the-avengers",
+        "title": "Battle of New York",
+        "summary": "Tony unites with the Avengers and flies a rogue nuclear missile through the Tesseract's wormhole to stop the Chitauri invasion."
+      },
+      {
+        "unlockedAtReleaseIndex": 7,
+        "entryId": "iron-man-3",
+        "title": "Clean Slate",
+        "summary": "After battling PTSD and Aldrich Killian's Extremis threat, Tony destroys his Iron Legion fleet and has the shrapnel and chest Arc Reactor surgically removed."
+      },
+      {
+        "unlockedAtReleaseIndex": 11,
+        "entryId": "avengers-age-of-ultron",
+        "title": "Creator of Ultron & Vision",
+        "summary": "Fearing future cosmic threats, Tony co-creates the rogue AI Ultron and helps birth Vision using J.A.R.V.I.S."
+      },
+      {
+        "unlockedAtReleaseIndex": 13,
+        "entryId": "captain-america-civil-war",
+        "title": "Fractured with Steve Rogers",
+        "summary": "Tony backs the Sokovia Accords, recruits Peter Parker, and clashes violently with Steve and Bucky upon learning Bucky murdered his parents under brainwashing."
+      },
+      {
+        "unlockedAtReleaseIndex": 19,
+        "entryId": "avengers-infinity-war",
+        "title": "Stranded After The Snap",
+        "summary": "Doctor Strange trades the Time Stone to save Tony's life on Titan, leaving Tony helpless as Peter Parker and half the universe turn to dust."
+      },
+      {
+        "unlockedAtReleaseIndex": 22,
+        "entryId": "avengers-endgame",
+        "title": "The Ultimate Sacrifice",
+        "summary": "Raising a daughter during the five-year gap, Tony builds time-travel tech, snaps Thanos's army away with all six Infinity Stones, and dies a hero."
+      },
+      {
+        "unlockedAtReleaseIndex": 46,
+        "entryId": "avengers-doomsday",
+        "title": "Earth-1438 Variant Arrives",
+        "summary": "In the final pre-credits scene, a surviving Tony Stark variant from destroyed Earth-1438 crash-lands onto Battleworld in a \"Stark Solutions\" pod."
+      }
+    ]
+  },
+  {
+    "id": "steve-rogers",
+    "name": "Steve Rogers / Captain America",
+    "category": "character",
+    "firstAppearanceReleaseIndex": 5,
+    "milestones": [
+      {
+        "unlockedAtReleaseIndex": 5,
+        "entryId": "captain-america-first-avenger",
+        "title": "Man Out of Time",
+        "summary": "Empowered by Dr. Erskine's Super Soldier Serum, Steve defeats Red Skull, crashes into the Arctic ice to save New York, and wakes nearly 70 years later."
+      },
+      {
+        "unlockedAtReleaseIndex": 6,
+        "entryId": "the-avengers",
+        "title": "Leader of the Avengers",
+        "summary": "Steve commands the six original Avengers on the streets of Manhattan during the Chitauri invasion."
+      },
+      {
+        "unlockedAtReleaseIndex": 9,
+        "entryId": "captain-america-winter-soldier",
+        "title": "Fall of S.H.I.E.L.D.",
+        "summary": "Steve exposes HYDRA inside S.H.I.E.L.D., discovers the Winter Soldier is Bucky Barnes, and sets out with Sam Wilson to find his old friend."
+      },
+      {
+        "unlockedAtReleaseIndex": 13,
+        "entryId": "captain-america-civil-war",
+        "title": "Dropping the Shield",
+        "summary": "Refusing the Sokovia Accords to protect Bucky, Steve fights Tony in Siberia, leaves his shield behind, and breaks his allies out of The Raft."
+      },
+      {
+        "unlockedAtReleaseIndex": 22,
+        "entryId": "avengers-endgame",
+        "title": "Worthy & Retired",
+        "summary": "Steve lifts Mjolnir against Thanos, returns the Infinity Stones, chooses a lifetime in the past with Peggy Carter, and passes his shield to Sam Wilson."
+      },
+      {
+        "unlockedAtReleaseIndex": 46,
+        "entryId": "avengers-doomsday",
+        "title": "Gladiator Nomad",
+        "summary": "Having unknowingly sparked Doom's tragedy by living on Earth-828 with Peggy and son James, Steve loses Mjolnir's worthiness and is forced to fight as Nomad on Battleworld."
+      }
+    ]
+  },
+  {
+    "id": "thor",
+    "name": "Thor",
+    "category": "character",
+    "firstAppearanceReleaseIndex": 4,
+    "milestones": [
+      {
+        "unlockedAtReleaseIndex": 4,
+        "entryId": "thor",
+        "title": "Humbled Prince of Asgard",
+        "summary": "Exiled to Earth without Mjolnir by Odin, Thor learns humility, sacrifices himself to save innocents, regains worthiness, and destroys the Bifrost to stop Loki."
+      },
+      {
+        "unlockedAtReleaseIndex": 6,
+        "entryId": "the-avengers",
+        "title": "Defending Midgard",
+        "summary": "Thor joins the Avengers in New York and returns Loki and the Tesseract to Asgard."
+      },
+      {
+        "unlockedAtReleaseIndex": 8,
+        "entryId": "thor-dark-world",
+        "title": "Declining the Throne",
+        "summary": "After losing his mother Frigga and defeating Malekith, Thor chooses life on Earth with Jane Foster—unaware Loki is impersonating Odin."
+      },
+      {
+        "unlockedAtReleaseIndex": 17,
+        "entryId": "thor-ragnarok",
+        "title": "King of the Refugees",
+        "summary": "Losing Odin, Mjolnir, his eye, and physical Asgard to stop Hela, Thor unlocks his innate lightning power and leads surviving Asgardians aboard the Statesman."
+      },
+      {
+        "unlockedAtReleaseIndex": 19,
+        "entryId": "avengers-infinity-war",
+        "title": "Stormbreaker & Regret",
+        "summary": "After losing Loki and Heimdall, Thor forges Stormbreaker and wounds Thanos—missing his head by inches before The Snap."
+      },
+      {
+        "unlockedAtReleaseIndex": 22,
+        "entryId": "avengers-endgame",
+        "title": "Handing Off New Asgard",
+        "summary": "After reclaiming his worthiness in 2013 Asgard and defeating Thanos, Thor names Valkyrie King of New Asgard and joins the Guardians."
+      },
+      {
+        "unlockedAtReleaseIndex": 34,
+        "entryId": "thor-love-and-thunder",
+        "title": "Father to Love",
+        "summary": "After mourning Jane Foster's sacrifice against Gorr, Thor reclaims the reassembled Mjolnir and adopts Gorr's resurrected daughter, Love."
+      },
+      {
+        "unlockedAtReleaseIndex": 46,
+        "entryId": "avengers-doomsday",
+        "title": "Fallen Against Doom",
+        "summary": "Ripping off Doctor Doom's mask, Thor freezes upon seeing Tony Stark's exact face and is fatally blasted through the chest."
+      }
+    ]
+  },
+  {
+    "id": "bruce-banner",
+    "name": "Bruce Banner / Hulk",
+    "category": "character",
+    "firstAppearanceReleaseIndex": 2,
+    "milestones": [
+      {
+        "unlockedAtReleaseIndex": 2,
+        "entryId": "incredible-hulk",
+        "title": "Gamma Fugitive",
+        "summary": "Transformed by a failed gamma Super Soldier experiment, Banner defeats Abomination in Harlem and retreats into exile learning to manage the Hulk."
+      },
+      {
+        "unlockedAtReleaseIndex": 6,
+        "entryId": "the-avengers",
+        "title": "Always Angry",
+        "summary": "Recruited by Black Widow and Nick Fury, Banner channels his rage on command to smash the Chitauri invasion in New York."
+      },
+      {
+        "unlockedAtReleaseIndex": 11,
+        "entryId": "avengers-age-of-ultron",
+        "title": "Vanished Into Exile",
+        "summary": "After co-creating Ultron and losing control under Wanda's mind tricks, the Hulk vanishes into deep space aboard a stealth Quinjet."
+      },
+      {
+        "unlockedAtReleaseIndex": 17,
+        "entryId": "thor-ragnarok",
+        "title": "Champion of Sakaar",
+        "summary": "Found living as a celebrated gladiator after two years locked as Hulk, Banner transforms again to help Thor escape Asgard."
+      },
+      {
+        "unlockedAtReleaseIndex": 22,
+        "entryId": "avengers-endgame",
+        "title": "Smart Hulk & The Blip",
+        "summary": "Merging his brain and brawn into Smart Hulk, Bruce wears the nanotech Gauntlet and restores half of all life across the universe."
+      },
+      {
+        "unlockedAtReleaseIndex": 45,
+        "entryId": "spider-man-brand-new-day",
+        "title": "Return of Savage Hulk",
+        "summary": "Jean Grey telepathically strips away Banner's gamma inhibitor, reverting him back into the uncontrolled Savage Hulk."
+      }
+    ]
+  },
+  {
+    "id": "natasha-romanoff",
+    "name": "Natasha Romanoff / Black Widow",
+    "category": "character",
+    "firstAppearanceReleaseIndex": 3,
+    "milestones": [
+      {
+        "unlockedAtReleaseIndex": 3,
+        "entryId": "iron-man-2",
+        "title": "Undercover S.H.I.E.L.D. Operative",
+        "summary": "Posing as Tony Stark's assistant \"Natalie Rushman,\" Natasha evaluates Tony for Fury and helps reboot Rhodey's War Machine armor."
+      },
+      {
+        "unlockedAtReleaseIndex": 6,
+        "entryId": "the-avengers",
+        "title": "Original Avenger",
+        "summary": "Natasha frees Clint Barton from Loki's control and closes the Tesseract portal atop Stark Tower."
+      },
+      {
+        "unlockedAtReleaseIndex": 9,
+        "entryId": "captain-america-winter-soldier",
+        "title": "Exposing Everything",
+        "summary": "Natasha leaks all S.H.I.E.L.D. and HYDRA files online alongside her own past, dismantling the corrupt spy agency."
+      },
+      {
+        "unlockedAtReleaseIndex": 13,
+        "entryId": "captain-america-civil-war",
+        "title": "Double Turn",
+        "summary": "Initially signing the Sokovia Accords, Natasha breaks ranks to let Steve and Bucky escape before going on the run."
+      },
+      {
+        "unlockedAtReleaseIndex": 22,
+        "entryId": "avengers-endgame",
+        "title": "Vormir Sacrifice",
+        "summary": "Natasha voluntarily sacrifices her life on Vormir so Clint Barton can claim the Soul Stone and undo The Snap."
+      },
+      {
+        "unlockedAtReleaseIndex": 27,
+        "entryId": "black-widow",
+        "title": "Dismantling the Red Room",
+        "summary": "In a post-Civil War flashback, Natasha reunites with Yelena Belova, Red Guardian, and Melina to liberate the brainwashed Widows."
+      }
+    ]
+  },
+  {
+    "id": "clint-barton",
+    "name": "Clint Barton / Hawkeye",
+    "category": "character",
+    "firstAppearanceReleaseIndex": 4,
+    "milestones": [
+      {
+        "unlockedAtReleaseIndex": 4,
+        "entryId": "thor",
+        "title": "S.H.I.E.L.D. Overwatch",
+        "summary": "Sharp-eyed archer Clint Barton covers Thor's infiltration of the New Mexico crater base under Agent Coulson."
+      },
+      {
+        "unlockedAtReleaseIndex": 6,
+        "entryId": "the-avengers",
+        "title": "Freed From the Scepter",
+        "summary": "Mind-controlled by Loki during Act 1, Clint recovers thanks to Natasha and fights on the front lines in Manhattan."
+      },
+      {
+        "unlockedAtReleaseIndex": 11,
+        "entryId": "avengers-age-of-ultron",
+        "title": "Heart of the Team",
+        "summary": "Sheltering the Avengers at his secret family farmhouse, Clint inspires Wanda Maximoff to become an Avenger."
+      },
+      {
+        "unlockedAtReleaseIndex": 22,
+        "entryId": "avengers-endgame",
+        "title": "From Ronin to Soul Stone",
+        "summary": "After losing his family to The Snap and spending five years as vigilante Ronin, Clint endures Natasha's sacrifice to bring everyone home."
+      },
+      {
+        "unlockedAtReleaseIndex": 30,
+        "entryId": "hawkeye-s1",
+        "title": "Mentoring Kate Bishop",
+        "summary": "Clint resolves Yelena's grief-fueled hit contract, burns the Ronin suit, and welcomes Kate Bishop into his holiday family."
+      }
+    ]
+  },
+  {
+    "id": "nick-fury",
+    "name": "Nick Fury",
+    "category": "character",
+    "firstAppearanceReleaseIndex": 1,
+    "milestones": [
+      {
+        "unlockedAtReleaseIndex": 1,
+        "entryId": "iron-man",
+        "title": "The Avenger Initiative",
+        "summary": "S.H.I.E.L.D. Director Nick Fury confronts Tony Stark in Malibu to introduce a \"bigger universe\" and the Avenger Initiative."
+      },
+      {
+        "unlockedAtReleaseIndex": 6,
+        "entryId": "the-avengers",
+        "title": "Assembling the Six",
+        "summary": "Fury leverages Coulson's death to unite the fractured heroes against Loki's Chitauri invasion."
+      },
+      {
+        "unlockedAtReleaseIndex": 9,
+        "entryId": "captain-america-winter-soldier",
+        "title": "Going Underground",
+        "summary": "Faking his death to survive a HYDRA assassination attempt, Fury helps dismantle S.H.I.E.L.D. and disappears into the shadows."
+      },
+      {
+        "unlockedAtReleaseIndex": 19,
+        "entryId": "avengers-infinity-war",
+        "title": "The Last Signal",
+        "summary": "Disintegrating during The Snap, Fury activates a modified 1990s pager displaying a star emblem."
+      },
+      {
+        "unlockedAtReleaseIndex": 21,
+        "entryId": "captain-marvel",
+        "title": "1995 Origins",
+        "summary": "A young Fury teams with Carol Danvers and Talos, loses his left eye to Goose the Flerken, and names his initiative after Carol's call sign."
+      },
+      {
+        "unlockedAtReleaseIndex": 23,
+        "entryId": "spider-man-far-from-home",
+        "title": "Off-World Command",
+        "summary": "Post-credits reveal Talos covered for Fury on Earth while the real Fury runs an orbital space station staffed by Skrulls."
+      },
+      {
+        "unlockedAtReleaseIndex": 38,
+        "entryId": "secret-invasion-s1",
+        "title": "Return to S.A.B.E.R.",
+        "summary": "After losing Maria Hill and Talos stopping Gravik's Skrull rebellion, Fury returns to his S.A.B.E.R. station amid global anti-alien panic."
+      }
+    ]
+  },
+  {
+    "id": "loki",
+    "name": "Loki",
+    "category": "character",
+    "firstAppearanceReleaseIndex": 4,
+    "milestones": [
+      {
+        "unlockedAtReleaseIndex": 4,
+        "entryId": "thor",
+        "title": "Fall From the Bifrost",
+        "summary": "Discovering he is an adopted Frost Giant, Loki sabotages Thor and falls into the cosmic abyss—only to resurface influencing Dr. Selvig."
+      },
+      {
+        "unlockedAtReleaseIndex": 6,
+        "entryId": "the-avengers",
+        "title": "Battle of New York",
+        "summary": "Armed with a Scepter and Chitauri army, Loki attacks Manhattan before being defeated and dragged back to Asgard."
+      },
+      {
+        "unlockedAtReleaseIndex": 8,
+        "entryId": "thor-dark-world",
+        "title": "Usurping the Throne",
+        "summary": "Faking his death after Frigga's murder, Loki secretly impersonates Odin to rule Asgard."
+      },
+      {
+        "unlockedAtReleaseIndex": 17,
+        "entryId": "thor-ragnarok",
+        "title": "Brother Reconciled",
+        "summary": "Exposed by Thor, Loki helps trigger Ragnarok against Hela—quietly pocketing the Tesseract right before Asgard burns."
+      },
+      {
+        "unlockedAtReleaseIndex": 19,
+        "entryId": "avengers-infinity-war",
+        "title": "Main Timeline Death",
+        "summary": "Surrendering the Tesseract to save Thor, main-timeline Loki dies permanently at Thanos's hands."
+      },
+      {
+        "unlockedAtReleaseIndex": 22,
+        "entryId": "avengers-endgame",
+        "title": "2012 Escape",
+        "summary": "During the 2012 Time Heist chaos, an alternate Loki picks up the Tesseract and vanishes."
+      },
+      {
+        "unlockedAtReleaseIndex": 26,
+        "entryId": "loki-s1",
+        "title": "Discovering the TVA",
+        "summary": "Arrested by the TVA, 2012 Loki partners with Mobius and Sylvie and witnesses Sylvie shatter the Sacred Timeline."
+      },
+      {
+        "unlockedAtReleaseIndex": 39,
+        "entryId": "loki-s2",
+        "title": "God Loki of Yggdrasil",
+        "summary": "Mastering time-slipping, Loki destroys the Temporal Loom and ascends the throne at the End of Time to hold the Multiverse alive."
+      },
+      {
+        "unlockedAtReleaseIndex": 46,
+        "entryId": "avengers-doomsday",
+        "title": "Murdered by Doom",
+        "summary": "Steve and Thor find the TVA shattered and God Loki already dead—his \"World Heart\" ripped out by Doctor Doom."
+      }
+    ]
+  },
+  {
+    "id": "bucky-barnes",
+    "name": "Bucky Barnes",
+    "category": "character",
+    "firstAppearanceReleaseIndex": 5,
+    "milestones": [
+      {
+        "unlockedAtReleaseIndex": 5,
+        "entryId": "captain-america-first-avenger",
+        "title": "Presumed Lost in Action",
+        "summary": "Steve Rogers's loyal childhood friend fights beside him in the Howling Commandos before falling into an Alpine gorge and being presumed dead."
+      },
+      {
+        "unlockedAtReleaseIndex": 9,
+        "entryId": "captain-america-winter-soldier",
+        "title": "The Winter Soldier",
+        "summary": "Revealed to have survived under HYDRA brainwashing as a cybernetic assassin, Bucky saves Steve from the Potomac and begins recovering memories."
+      },
+      {
+        "unlockedAtReleaseIndex": 18,
+        "entryId": "black-panther",
+        "title": "Cured in Wakanda",
+        "summary": "Following Civil War, Shuri purges HYDRA's conditioning completely; Wakandans call Bucky \"White Wolf.\""
+      },
+      {
+        "unlockedAtReleaseIndex": 25,
+        "entryId": "falcon-winter-soldier-s1",
+        "title": "Making Amends",
+        "summary": "Bucky partners with Sam Wilson, helps him reclaim the shield, and begins confronting people scarred by his past."
+      },
+      {
+        "unlockedAtReleaseIndex": 43,
+        "entryId": "thunderbolts",
+        "title": "Congressman & New Avenger",
+        "summary": "Serving as a U.S. Congressman investigating Valentina, Bucky unites with the outcasts who become The New Avengers."
+      }
+    ]
+  },
+  {
+    "id": "sam-wilson",
+    "name": "Sam Wilson",
+    "category": "character",
+    "firstAppearanceReleaseIndex": 9,
+    "milestones": [
+      {
+        "unlockedAtReleaseIndex": 9,
+        "entryId": "captain-america-winter-soldier",
+        "title": "Falcon Takes Flight",
+        "summary": "A pararescue veteran, Sam dusts off his EXO-7 flight pack to help Steve and Natasha expose HYDRA."
+      },
+      {
+        "unlockedAtReleaseIndex": 11,
+        "entryId": "avengers-age-of-ultron",
+        "title": "Official Avenger",
+        "summary": "Sam joins the new Avengers roster training at the Upstate New York Compound."
+      },
+      {
+        "unlockedAtReleaseIndex": 22,
+        "entryId": "avengers-endgame",
+        "title": "Inheriting the Shield",
+        "summary": "Returning from The Blip to lead the \"On your left\" charge, Sam receives Captain America's shield from elderly Steve Rogers."
+      },
+      {
+        "unlockedAtReleaseIndex": 25,
+        "entryId": "falcon-winter-soldier-s1",
+        "title": "Captain America",
+        "summary": "Overcoming self-doubt and honoring Isaiah Bradley, Sam officially accepts the Captain America mantle and passes his wings to Joaquin Torres."
+      },
+      {
+        "unlockedAtReleaseIndex": 42,
+        "entryId": "captain-america-brave-new-world",
+        "title": "Rebuilding the Avengers",
+        "summary": "After talking down Red Hulk and uncovering Samuel Sterns's plot, Sam commits to assembling a new Avengers team—and receives Sterns's chilling warning."
+      },
+      {
+        "unlockedAtReleaseIndex": 43,
+        "entryId": "thunderbolts",
+        "title": "Rival Avengers Dispute",
+        "summary": "Post-credits note Sam is contesting Valentina's \"New Avengers\" trademark claim."
+      }
+    ]
+  },
+  {
+    "id": "wanda-maximoff",
+    "name": "Wanda Maximoff",
+    "category": "character",
+    "firstAppearanceReleaseIndex": 9,
+    "milestones": [
+      {
+        "unlockedAtReleaseIndex": 9,
+        "entryId": "captain-america-winter-soldier",
+        "title": "Enhanced Sokovian Twin",
+        "summary": "Glance inside Baron von Strucker's Sokovian fortress reveals Wanda and her twin brother Pietro enhanced by Loki's Scepter."
+      },
+      {
+        "unlockedAtReleaseIndex": 11,
+        "entryId": "avengers-age-of-ultron",
+        "title": "Defecting to the Avengers",
+        "summary": "After losing Pietro in the Battle of Sokovia, Wanda joins the Avengers roster."
+      },
+      {
+        "unlockedAtReleaseIndex": 19,
+        "entryId": "avengers-infinity-war",
+        "title": "Unbearable Loss",
+        "summary": "Forced to destroy Vision's Mind Stone only for Thanos to rewind time and kill Vision again, Wanda turns to dust in Wakanda."
+      },
+      {
+        "unlockedAtReleaseIndex": 24,
+        "entryId": "wandavision-s1",
+        "title": "The Scarlet Witch",
+        "summary": "Trapping Westview in a grief-driven Hex, Wanda awakens as the Scarlet Witch, frees the town, and claims the Darkhold spellbook."
+      },
+      {
+        "unlockedAtReleaseIndex": 32,
+        "entryId": "doctor-strange-multiverse-of-madness",
+        "title": "Mount Wundagore",
+        "summary": "Corrupted by the Darkhold, Wanda hunts America Chavez before repenting and collapsing Mount Wundagore to destroy every Darkhold."
+      },
+      {
+        "unlockedAtReleaseIndex": 46,
+        "entryId": "avengers-doomsday",
+        "title": "Captured by Doom",
+        "summary": "Drained of her chaos magic by Doctor Doom to fuel the creation of Battleworld."
+      }
+    ]
+  },
+  {
+    "id": "vision",
+    "name": "Vision",
+    "category": "character",
+    "firstAppearanceReleaseIndex": 11,
+    "milestones": [
+      {
+        "unlockedAtReleaseIndex": 11,
+        "entryId": "avengers-age-of-ultron",
+        "title": "Born of J.A.R.V.I.S. & Mind Stone",
+        "summary": "Created in Ultron's Vibranium body and powered by the Mind Stone, Vision lifts Mjolnir and defeats the last Ultron drone."
+      },
+      {
+        "unlockedAtReleaseIndex": 19,
+        "entryId": "avengers-infinity-war",
+        "title": "Killed Twice",
+        "summary": "Destroyed by Wanda to stop Thanos, only to be rewound with the Time Stone and torn apart for the Mind Stone."
+      },
+      {
+        "unlockedAtReleaseIndex": 24,
+        "entryId": "wandavision-s1",
+        "title": "White Vision Awakens",
+        "summary": "Wanda's Hex Vision restores the memories of S.W.O.R.D.'s rebuilt White Vision, who flies off into the unknown."
+      }
+    ]
+  },
+  {
+    "id": "peter-parker",
+    "name": "Peter Parker / Spider-Man",
+    "category": "character",
+    "firstAppearanceReleaseIndex": 13,
+    "milestones": [
+      {
+        "unlockedAtReleaseIndex": 13,
+        "entryId": "captain-america-civil-war",
+        "title": "Recruited From Queens",
+        "summary": "Tony Stark recruits teenager Peter Parker to join the airport battle in Germany and upgrades his web-shooters."
+      },
+      {
+        "unlockedAtReleaseIndex": 16,
+        "entryId": "spider-man-homecoming",
+        "title": "Friendly Neighborhood",
+        "summary": "Peter defeats Vulture, turns down full Avengers membership, and gets caught unmasking by Aunt May."
+      },
+      {
+        "unlockedAtReleaseIndex": 23,
+        "entryId": "spider-man-far-from-home",
+        "title": "Publicly Unmasked",
+        "summary": "After defeating Mysterio's illusions, J. Jonah Jameson broadcasts doctored footage framing Peter for murder and revealing his identity."
+      },
+      {
+        "unlockedAtReleaseIndex": 31,
+        "entryId": "spider-man-no-way-home",
+        "title": "Forgotten by Everyone",
+        "summary": "Following Aunt May's death and a Multiverse rescue alongside two Spider-Man variants, Peter erases himself from everyone's memory to seal the sky."
+      },
+      {
+        "unlockedAtReleaseIndex": 45,
+        "entryId": "spider-man-brand-new-day",
+        "title": "Brand New Day",
+        "summary": "Evolving organic webbing after four isolated years, Peter crosses paths with Jean Grey, Punisher, and Savage Hulk before choosing to reconnect with Ned."
+      }
+    ]
+  },
+  {
+    "id": "stephen-strange",
+    "name": "Dr. Stephen Strange",
+    "category": "character",
+    "firstAppearanceReleaseIndex": 14,
+    "milestones": [
+      {
+        "unlockedAtReleaseIndex": 14,
+        "entryId": "doctor-strange",
+        "title": "Master of the New York Sanctum",
+        "summary": "A ruined surgeon learns the Mystic Arts at Kamar-Taj, traps Dormammu with the Time Stone, and guards the New York Sanctum."
+      },
+      {
+        "unlockedAtReleaseIndex": 19,
+        "entryId": "avengers-infinity-war",
+        "title": "One Winning Future",
+        "summary": "Seeing victory in just 1 of 14,000,605 futures, Strange trades the Time Stone to save Tony Stark before turning to dust."
+      },
+      {
+        "unlockedAtReleaseIndex": 31,
+        "entryId": "spider-man-no-way-home",
+        "title": "Cracked Spell",
+        "summary": "Deferring to Sorcerer Supreme Wong, Strange casts the spell that accidentally opens the Multiverse—and later wipes Peter Parker's identity."
+      },
+      {
+        "unlockedAtReleaseIndex": 32,
+        "entryId": "doctor-strange-multiverse-of-madness",
+        "title": "Third Eye & Clea",
+        "summary": "Stopping Wanda from capturing America Chavez, Strange develops a third eye and departs with Clea to fix an Incursion."
+      },
+      {
+        "unlockedAtReleaseIndex": 45,
+        "entryId": "spider-man-brand-new-day",
+        "title": "Warning Wong (Extended Cut)",
+        "summary": "In the extended re-release post-credits scene, Strange bursts back into the Sanctum warning Wong that Doctor Doom is abducting heavy-hitters."
+      }
+    ]
+  },
+  {
+    "id": "carol-danvers",
+    "name": "Carol Danvers / Captain Marvel",
+    "category": "character",
+    "firstAppearanceReleaseIndex": 21,
+    "milestones": [
+      {
+        "unlockedAtReleaseIndex": 21,
+        "entryId": "captain-marvel",
+        "title": "Higher, Further, Faster",
+        "summary": "Imbued with Tesseract energy in 1989, Carol reclaims her memory in 1995, leaves Fury her emergency pager, and departs to help the Skrulls."
+      },
+      {
+        "unlockedAtReleaseIndex": 22,
+        "entryId": "avengers-endgame",
+        "title": "Answering the Pager",
+        "summary": "Carol rescues Tony Stark from space and destroys Thanos's flagship during the final battle."
+      },
+      {
+        "unlockedAtReleaseIndex": 40,
+        "entryId": "the-marvels",
+        "title": "Reigniting Hala",
+        "summary": "Quantum-entangled with Monica Rambeau and Kamala Khan, Carol stops Dar-Benn and flies into Hala's dying sun to restore it."
+      }
+    ]
+  },
+  {
+    "id": "scott-lang",
+    "name": "Scott Lang / Ant-Man",
+    "category": "character",
+    "firstAppearanceReleaseIndex": 12,
+    "milestones": [
+      {
+        "unlockedAtReleaseIndex": 12,
+        "entryId": "ant-man",
+        "title": "First Escape From Subatomic",
+        "summary": "Recruited by Hank Pym, Scott defeats Yellowjacket and proves survival and escape from the Quantum Realm are possible."
+      },
+      {
+        "unlockedAtReleaseIndex": 20,
+        "entryId": "ant-man-and-the-wasp",
+        "title": "Trapped During The Snap",
+        "summary": "After rescuing Janet van Dyne, Scott is stranded inside the Quantum Realm when Hank, Janet, and Hope dust away."
+      },
+      {
+        "unlockedAtReleaseIndex": 22,
+        "entryId": "avengers-endgame",
+        "title": "Time Heist Spark",
+        "summary": "Freed five years later by a rat, Scott pitches the Quantum Realm Time Heist that brings half the universe back."
+      },
+      {
+        "unlockedAtReleaseIndex": 36,
+        "entryId": "ant-man-quantumania",
+        "title": "Defeating Exiled Kang",
+        "summary": "Pulled into the Quantum Realm with his family, Scott and Hope knock Kang the Conqueror into his imploding core."
+      },
+      {
+        "unlockedAtReleaseIndex": 46,
+        "entryId": "avengers-doomsday",
+        "title": "Heroic Final Call",
+        "summary": "Scott sacrifices himself inside Earth-828's plasma cannon to blow it up from within, sharing one last emotional call with Cassie."
+      }
+    ]
+  },
+  {
+    "id": "black-panther",
+    "name": "Black Panther (Mantle)",
+    "category": "character",
+    "firstAppearanceReleaseIndex": 13,
+    "milestones": [
+      {
+        "unlockedAtReleaseIndex": 13,
+        "entryId": "captain-america-civil-war",
+        "title": "T'Challa Enters the World",
+        "summary": "Following King T'Chaka's death in Vienna, Prince T'Challa captures Zemo and grants Bucky Barnes sanctuary in Wakanda."
+      },
+      {
+        "unlockedAtReleaseIndex": 18,
+        "entryId": "black-panther",
+        "title": "Opening Wakanda",
+        "summary": "Crowned King, T'Challa survives Killmonger's coup (which burns the Heart-Shaped Herbs) and reveals Wakanda to the United Nations."
+      },
+      {
+        "unlockedAtReleaseIndex": 35,
+        "entryId": "black-panther-wakanda-forever",
+        "title": "Shuri Carries the Legacy",
+        "summary": "Following T'Challa's passing, Shuri synthesizes a new Heart-Shaped Herb, stops Namor, and meets T'Challa's secret son Toussaint."
+      }
+    ]
+  },
+  {
+    "id": "thanos",
+    "name": "Thanos",
+    "category": "character",
+    "firstAppearanceReleaseIndex": 6,
+    "milestones": [
+      {
+        "unlockedAtReleaseIndex": 6,
+        "entryId": "the-avengers",
+        "title": "Shadow Behind Loki",
+        "summary": "The Other kneels before Thanos, revealing him as the menacing mastermind behind Loki's failed invasion."
+      },
+      {
+        "unlockedAtReleaseIndex": 11,
+        "entryId": "avengers-age-of-ultron",
+        "title": "I'll Do It Myself",
+        "summary": "Thanos retrieves a golden Infinity Gauntlet and vows to gather the Stones personally."
+      },
+      {
+        "unlockedAtReleaseIndex": 19,
+        "entryId": "avengers-infinity-war",
+        "title": "The Snap",
+        "summary": "Sacrificing Gamora for the Soul Stone, Thanos collects all six Infinity Stones and erases half of all life."
+      },
+      {
+        "unlockedAtReleaseIndex": 22,
+        "entryId": "avengers-endgame",
+        "title": "Fall of Both Versions",
+        "summary": "Decapitated by Thor in 2018, his 2014 counterpart invades 2023 and is dusted forever by Tony Stark's snap."
+      }
+    ]
+  },
+  {
+    "id": "yelena-belova",
+    "name": "Yelena Belova",
+    "category": "character",
+    "firstAppearanceReleaseIndex": 27,
+    "milestones": [
+      {
+        "unlockedAtReleaseIndex": 27,
+        "entryId": "black-widow",
+        "title": "Freeing the Widows",
+        "summary": "Natasha's adoptive sister helps destroy the Red Room—and is later handed a false hit contract on Clint Barton by Valentina."
+      },
+      {
+        "unlockedAtReleaseIndex": 30,
+        "entryId": "hawkeye-s1",
+        "title": "Truth About Natasha",
+        "summary": "Yelena spares Clint Barton after learning Natasha chose her own sacrifice on Vormir."
+      },
+      {
+        "unlockedAtReleaseIndex": 43,
+        "entryId": "thunderbolts",
+        "title": "Heart of the New Avengers",
+        "summary": "Leading the disgraced team through The Void to save Bob Reynolds, Yelena steps into the spotlight as a New Avenger."
+      }
+    ]
+  },
+  {
+    "id": "doctor-doom",
+    "name": "Victor von Doom / Doctor Doom",
+    "category": "character",
+    "firstAppearanceReleaseIndex": 44,
+    "milestones": [
+      {
+        "unlockedAtReleaseIndex": 44,
+        "entryId": "fantastic-four-first-steps",
+        "title": "Arrival at the Baxter Building",
+        "summary": "Four years after Galactus's defeat on Earth-828, a cloaked figure holding a metallic mask kneels beside Franklin Richards (face not fully shown)."
+      },
+      {
+        "unlockedAtReleaseIndex": 45,
+        "entryId": "spider-man-brand-new-day",
+        "title": "Targeting Heavy-Hitters (Extended Cut)",
+        "summary": "Strange warns Wong that Doctor Doom is driving incursions and abducting key heroes including Bruce Banner and Carol Danvers."
+      },
+      {
+        "unlockedAtReleaseIndex": 46,
+        "entryId": "avengers-doomsday",
+        "title": "God Emperor Doom",
+        "summary": "Blaming Steve and Peggy for the tragedy that killed his family, Doom murders God Loki, blasts Thor, consumes James Rogers's essence, and rules Battleworld."
+      }
+    ]
+  },
+  {
+    "id": "arc-reactor",
+    "name": "Arc Reactor",
+    "category": "artifact",
+    "firstAppearanceReleaseIndex": 1,
+    "milestones": [
+      {
+        "unlockedAtReleaseIndex": 1,
+        "entryId": "iron-man",
+        "title": "Miniaturized Clean Energy",
+        "summary": "Originally scaled up by Howard Stark, Tony miniaturizes the Arc Reactor in captivity to power his heart magnet and Iron Man armor."
+      },
+      {
+        "unlockedAtReleaseIndex": 3,
+        "entryId": "iron-man-2",
+        "title": "New Non-Toxic Element",
+        "summary": "Tony replaces the toxic palladium core with a clean element encoded in his father's 1974 Stark Expo model."
+      },
+      {
+        "unlockedAtReleaseIndex": 7,
+        "entryId": "iron-man-3",
+        "title": "Removed From Tony's Chest",
+        "summary": "Following surgery to remove his shrapnel, Tony tosses his chest Arc Reactor into the ocean."
+      }
+    ]
+  },
+  {
+    "id": "mjolnir",
+    "name": "Mjolnir",
+    "category": "artifact",
+    "firstAppearanceReleaseIndex": 3,
+    "milestones": [
+      {
+        "unlockedAtReleaseIndex": 3,
+        "entryId": "iron-man-2",
+        "title": "Found in New Mexico",
+        "summary": "Agent Coulson discovers an unexplained engraved hammer sitting inside a guarded desert impact crater."
+      },
+      {
+        "unlockedAtReleaseIndex": 4,
+        "entryId": "thor",
+        "title": "The Worthiness Enchantment",
+        "summary": "Odin binds Thor's hammer so only the worthy may wield its power."
+      },
+      {
+        "unlockedAtReleaseIndex": 11,
+        "entryId": "avengers-age-of-ultron",
+        "title": "Lifted by Vision",
+        "summary": "Only moments after waking, Vision casually hands Mjolnir to a stunned Thor."
+      },
+      {
+        "unlockedAtReleaseIndex": 17,
+        "entryId": "thor-ragnarok",
+        "title": "Shattered by Hela",
+        "summary": "Thor's hidden sister Hela catches Mjolnir in mid-air and shatters it into fragments."
+      },
+      {
+        "unlockedAtReleaseIndex": 22,
+        "entryId": "avengers-endgame",
+        "title": "Wielded by Steve Rogers",
+        "summary": "Borrowing 2013's Mjolnir, Steve Rogers proves worthy to command Thor's lightning against Thanos."
+      },
+      {
+        "unlockedAtReleaseIndex": 34,
+        "entryId": "thor-love-and-thunder",
+        "title": "Reassembled by Love & Thor",
+        "summary": "The shards reform to empower Jane Foster as Mighty Thor before returning to Thor's side."
+      }
+    ]
+  },
+  {
+    "id": "vibranium-shield",
+    "name": "Captain America's Shield",
+    "category": "artifact",
+    "firstAppearanceReleaseIndex": 5,
+    "milestones": [
+      {
+        "unlockedAtReleaseIndex": 5,
+        "entryId": "captain-america-first-avenger",
+        "title": "Forged From Vibranium",
+        "summary": "Howard Stark hands Steve Rogers a prototype circular shield made from rare vibration-absorbing Vibranium."
+      },
+      {
+        "unlockedAtReleaseIndex": 13,
+        "entryId": "captain-america-civil-war",
+        "title": "Left Behind in Siberia",
+        "summary": "Told he doesn't deserve his father's shield, Steve drops it and walks away with Bucky."
+      },
+      {
+        "unlockedAtReleaseIndex": 22,
+        "entryId": "avengers-endgame",
+        "title": "Passed to Sam Wilson",
+        "summary": "Destroyed by Thanos's blade in 2023, a freshly sourced shield is gifted by elderly Steve to Sam Wilson."
+      },
+      {
+        "unlockedAtReleaseIndex": 25,
+        "entryId": "falcon-winter-soldier-s1",
+        "title": "Sam's Choice",
+        "summary": "After reclaiming it from John Walker, Sam carries the shield proudly as the new Captain America."
+      }
+    ]
+  },
+  {
+    "id": "tesseract",
+    "name": "The Tesseract",
+    "category": "artifact",
+    "firstAppearanceReleaseIndex": 4,
+    "milestones": [
+      {
+        "unlockedAtReleaseIndex": 4,
+        "entryId": "thor",
+        "title": "S.H.I.E.L.D.'s Blue Cube",
+        "summary": "Nick Fury reveals the glowing blue cube to Dr. Selvig as Loki secretly eyes it through a mirror."
+      },
+      {
+        "unlockedAtReleaseIndex": 5,
+        "entryId": "captain-america-first-avenger",
+        "title": "World War II Weapon",
+        "summary": "Stolen from Norway by Red Skull, the cube powers HYDRA weaponry before vanishing into the ocean and being recovered by Howard Stark."
+      },
+      {
+        "unlockedAtReleaseIndex": 6,
+        "entryId": "the-avengers",
+        "title": "Portal to Earth",
+        "summary": "Loki uses the Tesseract to open the Chitauri wormhole over Manhattan; Thor carries both back to Asgard."
+      },
+      {
+        "unlockedAtReleaseIndex": 11,
+        "entryId": "avengers-age-of-ultron",
+        "title": "Identified as the Space Stone",
+        "summary": "Thor's vision confirms the Tesseract houses the blue Space Stone."
+      },
+      {
+        "unlockedAtReleaseIndex": 19,
+        "entryId": "avengers-infinity-war",
+        "title": "Crushed by Thanos",
+        "summary": "Seized from Loki aboard the Statesman, Thanos shatters the cube to slot the Space Stone into his gauntlet."
+      }
+    ]
+  },
+  {
+    "id": "infinity-stones",
+    "name": "Infinity Stones",
+    "category": "artifact",
+    "firstAppearanceReleaseIndex": 8,
+    "milestones": [
+      {
+        "unlockedAtReleaseIndex": 8,
+        "entryId": "thor-dark-world",
+        "title": "Named for the First Time",
+        "summary": "Volstagg tells The Collector that both the Tesseract and the Aether are Infinity Stones—leaving five more for The Collector to whisper about."
+      },
+      {
+        "unlockedAtReleaseIndex": 10,
+        "entryId": "guardians-of-the-galaxy",
+        "title": "Origin & Power Stone",
+        "summary": "The Collector reveals the cosmic creation of all six Stones and identifies the Orb as the purple Power Stone."
+      },
+      {
+        "unlockedAtReleaseIndex": 11,
+        "entryId": "avengers-age-of-ultron",
+        "title": "Mind & Space Confirmed",
+        "summary": "Thor's vision identifies the gem inside Loki's Scepter as the yellow Mind Stone and the Tesseract as the Space Stone."
+      },
+      {
+        "unlockedAtReleaseIndex": 14,
+        "entryId": "doctor-strange",
+        "title": "Fifth Stone: Time",
+        "summary": "Wong confirms Doctor Strange's Eye of Agamotto houses the green Time Stone."
+      },
+      {
+        "unlockedAtReleaseIndex": 19,
+        "entryId": "avengers-infinity-war",
+        "title": "All Six United",
+        "summary": "Claiming the Soul Stone on Vormir, Thanos unites every Stone and snaps half of life to dust."
+      },
+      {
+        "unlockedAtReleaseIndex": 22,
+        "entryId": "avengers-endgame",
+        "title": "Destroyed & Returned",
+        "summary": "Reduced to atoms in 2018, past versions borrowed during the Time Heist undo The Snap before Steve returns them to their timelines."
+      }
+    ]
+  },
+  {
+    "id": "darkhold",
+    "name": "The Darkhold",
+    "category": "artifact",
+    "firstAppearanceReleaseIndex": 24,
+    "milestones": [
+      {
+        "unlockedAtReleaseIndex": 24,
+        "entryId": "wandavision-s1",
+        "title": "Claimed by Wanda",
+        "summary": "Taking the ancient Book of the Damned from Agatha Harkness, Wanda begins studying it in seclusion."
+      },
+      {
+        "unlockedAtReleaseIndex": 32,
+        "entryId": "doctor-strange-multiverse-of-madness",
+        "title": "Destroyed Across Realities",
+        "summary": "Realizing the book corrupted her, Wanda collapses Mount Wundagore to erase every copy of the Darkhold across the Multiverse."
+      }
+    ]
+  },
+  {
+    "id": "shield",
+    "name": "S.H.I.E.L.D.",
+    "category": "organization",
+    "firstAppearanceReleaseIndex": 1,
+    "milestones": [
+      {
+        "unlockedAtReleaseIndex": 1,
+        "entryId": "iron-man",
+        "title": "Covert Debut",
+        "summary": "Agent Coulson and Director Nick Fury monitor Tony Stark under the newly shortened acronym S.H.I.E.L.D."
+      },
+      {
+        "unlockedAtReleaseIndex": 3,
+        "entryId": "iron-man-2",
+        "title": "Howard Stark's Founding Role",
+        "summary": "Fury discloses Tony's father helped found S.H.I.E.L.D. decades earlier."
+      },
+      {
+        "unlockedAtReleaseIndex": 6,
+        "entryId": "the-avengers",
+        "title": "Phase 2 Secrets",
+        "summary": "Caught building Tesseract weapons under the World Security Council, S.H.I.E.L.D. still pulls the Avengers together for New York."
+      },
+      {
+        "unlockedAtReleaseIndex": 9,
+        "entryId": "captain-america-winter-soldier",
+        "title": "Dismantled Publicly",
+        "summary": "Exposing HYDRA embedded inside since day one, Steve and Natasha dump every classified file online, ending S.H.I.E.L.D."
+      }
+    ]
+  },
+  {
+    "id": "hydra",
+    "name": "HYDRA",
+    "category": "organization",
+    "firstAppearanceReleaseIndex": 5,
+    "milestones": [
+      {
+        "unlockedAtReleaseIndex": 5,
+        "entryId": "captain-america-first-avenger",
+        "title": "World War II Threat",
+        "summary": "Red Skull's deep-science division harnesses the Tesseract before Steve Rogers seemingly destroys its leadership."
+      },
+      {
+        "unlockedAtReleaseIndex": 9,
+        "entryId": "captain-america-winter-soldier",
+        "title": "Hidden Parasite",
+        "summary": "Digitized Arnim Zola reveals HYDRA grew inside S.H.I.E.L.D. for 70 years and ran Project Insight and the Winter Soldier."
+      },
+      {
+        "unlockedAtReleaseIndex": 11,
+        "entryId": "avengers-age-of-ultron",
+        "title": "Sokovian Fortress Falls",
+        "summary": "The Avengers raid Baron von Strucker's last major European base to reclaim Loki's Scepter."
+      }
+    ]
+  },
+  {
+    "id": "avengers",
+    "name": "The Avengers",
+    "category": "organization",
+    "firstAppearanceReleaseIndex": 6,
+    "milestones": [
+      {
+        "unlockedAtReleaseIndex": 6,
+        "entryId": "the-avengers",
+        "title": "Original Six Formed",
+        "summary": "Iron Man, Captain America, Thor, Hulk, Black Widow, and Hawkeye unite to stop the Chitauri invasion."
+      },
+      {
+        "unlockedAtReleaseIndex": 13,
+        "entryId": "captain-america-civil-war",
+        "title": "Civil War Split",
+        "summary": "Torn apart by the Sokovia Accords and Zemo's manipulations, the team fractures into opposing camps."
+      },
+      {
+        "unlockedAtReleaseIndex": 22,
+        "entryId": "avengers-endgame",
+        "title": "Avengers Assemble",
+        "summary": "Portals bring every hero together to defeat Thanos—marking the end of the original era."
+      },
+      {
+        "unlockedAtReleaseIndex": 42,
+        "entryId": "captain-america-brave-new-world",
+        "title": "Sam Plans a Comeback",
+        "summary": "Sam Wilson commits to rebuilding the Avengers following the Red Hulk crisis."
+      },
+      {
+        "unlockedAtReleaseIndex": 43,
+        "entryId": "thunderbolts",
+        "title": "Two Rival Teams",
+        "summary": "Valentina unveils her outcasts as \"The New Avengers\" out of The Watchtower, sparking a trademark clash with Sam."
+      }
+    ]
+  },
+  {
+    "id": "ten-rings",
+    "name": "The Ten Rings",
+    "category": "organization",
+    "firstAppearanceReleaseIndex": 1,
+    "milestones": [
+      {
+        "unlockedAtReleaseIndex": 1,
+        "entryId": "iron-man",
+        "title": "Captors in Afghanistan",
+        "summary": "A militant cell calling itself the Ten Rings ambushes Tony Stark using weapons bought from Obadiah Stane."
+      },
+      {
+        "unlockedAtReleaseIndex": 7,
+        "entryId": "iron-man-3",
+        "title": "The Mandarin Decoy",
+        "summary": "Aldrich Killian hires actor Trevor Slattery to impersonate \"The Mandarin\" under the Ten Rings banner."
+      },
+      {
+        "unlockedAtReleaseIndex": 28,
+        "entryId": "shang-chi",
+        "title": "True Leader & Cosmic Beacon",
+        "summary": "Immortal founder Xu Wenwu passes the ten mystical rings to Shang-Chi (emitting an unknown space beacon) while Xialing takes over the empire."
+      }
+    ]
+  },
+  {
+    "id": "wakanda",
+    "name": "Wakanda",
+    "category": "organization",
+    "firstAppearanceReleaseIndex": 11,
+    "milestones": [
+      {
+        "unlockedAtReleaseIndex": 11,
+        "entryId": "avengers-age-of-ultron",
+        "title": "First Mention",
+        "summary": "Arms dealer Ulysses Klaue names elusive Wakanda as the real source of Vibranium."
+      },
+      {
+        "unlockedAtReleaseIndex": 18,
+        "entryId": "black-panther",
+        "title": "Out of the Shadows",
+        "summary": "Following Killmonger's uprising, King T'Challa reveals Wakanda's unmatched Vibranium civilization to the U.N."
+      },
+      {
+        "unlockedAtReleaseIndex": 35,
+        "entryId": "black-panther-wakanda-forever",
+        "title": "Truce With Talokan",
+        "summary": "Defending against Namor's underwater nation, Shuri restores the Black Panther mantle and yields the throne challenge to M'Baku."
+      }
+    ]
+  },
+  {
+    "id": "tva",
+    "name": "Time Variance Authority",
+    "category": "organization",
+    "firstAppearanceReleaseIndex": 26,
+    "milestones": [
+      {
+        "unlockedAtReleaseIndex": 26,
+        "entryId": "loki-s1",
+        "title": "Policing the Sacred Timeline",
+        "summary": "Revealed to be staffed by brainwashed variants under He Who Remains, the TVA fractures when Sylvie unleashes the Multiverse."
+      },
+      {
+        "unlockedAtReleaseIndex": 39,
+        "entryId": "loki-s2",
+        "title": "Reformed Watchkeepers",
+        "summary": "Freed by God Loki's sacrifice, Hunter B-15 leads a reformed TVA protecting free will and watching for dangerous threats."
+      },
+      {
+        "unlockedAtReleaseIndex": 41,
+        "entryId": "deadpool-and-wolverine",
+        "title": "Rogue Agent Stopped",
+        "summary": "Hunter B-15 arrests Mr. Paradox after Deadpool and Wolverine prevent Earth-10005's early destruction."
+      },
+      {
+        "unlockedAtReleaseIndex": 46,
+        "entryId": "avengers-doomsday",
+        "title": "Destroyed by Doom",
+        "summary": "Steve Rogers and Thor discover the TVA shattered at the End of Time."
+      }
+    ]
+  },
+  {
+    "id": "super-soldier-serum",
+    "name": "Super Soldier Serum",
+    "category": "concept",
+    "firstAppearanceReleaseIndex": 2,
+    "milestones": [
+      {
+        "unlockedAtReleaseIndex": 2,
+        "entryId": "incredible-hulk",
+        "title": "Failed Replicas",
+        "summary": "Gen. Ross chases gamma recreations of a WWII serum while Emil Blonsky takes an unstable military replica."
+      },
+      {
+        "unlockedAtReleaseIndex": 5,
+        "entryId": "captain-america-first-avenger",
+        "title": "The Original Formula",
+        "summary": "Dr. Abraham Erskine creates Steve Rogers; his assassination destroys the only true formula."
+      },
+      {
+        "unlockedAtReleaseIndex": 25,
+        "entryId": "falcon-winter-soldier-s1",
+        "title": "Modern Legacy",
+        "summary": "Isaiah Bradley's hidden suffering, Flag Smashers' serum, and John Walker's transformation show the formula's enduring danger."
+      }
+    ]
+  },
+  {
+    "id": "quantum-realm",
+    "name": "The Quantum Realm",
+    "category": "concept",
+    "firstAppearanceReleaseIndex": 12,
+    "milestones": [
+      {
+        "unlockedAtReleaseIndex": 12,
+        "entryId": "ant-man",
+        "title": "Subatomic Dimension",
+        "summary": "Where Janet van Dyne vanished in 1987—and where Scott Lang becomes the first person to escape alive."
+      },
+      {
+        "unlockedAtReleaseIndex": 20,
+        "entryId": "ant-man-and-the-wasp",
+        "title": "Janet Rescued & Time Vortexes",
+        "summary": "Hank rescues Janet after 30 years; moments later, Thanos's Snap strands Scott inside."
+      },
+      {
+        "unlockedAtReleaseIndex": 22,
+        "entryId": "avengers-endgame",
+        "title": "Gateway to Time Travel",
+        "summary": "Stark harnesses Quantum Realm navigation to enable the Time Heist."
+      },
+      {
+        "unlockedAtReleaseIndex": 36,
+        "entryId": "ant-man-quantumania",
+        "title": "Kang's Prison",
+        "summary": "Reveals an entire subterranean civilization ruled by exiled Kang the Conqueror."
+      }
+    ]
+  },
+  {
+    "id": "the-blip",
+    "name": "The Blip",
+    "category": "concept",
+    "firstAppearanceReleaseIndex": 22,
+    "milestones": [
+      {
+        "unlockedAtReleaseIndex": 22,
+        "entryId": "avengers-endgame",
+        "title": "Half the Universe Returns",
+        "summary": "Smart Hulk's October 2023 snap restores everyone erased five years earlier."
+      },
+      {
+        "unlockedAtReleaseIndex": 23,
+        "entryId": "spider-man-far-from-home",
+        "title": "Five-Year Age Gaps",
+        "summary": "Peter's classmates cope with awkward five-year age differences and mid-semester restarts."
+      },
+      {
+        "unlockedAtReleaseIndex": 29,
+        "entryId": "eternals",
+        "title": "Triggering The Emergence",
+        "summary": "The abrupt global population rebound sparks the energy surge awakening Celestial Tiamut."
+      }
+    ]
+  },
+  {
+    "id": "multiverse",
+    "name": "The Multiverse",
+    "category": "concept",
+    "firstAppearanceReleaseIndex": 14,
+    "milestones": [
+      {
+        "unlockedAtReleaseIndex": 14,
+        "entryId": "doctor-strange",
+        "title": "Endless Dimensions",
+        "summary": "The Ancient One opens Stephen Strange's mind to countless parallel planes and realities."
+      },
+      {
+        "unlockedAtReleaseIndex": 26,
+        "entryId": "loki-s1",
+        "title": "Sacred Timeline Shatters",
+        "summary": "Sylvie kills He Who Remains, unleashing infinitely branching alternate timelines."
+      },
+      {
+        "unlockedAtReleaseIndex": 31,
+        "entryId": "spider-man-no-way-home",
+        "title": "Crossing Universes",
+        "summary": "Doctor Strange's broken spell pulls Spider-Men and villains from other cinematic universes straight into New York."
+      },
+      {
+        "unlockedAtReleaseIndex": 32,
+        "entryId": "doctor-strange-multiverse-of-madness",
+        "title": "Earth-616 & Incursions",
+        "summary": "Earth-838 labels the MCU \"Earth-616\" and warns that colliding universes cause reality-ending Incursions."
+      },
+      {
+        "unlockedAtReleaseIndex": 41,
+        "entryId": "deadpool-and-wolverine",
+        "title": "Anchor Beings & Earth-10005",
+        "summary": "Introduces Anchor Beings sustaining alternate timelines like Fox's X-Men world."
+      },
+      {
+        "unlockedAtReleaseIndex": 46,
+        "entryId": "avengers-doomsday",
+        "title": "Collapse Into Battleworld",
+        "summary": "Earth-1438, Earth-1127, Earth-10005, Earth-828, and Earth-616 collide and collapse into God Emperor Doom's single patchwork planet."
+      }
+    ]
+  }
+]

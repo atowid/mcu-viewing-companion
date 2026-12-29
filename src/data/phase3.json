@@ -1,0 +1,1015 @@
+[
+  {
+    "id": "captain-america-civil-war",
+    "releaseIndex": 13,
+    "movieNumber": 13,
+    "tvSeason": null,
+    "title": "Captain America: Civil War",
+    "type": "movie",
+    "phase": 3,
+    "releaseDate": "2016-05-06",
+    "chronologicalPlacement": "Spring 2016",
+    "chronologicalOrder": 15,
+    "tier": "essential",
+    "runtimeOrEpisodes": "147 min",
+    "keyCast": [
+      { "actor": "Chris Evans", "character": "Steve Rogers / Captain America" },
+      { "actor": "Robert Downey Jr.", "character": "Tony Stark / Iron Man" },
+      { "actor": "Scarlett Johansson", "character": "Natasha Romanoff / Black Widow" },
+      { "actor": "Sebastian Stan", "character": "Bucky Barnes" },
+      { "actor": "Anthony Mackie", "character": "Sam Wilson / Falcon" },
+      { "actor": "Don Cheadle", "character": "James Rhodes / War Machine" },
+      { "actor": "Elizabeth Olsen", "character": "Wanda Maximoff" },
+      { "actor": "Paul Bettany", "character": "Vision" },
+      { "actor": "Jeremy Renner", "character": "Clint Barton / Hawkeye" },
+      { "actor": "Paul Rudd", "character": "Scott Lang / Ant-Man" },
+      { "actor": "Chadwick Boseman", "character": "T'Challa / Black Panther" },
+      { "actor": "Tom Holland", "character": "Peter Parker / Spider-Man" },
+      { "actor": "Daniel Brühl", "character": "Helmut Zemo" },
+      { "actor": "William Hurt", "character": "Secretary Thaddeus Ross" },
+      { "actor": "Emily VanCamp", "character": "Sharon Carter" },
+      { "actor": "Martin Freeman", "character": "Everett K. Ross" },
+      { "actor": "Marisa Tomei", "character": "May Parker" }
+    ],
+    "preWatchRefresher": [
+      "Remember the massive collateral damage in New York (#6), Washington D.C. (#9), and Sokovia (#11)—governments are running out of patience.",
+      "Recall from Ant-Man (#12)'s post-credits scene that Steve and Sam finally located Bucky Barnes while wary of \"the Accords.\"",
+      "Also remember Gen. Thaddeus Ross from The Incredible Hulk (#2) and the revelation in The Winter Soldier (#9) that HYDRA killed Howard and Maria Stark."
+    ],
+    "creditsAlert": "1 Mid-Credits Scene, 1 Post-Credits Scene — Stay to the very end.",
+    "afterWatchDebrief": {
+      "headlineTakeaways": [
+        "After a mission in Lagos against Brock Rumlow causes Wakandan casualties, Secretary Thaddeus Ross introduces the Sokovia Accords placing the Avengers under U.N. oversight—Tony signs, while Steve refuses.",
+        "A Vienna bombing kills King T'Chaka of Wakanda and frames Bucky Barnes, pulling Prince T'Challa (Black Panther) into the chase; the real mastermind is Sokovian survivor Helmut Zemo.",
+        "Tony recruits Queens teen Peter Parker (Spider-Man) and Sam recruits Scott Lang (Ant-Man); an airport battle in Germany leaves Rhodey paralyzed and Steve's allies imprisoned in The Raft.",
+        "In Siberia, Zemo reveals 1991 footage showing a brainwashed Bucky murdered Howard and Maria Stark—and Steve knew—sparking a brutal showdown between Tony, Steve, and Bucky before Steve drops his shield and walks away.",
+        "T'Challa captures Zemo instead of taking revenge; Steve breaks his team out of The Raft, sends Tony a burner phone, and T'Challa offers Bucky sanctuary in Wakanda."
+      ],
+      "callbacksToPrevious": [
+        {
+          "fromEntryId": "avengers-age-of-ultron",
+          "connectionText": "Zemo's entire revenge plot is driven by losing his family during the destruction of Sokovia."
+        },
+        {
+          "fromEntryId": "captain-america-winter-soldier",
+          "connectionText": "Follows through on HYDRA's 1991 murder of Howard and Maria Stark and brings back Brock Rumlow and Sharon Carter."
+        },
+        {
+          "fromEntryId": "ant-man",
+          "connectionText": "Pays off Sam's \"I know a guy\" line by pulling Scott Lang straight into Steve's team."
+        },
+        {
+          "fromEntryId": "incredible-hulk",
+          "connectionText": "Brings back Gen. Thaddeus Ross, now serving as U.S. Secretary of State."
+        }
+      ],
+      "newConceptsIntroduced": [
+        {
+          "term": "Sokovia Accords",
+          "explanation": "A U.N. framework requiring enhanced individuals and the Avengers to operate only under international authorization."
+        },
+        {
+          "term": "Black Panther (T'Challa)",
+          "explanation": "The warrior prince—and now King—of Wakanda, wearing a Vibranium-weave suit."
+        },
+        {
+          "term": "Spider-Man (Peter Parker)",
+          "explanation": "A resourceful Queens teenager with wall-crawling and web-shooting abilities recruited by Tony Stark."
+        },
+        {
+          "term": "The Raft",
+          "explanation": "A high-security, underwater maximum-security prison for enhanced detainees."
+        }
+      ],
+      "creditsBreakdown": [
+        {
+          "index": 1,
+          "timing": "mid-credits",
+          "label": "Mid-Credits Scene",
+          "summary": "Inside a Wakandan medical bay, Bucky voluntarily returns to cryostasis until scientists can purge HYDRA's conditioning. Steve asks T'Challa if he fears the world coming for him; T'Challa responds, \"Let them try.\"",
+          "significance": "Grants a rare first glimpse of Wakanda's hidden high-tech civilization and protects Bucky safely."
+        },
+        {
+          "index": 2,
+          "timing": "post-credits",
+          "label": "Post-Credits Scene",
+          "summary": "Back in Queens, Peter Parker hides his airport bruises from Aunt May before discovering his Stark-built web-shooter projects a glowing Spider-Signal onto his bedroom ceiling.",
+          "significance": "Confirms Peter is back in Queens adjusting to his upgraded tech from Tony Stark."
+        }
+      ],
+      "openQuestionsAtThisPoint": [
+        "Can the shattered Avengers ever reconcile if a major global threat appears?",
+        "Will Wakandan science actually manage to undo HYDRA's brainwashing on Bucky Barnes?",
+        "How will Peter Parker balance high school life with Stark's attention?"
+      ]
+    }
+  },
+  {
+    "id": "doctor-strange",
+    "releaseIndex": 14,
+    "movieNumber": 14,
+    "tvSeason": null,
+    "title": "Doctor Strange",
+    "type": "movie",
+    "phase": 3,
+    "releaseDate": "2016-11-04",
+    "chronologicalPlacement": "February 2016 – Early 2017",
+    "chronologicalOrder": 18,
+    "tier": "essential",
+    "runtimeOrEpisodes": "115 min",
+    "keyCast": [
+      { "actor": "Benedict Cumberbatch", "character": "Dr. Stephen Strange" },
+      { "actor": "Chiwetel Ejiofor", "character": "Karl Mordo" },
+      { "actor": "Tilda Swinton", "character": "The Ancient One" },
+      { "actor": "Benedict Wong", "character": "Wong" },
+      { "actor": "Mads Mikkelsen", "character": "Kaecilius" },
+      { "actor": "Rachel McAdams", "character": "Dr. Christine Palmer" },
+      { "actor": "Benedict Cumberbatch", "character": "Dormammu (voice)" },
+      { "actor": "Chris Hemsworth", "character": "Thor (mid-credits)" }
+    ],
+    "preWatchRefresher": [
+      "Remember the brief name-drop of \"Stephen Strange\" during Zola's Algorithm scene in Captain America: The Winter Soldier (#9)—this film finally introduces him.",
+      "Stay for both a mid-credits scene and a post-credits scene."
+    ],
+    "creditsAlert": "1 Mid-Credits Scene, 1 Post-Credits Scene — Stay to the very end.",
+    "afterWatchDebrief": {
+      "headlineTakeaways": [
+        "After a car crash destroys his hands, arrogant neurosurgeon Stephen Strange travels to Kamar-Taj seeking healing, where The Ancient One introduces him to the Mystic Arts and the Multiverse alongside Karl Mordo and Wong.",
+        "Rogue zealot Kaecilius attacks Earth's three protective Sanctums to merge the planet with Dormammu's Dark Dimension; The Ancient One is killed defending New York.",
+        "Using the Eye of Agamotto, Strange traps the timeless entity Dormammu in an infinite time loop until Dormammu agrees to withdraw and spare Earth.",
+        "Wong reveals the Eye of Agamotto houses the green Time Stone—the fifth Infinity Stone identified so far.",
+        "Disillusioned by the bending of natural law, Mordo walks away from Kamar-Taj, while Strange assumes stewardship of the New York Sanctum."
+      ],
+      "callbacksToPrevious": [
+        {
+          "fromEntryId": "captain-america-winter-soldier",
+          "connectionText": "Introduces Stephen Strange, whose name flashed briefly as a future target in Zola's Algorithm."
+        },
+        {
+          "fromEntryId": "guardians-of-the-galaxy",
+          "connectionText": "Adds the fifth Infinity Stone—the Time Stone—to the six-stone ledger first laid out by The Collector."
+        }
+      ],
+      "newConceptsIntroduced": [
+        {
+          "term": "The Mystic Arts & Sanctums",
+          "explanation": "Energy drawn from other dimensions to defend Earth from mystical threats via Sanctums in New York, London, and Hong Kong."
+        },
+        {
+          "term": "The Multiverse",
+          "explanation": "Countless parallel dimensions and alternate realities existing alongside Earth's physical universe, including the Astral Plane, Mirror Dimension, and Dark Dimension."
+        },
+        {
+          "term": "Time Stone (Eye of Agamotto)",
+          "explanation": "A green Infinity Stone capable of reversing, advancing, or looping time itself."
+        }
+      ],
+      "creditsBreakdown": [
+        {
+          "index": 1,
+          "timing": "mid-credits",
+          "label": "Mid-Credits Scene",
+          "summary": "At the New York Sanctum, Doctor Strange sits down with Thor over a refilling mug of beer and agrees to help locate Odin on Earth—provided Thor immediately takes Loki back to Asgard.",
+          "significance": "Shows Strange already policing Earth against supernatural visitors and brings Thor back into the picture."
+        },
+        {
+          "index": 2,
+          "timing": "post-credits",
+          "label": "Post-Credits Scene",
+          "summary": "Karl Mordo confronts Jonathan Pangborn, strips away the magic keeping him walking, and declares darkly that Earth has \"too many sorcerers.\"",
+          "significance": "Signals that Mordo has turned into an ideological threat against fellow magic users."
+        }
+      ],
+      "openQuestionsAtThisPoint": [
+        "How will Karl Mordo's crusade against sorcerers unfold?",
+        "Why is Odin missing on Earth, and how will Thor react when he learns Loki impersonated him?",
+        "Where is the sixth and final Infinity Stone?"
+      ]
+    }
+  },
+  {
+    "id": "guardians-of-the-galaxy-vol-2",
+    "releaseIndex": 15,
+    "movieNumber": 15,
+    "tvSeason": null,
+    "title": "Guardians of the Galaxy Vol. 2",
+    "type": "movie",
+    "phase": 3,
+    "releaseDate": "2017-05-05",
+    "chronologicalPlacement": "Late 2014",
+    "chronologicalOrder": 12,
+    "tier": "supplementary",
+    "runtimeOrEpisodes": "136 min",
+    "keyCast": [
+      { "actor": "Chris Pratt", "character": "Peter Quill / Star-Lord" },
+      { "actor": "Zoe Saldaña", "character": "Gamora" },
+      { "actor": "Dave Bautista", "character": "Drax" },
+      { "actor": "Bradley Cooper", "character": "Rocket (voice)" },
+      { "actor": "Vin Diesel", "character": "Baby Groot (voice)" },
+      { "actor": "Michael Rooker", "character": "Yondu Udonta" },
+      { "actor": "Karen Gillan", "character": "Nebula" },
+      { "actor": "Pom Klementieff", "character": "Mantis" },
+      { "actor": "Kurt Russell", "character": "Ego" },
+      { "actor": "Elizabeth Debicki", "character": "Ayesha" },
+      { "actor": "Sean Gunn", "character": "Kraglin" },
+      { "actor": "Sylvester Stallone", "character": "Stakar Ogord" }
+    ],
+    "preWatchRefresher": [
+      "Remember Guardians of the Galaxy (#10) ended with Nova Prime telling Peter Quill his father is an ancient, non-human being—and Nebula fleeing into space.",
+      "Also remember Baby Groot dancing in the pot.",
+      "Pack your patience: this film features FIVE scenes spread throughout the closing credits."
+    ],
+    "creditsAlert": "5 Credits Scenes (4 early/mid, 1 post-credits) — Stay to the very end.",
+    "afterWatchDebrief": {
+      "headlineTakeaways": [
+        "After angering the golden Sovereign race (led by Ayesha), the Guardians are rescued by Ego and his empathic attendant Mantis; Ego reveals he is Peter Quill's father and a Celestial who shaped a living planet.",
+        "Nebula confronts Gamora over their brutal childhood under Thanos, beginning an uneasy reconciliation.",
+        "Mantis warns the team that Ego plans \"The Expansion\" to consume the galaxy, and Ego casually confesses he planted the tumor that killed Peter's mother.",
+        "Destroying Ego's core extinguishes Peter's Celestial powers; Yondu sacrifices his life in space to save Peter, earning a grand Ravager funeral.",
+        "Mantis officially joins the Guardians, while Nebula sets off alone to hunt down and kill Thanos."
+      ],
+      "callbacksToPrevious": [
+        {
+          "fromEntryId": "guardians-of-the-galaxy",
+          "connectionText": "Resolves the mystery of Peter Quill's non-human father and continues the story of Baby Groot, Yondu, and Nebula just months later."
+        }
+      ],
+      "newConceptsIntroduced": [
+        {
+          "term": "The Sovereign",
+          "explanation": "A genetically engineered golden alien society led by High Priestess Ayesha."
+        },
+        {
+          "term": "Mantis",
+          "explanation": "An empath capable of sensing and calming emotions through touch, now travelling with the Guardians."
+        },
+        {
+          "term": "The Watchers",
+          "explanation": "Ancient, silent cosmic observers briefly seen listening to Stan Lee on an asteroid."
+        }
+      ],
+      "creditsBreakdown": [
+        {
+          "index": 1,
+          "timing": "mid-credits",
+          "label": "Early Credits Scene 1",
+          "summary": "Kraglin accidentally impales Drax's shoulder while clumsily practicing with Yondu's whistled Yaka Arrow.",
+          "significance": "Shows Kraglin inheriting Yondu's signature weapon."
+        },
+        {
+          "index": 2,
+          "timing": "mid-credits",
+          "label": "Mid-Credits Scene 2",
+          "summary": "Ravager leader Stakar Ogord reunites his old crew of captains—Martinex, Charlie-27, Aleta Ogord, Krugarr, and Mainframe—inspired by Yondu's sacrifice.",
+          "significance": "Revives an older generation of galactic Ravager captains."
+        },
+        {
+          "index": 3,
+          "timing": "mid-credits",
+          "label": "Mid-Credits Scene 3",
+          "summary": "In her golden chamber, Ayesha gazes at a sleek birthing pod built to destroy the Guardians and names its occupant \"Adam.\"",
+          "significance": "Introduces a powerful new Sovereign creation aimed straight at the Guardians."
+        },
+        {
+          "index": 4,
+          "timing": "mid-credits",
+          "label": "Late Credits Scene 4",
+          "summary": "Peter Quill sighs and scolds a moody, video-game-obsessed Teenage Groot for leaving vines scattered across his messy room.",
+          "significance": "Shows a noticeable jump forward in Groot's growth."
+        },
+        {
+          "index": 5,
+          "timing": "post-credits",
+          "label": "Post-Credits Scene 5",
+          "summary": "Stranded on an asteroid in a spacesuit, Stan Lee tries to keep telling stories while three giant Watchers calmly turn and walk away.",
+          "significance": "A lighthearted cosmic cameo."
+        }
+      ],
+      "openQuestionsAtThisPoint": [
+        "Who or what is Ayesha's \"Adam\" inside the golden birthing pod?",
+        "Will Nebula succeed in her solo mission to hunt down Thanos?",
+        "What adventures wait for Stakar Ogord's reunited Ravager captains?"
+      ]
+    }
+  },
+  {
+    "id": "spider-man-homecoming",
+    "releaseIndex": 16,
+    "movieNumber": 16,
+    "tvSeason": null,
+    "title": "Spider-Man: Homecoming",
+    "type": "movie",
+    "phase": 3,
+    "releaseDate": "2017-07-07",
+    "chronologicalPlacement": "Autumn 2016",
+    "chronologicalOrder": 17,
+    "tier": "supplementary",
+    "runtimeOrEpisodes": "133 min",
+    "keyCast": [
+      { "actor": "Tom Holland", "character": "Peter Parker / Spider-Man" },
+      { "actor": "Michael Keaton", "character": "Adrian Toomes / Vulture" },
+      { "actor": "Robert Downey Jr.", "character": "Tony Stark / Iron Man" },
+      { "actor": "Jon Favreau", "character": "Happy Hogan" },
+      { "actor": "Jacob Batalon", "character": "Ned Leeds" },
+      { "actor": "Zendaya", "character": "MJ" },
+      { "actor": "Marisa Tomei", "character": "Aunt May" },
+      { "actor": "Laura Harrier", "character": "Liz Toomes" },
+      { "actor": "Donald Glover", "character": "Aaron Davis" },
+      { "actor": "Michael Mando", "character": "Mac Gargan" },
+      { "actor": "Gwyneth Paltrow", "character": "Pepper Potts" }
+    ],
+    "preWatchRefresher": [
+      "Remember Peter Parker's debut in Captain America: Civil War (#13), where Tony Stark brought him to Germany and upgraded his web-shooters.",
+      "Also recall the alien Chitauri wreckage left across Manhattan after The Avengers (#6).",
+      "Note: An opening \"8 Years Later\" title card is a known editing slip—canonically this takes place about four years after the Battle of New York."
+    ],
+    "creditsAlert": "1 Mid-Credits Scene, 1 Post-Credits Scene — Stay to the very end.",
+    "afterWatchDebrief": {
+      "headlineTakeaways": [
+        "Shut out of salvage contracts in 2012 by Tony Stark's Department of Damage Control (DODC), Adrian Toomes builds an underground weapons ring out of leftover Chitauri gear as Vulture.",
+        "Desperate to prove himself as an Avenger, 15-year-old Peter investigates Toomes's dealers (meeting Aaron Davis and dangerous buyer Mac Gargan), nearly sinks the Staten Island Ferry, and has his high-tech suit confiscated by Tony.",
+        "Peter learns Toomes is the father of his homecoming date Liz and stops him from robbing a DODC jet moving gear out of the newly sold Avengers Tower.",
+        "Refusing Tony's offer to become a full-time Avenger (and turning down the sleek new Iron Spider suit), Peter chooses to remain a friendly neighborhood hero; Tony pivots the waiting press conference into proposing to Pepper Potts.",
+        "Back in his bedroom, Aunt May walks in just as Peter takes off his mask."
+      ],
+      "callbacksToPrevious": [
+        {
+          "fromEntryId": "the-avengers",
+          "connectionText": "Roots Vulture's entire grudge and alien-tech arsenal in the cleanup of the Battle of New York."
+        },
+        {
+          "fromEntryId": "captain-america-civil-war",
+          "connectionText": "Opens with Peter's excited smartphone vlog of the Germany airport clash and picks up directly afterward."
+        }
+      ],
+      "newConceptsIntroduced": [
+        {
+          "term": "Department of Damage Control (DODC)",
+          "explanation": "A joint U.S. government and Stark Industries agency tasked with securing dangerous alien technology and cleaning up superhero battles."
+        },
+        {
+          "term": "Sale of Avengers Tower",
+          "explanation": "Tony Stark sells his iconic Manhattan headquarters to an unnamed buyer, relocating remaining equipment upstate."
+        }
+      ],
+      "creditsBreakdown": [
+        {
+          "index": 1,
+          "timing": "mid-credits",
+          "label": "Mid-Credits Scene",
+          "summary": "Inside prison, scarred buyer Mac Gargan approaches Adrian Toomes saying friends outside want to kill Spider-Man and demands his real identity. Out of gratitude for Peter saving his life, Toomes lies that he doesn't know.",
+          "significance": "Leaves Mac Gargan furious and hungry for revenge against Spider-Man."
+        },
+        {
+          "index": 2,
+          "timing": "post-credits",
+          "label": "Post-Credits Scene",
+          "summary": "Steve Rogers appears in his classic uniform for another cheesy high-school PSA, cheerfully lecturing the audience on the value of patience.",
+          "significance": "A fourth-wall-breaking joke for everyone who sat through all the credits."
+        }
+      ],
+      "openQuestionsAtThisPoint": [
+        "Who bought Avengers Tower from Tony Stark?",
+        "How will Aunt May react to catching Peter unmasked in his Spider-Man suit?",
+        "Will Mac Gargan come after Spider-Man once he's out of prison?"
+      ]
+    }
+  },
+  {
+    "id": "thor-ragnarok",
+    "releaseIndex": 17,
+    "movieNumber": 17,
+    "tvSeason": null,
+    "title": "Thor: Ragnarok",
+    "type": "movie",
+    "phase": 3,
+    "releaseDate": "2017-11-03",
+    "chronologicalPlacement": "Late 2017",
+    "chronologicalOrder": 19,
+    "tier": "essential",
+    "runtimeOrEpisodes": "130 min",
+    "keyCast": [
+      { "actor": "Chris Hemsworth", "character": "Thor" },
+      { "actor": "Tom Hiddleston", "character": "Loki" },
+      { "actor": "Cate Blanchett", "character": "Hela" },
+      { "actor": "Mark Ruffalo", "character": "Bruce Banner / Hulk" },
+      { "actor": "Tessa Thompson", "character": "Valkyrie" },
+      { "actor": "Jeff Goldblum", "character": "The Grandmaster" },
+      { "actor": "Idris Elba", "character": "Heimdall" },
+      { "actor": "Karl Urban", "character": "Skurge" },
+      { "actor": "Anthony Hopkins", "character": "Odin" },
+      { "actor": "Taika Waititi", "character": "Korg (voice)" },
+      { "actor": "Benedict Cumberbatch", "character": "Doctor Strange (cameo)" },
+      { "actor": "Clancy Brown", "character": "Surtur (voice)" }
+    ],
+    "preWatchRefresher": [
+      "Remember Thor: The Dark World (#8) ended with Loki secretly impersonating Odin on Asgard's throne.",
+      "Recall Doctor Strange (#14)'s mid-credits scene, where Strange agreed to help Thor locate Odin on Earth.",
+      "Also remember the Hulk vanished aboard a Quinjet at the end of Avengers: Age of Ultron (#11)."
+    ],
+    "creditsAlert": "1 Mid-Credits Scene, 1 Post-Credits Scene — Stay to the very end.",
+    "afterWatchDebrief": {
+      "headlineTakeaways": [
+        "Thor exposes Loki's disguise and, with help from Doctor Strange, finds a dying Odin in Norway; Odin's death frees his secret firstborn, Hela, Goddess of Death, who shatters Mjolnir, conquers Asgard, and tosses Odin's vault Infinity Gauntlet aside as a \"fake.\"",
+        "Stranded on junk planet Sakaar (run by the eccentric Grandmaster), Thor teams up with exiled warrior Valkyrie, rock gladiator Korg, and the Hulk—who has remained transformed for two straight years.",
+        "Escaping back to Asgard, Thor loses his right eye in battle against Hela but unlocks his own innate lightning power without Mjolnir.",
+        "Realizing Hela draws strength from Asgard itself, Thor has Loki place Surtur's crown in the Eternal Flame to trigger Ragnarok—destroying Hela and physical Asgard while Loki quietly pockets the Tesseract from the vault.",
+        "Now King of the surviving Asgardian refugees aboard the Statesman, Thor sets course for Earth."
+      ],
+      "callbacksToPrevious": [
+        {
+          "fromEntryId": "thor-dark-world",
+          "connectionText": "Resolves Loki impersonating Odin and exposes what happened to the real king."
+        },
+        {
+          "fromEntryId": "doctor-strange",
+          "connectionText": "Incorporates the Sanctum meeting from Strange's mid-credits scene directly into Act 1."
+        },
+        {
+          "fromEntryId": "avengers-age-of-ultron",
+          "connectionText": "Finally reveals where the Hulk went after flying off in the stealth Quinjet."
+        }
+      ],
+      "newConceptsIntroduced": [
+        {
+          "term": "Ragnarok",
+          "explanation": "The prophesied destruction of Asgard by fire giant Surtur—used intentionally by Thor to stop Hela while saving Asgard's people."
+        },
+        {
+          "term": "Sakaar",
+          "explanation": "A trash-collecting wormhole planet ruled by the Grandmaster, featuring gladiatorial games."
+        },
+        {
+          "term": "Valkyrie & Korg",
+          "explanation": "Key new allies who fight beside Thor and escape aboard the Statesman."
+        }
+      ],
+      "creditsBreakdown": [
+        {
+          "index": 1,
+          "timing": "mid-credits",
+          "label": "Mid-Credits Scene",
+          "summary": "On the Statesman bridge, Thor wonders aloud what Earth will think of his giant alien refugee ship. Before Loki can answer, an unimaginably colossal dark warship glides directly into their path.",
+          "significance": "Leaves the surviving Asgardians suddenly trapped face-to-face with an overwhelming hostile vessel."
+        },
+        {
+          "index": 2,
+          "timing": "post-credits",
+          "label": "Post-Credits Scene",
+          "summary": "An overthrown Grandmaster climbs out of a wrecked escape craft surrounded by armed Sakaar rebels and nervously tries to declare their revolution a \"tie.\"",
+          "significance": "A comic coda wrapping up the revolt on Sakaar."
+        }
+      ],
+      "openQuestionsAtThisPoint": [
+        "Whose massive warship just intercepted the Statesman—and will Thor, Loki, Hulk, and the refugees survive?",
+        "Why did Loki secretly swipe the Tesseract from Asgard's vault right before it burned?",
+        "Where will the displaced people of Asgard build a new home?"
+      ]
+    }
+  },
+  {
+    "id": "black-panther",
+    "releaseIndex": 18,
+    "movieNumber": 18,
+    "tvSeason": null,
+    "title": "Black Panther",
+    "type": "movie",
+    "phase": 3,
+    "releaseDate": "2018-02-16",
+    "chronologicalPlacement": "Late Spring / Summer 2016",
+    "chronologicalOrder": 16,
+    "tier": "essential",
+    "runtimeOrEpisodes": "134 min",
+    "keyCast": [
+      { "actor": "Chadwick Boseman", "character": "T'Challa / Black Panther" },
+      { "actor": "Michael B. Jordan", "character": "Erik \"Killmonger\" Stevens / N'Jadaka" },
+      { "actor": "Lupita Nyong'o", "character": "Nakia" },
+      { "actor": "Danai Gurira", "character": "Okoye" },
+      { "actor": "Letitia Wright", "character": "Shuri" },
+      { "actor": "Angela Bassett", "character": "Ramonda" },
+      { "actor": "Martin Freeman", "character": "Everett K. Ross" },
+      { "actor": "Daniel Kaluuya", "character": "W'Kabi" },
+      { "actor": "Winston Duke", "character": "M'Baku" },
+      { "actor": "Andy Serkis", "character": "Ulysses Klaue" },
+      { "actor": "Forest Whitaker", "character": "Zuri" },
+      { "actor": "Sebastian Stan", "character": "Bucky Barnes (post-credits)" }
+    ],
+    "preWatchRefresher": [
+      "Remember Captain America: Civil War (#13) killed King T'Chaka in Vienna, introduced T'Challa as Black Panther, and left Bucky Barnes recovering in Wakanda.",
+      "Recall arms dealer Ulysses Klaue from Avengers: Age of Ultron (#11)—he stole Vibranium from Wakanda years ago.",
+      "Stay for both a mid-credits scene and a post-credits scene."
+    ],
+    "creditsAlert": "1 Mid-Credits Scene, 1 Post-Credits Scene — Stay to the very end.",
+    "afterWatchDebrief": {
+      "headlineTakeaways": [
+        "Returning home after his father's death, T'Challa is crowned King of Wakanda, a technologically unmatched African nation hidden behind a protective barrier and powered by a Vibranium meteorite.",
+        "T'Challa's pursuit of Ulysses Klaue crosses paths with Erik \"Killmonger\" Stevens—revealed to be N'Jadaka, the abandoned son of T'Chaka's slain brother N'Jobu.",
+        "Killmonger murders Klaue, defeats T'Challa in ritual combat to claim the throne, orders all remaining Heart-Shaped Herbs burned, and begins shipping Wakandan weapons worldwide.",
+        "Rescued by rival leader M'Baku and restored by a smuggled final Heart-Shaped Herb, T'Challa stops Killmonger (who chooses death over captivity).",
+        "Recognizing Wakanda can no longer hide in isolation, T'Challa announces to the world that Wakanda will share its resources and knowledge."
+      ],
+      "callbacksToPrevious": [
+        {
+          "fromEntryId": "captain-america-civil-war",
+          "connectionText": "Picks up about one week after King T'Chaka's death in Vienna and brings back Everett K. Ross and Bucky Barnes."
+        },
+        {
+          "fromEntryId": "avengers-age-of-ultron",
+          "connectionText": "Continues Ulysses Klaue's stolen-Vibranium story and confirms why Wakanda was guarded so fiercely."
+        }
+      ],
+      "newConceptsIntroduced": [
+        {
+          "term": "Heart-Shaped Herb",
+          "explanation": "A Vibranium-mutated plant that grants the Black Panther enhanced strength, speed, and connection to the Ancestral Plane—now burned except for the single sample used to save T'Challa."
+        },
+        {
+          "term": "Shuri, Okoye, Nakia & M'Baku",
+          "explanation": "The core circle of Wakandan leaders, Dora Milaje general, and Jabari chief standing behind T'Challa's throne."
+        }
+      ],
+      "creditsBreakdown": [
+        {
+          "index": 1,
+          "timing": "mid-credits",
+          "label": "Mid-Credits Scene",
+          "summary": "T'Challa addresses the United Nations flanked by Okoye, Nakia, and Everett Ross, pledging to end Wakanda's secrecy and help the outside world.",
+          "significance": "Marks a historic global shift as Wakanda's advanced science enters public view."
+        },
+        {
+          "index": 2,
+          "timing": "post-credits",
+          "label": "Post-Credits Scene",
+          "summary": "In a peaceful Wakandan lakeside village, Bucky Barnes wakes fully cleared of HYDRA's mental conditioning. Local children call him \"White Wolf,\" and Shuri greets him gently.",
+          "significance": "Confirms Bucky is finally cured and recovering peacefully inside Wakanda."
+        }
+      ],
+      "openQuestionsAtThisPoint": [
+        "With the Heart-Shaped Herbs destroyed, how will Wakanda ever name a future Black Panther?",
+        "How will global superpowers react to Wakanda stepping out of the shadows?",
+        "Now that Bucky is healed, what comes next for him?"
+      ]
+    }
+  },
+  {
+    "id": "avengers-infinity-war",
+    "releaseIndex": 19,
+    "movieNumber": 19,
+    "tvSeason": null,
+    "title": "Avengers: Infinity War",
+    "type": "movie",
+    "phase": 3,
+    "releaseDate": "2018-04-27",
+    "chronologicalPlacement": "Spring 2018",
+    "chronologicalOrder": 21,
+    "tier": "essential",
+    "runtimeOrEpisodes": "149 min",
+    "keyCast": [
+      { "actor": "Josh Brolin", "character": "Thanos" },
+      { "actor": "Robert Downey Jr.", "character": "Tony Stark / Iron Man" },
+      { "actor": "Chris Hemsworth", "character": "Thor" },
+      { "actor": "Chris Evans", "character": "Steve Rogers" },
+      { "actor": "Mark Ruffalo", "character": "Bruce Banner" },
+      { "actor": "Scarlett Johansson", "character": "Natasha Romanoff" },
+      { "actor": "Benedict Cumberbatch", "character": "Doctor Strange" },
+      { "actor": "Tom Holland", "character": "Peter Parker / Spider-Man" },
+      { "actor": "Chris Pratt", "character": "Peter Quill / Star-Lord" },
+      { "actor": "Zoe Saldaña", "character": "Gamora" },
+      { "actor": "Chadwick Boseman", "character": "T'Challa / Black Panther" },
+      { "actor": "Elizabeth Olsen", "character": "Wanda Maximoff" },
+      { "actor": "Paul Bettany", "character": "Vision" },
+      { "actor": "Tom Hiddleston", "character": "Loki" },
+      { "actor": "Peter Dinklage", "character": "Eitri" },
+      { "actor": "Ross Marquand", "character": "Red Skull" },
+      { "actor": "Samuel L. Jackson", "character": "Nick Fury (post-credits)" }
+    ],
+    "preWatchRefresher": [
+      "Recall the Avengers fractured after Civil War (#13): Tony and Peter are in New York, Steve/Natasha/Sam are underground, and Bucky is healed in Wakanda (#18).",
+      "Remember Thor: Ragnarok (#17) ended with a massive warship blocking the Statesman while Loki secretly held the Tesseract.",
+      "Five Infinity Stones have surfaced so far: Power (Xandar), Space (Tesseract), Reality (The Collector), Mind (Vision's forehead), and Time (Doctor Strange)."
+    ],
+    "creditsAlert": "1 Post-Credits Scene — Stay to the very end.",
+    "afterWatchDebrief": {
+      "headlineTakeaways": [
+        "Already holding the Power Stone from Xandar, Thanos and his Black Order raid the Statesman, crush the Hulk, kill Heimdall (who Bifrosts Banner to Earth), seize the Space Stone, and murder Loki for good.",
+        "Iron Man and Spider-Man rescue Doctor Strange from Thanos's ship and fly to Titan, joining the Guardians; Thor, Rocket, and Groot forge the axe Stormbreaker with dwarf king Eitri on Nidavellir.",
+        "Taking the Reality Stone from Knowhere, Thanos forces Gamora to lead him to Vormir—guarded by the cursed Red Skull—and throws Gamora off the cliff to claim the sixth and final gem, the Soul Stone.",
+        "On Titan, Strange peeks into 14,000,605 possible futures (seeing victory in only one) and surrenders the Time Stone to spare Tony Stark's life after Quill breaks their hold on Thanos.",
+        "In Wakanda, Wanda destroys the Mind Stone (killing Vision), only for Thanos to rewind time, rip it from Vision's forehead, survive Thor's axe blow to the chest, and snap his fingers—turning half of all life in the universe to dust."
+      ],
+      "callbacksToPrevious": [
+        {
+          "fromEntryId": "thor-ragnarok",
+          "connectionText": "Picks up seconds after the mid-credits warship intercepted the Statesman."
+        },
+        {
+          "fromEntryId": "captain-america-first-avenger",
+          "connectionText": "Solves the 7-year mystery of where the Tesseract teleported Red Skull—banished as the eternal guardian of the Soul Stone on Vormir."
+        },
+        {
+          "fromEntryId": "captain-america-civil-war",
+          "connectionText": "Shows the devastating cost of the Avengers fighting separated instead of together."
+        },
+        {
+          "fromEntryId": "guardians-of-the-galaxy-vol-2",
+          "connectionText": "Pays off Nebula's mission to kill Thanos and tests Gamora's bond with Star-Lord."
+        }
+      ],
+      "newConceptsIntroduced": [
+        {
+          "term": "The Soul Stone",
+          "explanation": "The sixth and final Infinity Stone, hidden on Vormir and requiring \"a soul for a soul\" sacrifice."
+        },
+        {
+          "term": "The Snap",
+          "explanation": "Thanos's universe-wide erasure of half of all living beings—including Bucky, Black Panther, Groot, Wanda, Sam, Mantis, Drax, Quill, Strange, and Peter Parker."
+        },
+        {
+          "term": "Stormbreaker",
+          "explanation": "Thor's massive Bifrost-summoning battle-axe forged on Nidavellir."
+        }
+      ],
+      "creditsBreakdown": [
+        {
+          "index": 1,
+          "timing": "post-credits",
+          "label": "Post-Credits Scene",
+          "summary": "On a chaotic city street, Maria Hill and Nick Fury watch drivers vanish and helicopters crash. As both begin disintegrating into dust, Fury activates a modified 1990s pager flashing a red-and-blue star emblem. Card reads: \"Thanos will return.\"",
+          "significance": "Reveals Fury had a secret emergency lifeline to someone powerful before he vanished."
+        }
+      ],
+      "openQuestionsAtThisPoint": [
+        "Who did Nick Fury signal with that modified pager right before turning to dust?",
+        "Why did Doctor Strange voluntarily trade the Time Stone to save Tony Stark after seeing only one winning future?",
+        "Is there any way to undo The Snap with Thanos now retired and holding all six Stones?"
+      ]
+    }
+  },
+  {
+    "id": "ant-man-and-the-wasp",
+    "releaseIndex": 20,
+    "movieNumber": 20,
+    "tvSeason": null,
+    "title": "Ant-Man and the Wasp",
+    "type": "movie",
+    "phase": 3,
+    "releaseDate": "2018-07-06",
+    "chronologicalPlacement": "Spring 2018 (mid-credits during Infinity War)",
+    "chronologicalOrder": 20,
+    "tier": "bridge",
+    "runtimeOrEpisodes": "118 min",
+    "keyCast": [
+      { "actor": "Paul Rudd", "character": "Scott Lang / Ant-Man" },
+      { "actor": "Evangeline Lilly", "character": "Hope van Dyne / Wasp" },
+      { "actor": "Michael Douglas", "character": "Hank Pym" },
+      { "actor": "Michelle Pfeiffer", "character": "Janet van Dyne" },
+      { "actor": "Hannah John-Kamen", "character": "Ava Starr / Ghost" },
+      { "actor": "Laurence Fishburne", "character": "Dr. Bill Foster" },
+      { "actor": "Randall Park", "character": "Agent Jimmy Woo" },
+      { "actor": "Walton Goggins", "character": "Sonny Burch" },
+      { "actor": "Michael Peña", "character": "Luis" },
+      { "actor": "Abby Ryder Fortson", "character": "Cassie Lang" }
+    ],
+    "preWatchRefresher": [
+      "Remember Ant-Man (#12) introduced the Quantum Realm and showed Hope van Dyne receiving her prototype Wasp suit.",
+      "Recall that Scott Lang fought alongside Steve Rogers in Civil War (#13) and took a plea deal keeping him under house arrest—explaining why he wasn't in Infinity War (#19)."
+    ],
+    "creditsAlert": "1 Mid-Credits Scene, 1 Post-Credits Scene — Stay to the very end.",
+    "afterWatchDebrief": {
+      "headlineTakeaways": [
+        "Finishing FBI house arrest under Jimmy Woo, Scott receives a vivid quantum-entanglement message from Janet van Dyne inside the Quantum Realm.",
+        "Working alongside Hope (now in action as the Wasp), Hank Pym races black-market buyer Sonny Burch and phasing operative Ava Starr (Ghost, helped by Bill Foster) to complete a working Quantum Tunnel.",
+        "Hank pilots a pod into the Quantum Realm and brings Janet home safely after 30 years; Janet uses quantum energy she absorbed to temporarily stabilize Ava's painful condition.",
+        "The family constructs a portable Quantum Tunnel inside Luis's van to harvest healing particles for Ava."
+      ],
+      "callbacksToPrevious": [
+        {
+          "fromEntryId": "ant-man",
+          "connectionText": "Pays off Scott's proof that escaping the Quantum Realm is possible by rescuing Janet van Dyne."
+        },
+        {
+          "fromEntryId": "captain-america-civil-war",
+          "connectionText": "Explains why Scott was under house arrest and why Hank and Hope were on the run under the Sokovia Accords."
+        },
+        {
+          "fromEntryId": "avengers-infinity-war",
+          "connectionText": "The mid-credits scene collides straight into the exact moment of Thanos's Snap."
+        }
+      ],
+      "newConceptsIntroduced": [
+        {
+          "term": "Time Vortexes",
+          "explanation": "Dangerous anomalies inside the Quantum Realm that Janet briefly warns Scott to avoid."
+        },
+        {
+          "term": "Ava Starr / Ghost",
+          "explanation": "A woman left molecularly unstable and phasing through matter by an old quantum lab accident."
+        }
+      ],
+      "creditsBreakdown": [
+        {
+          "index": 1,
+          "timing": "mid-credits",
+          "label": "Mid-Credits Scene",
+          "summary": "On a rooftop, Scott shrinks into the Quantum Realm through the van's portable tunnel while Janet warns him not to get sucked into any \"time vortex.\" Seconds later, Hank, Janet, and Hope turn to dust from Thanos's Snap—leaving Scott completely stranded inside.",
+          "significance": "Connects the Ant-Man team directly to the catastrophe of Infinity War and traps Scott in the Quantum Realm."
+        },
+        {
+          "index": 2,
+          "timing": "post-credits",
+          "label": "Post-Credits Scene",
+          "summary": "Inside Scott's eerily empty house while an Emergency Broadcast tone blares outside, his giant pet ant calmly practices on his electronic drum kit. Title card reads: \"Ant-Man and the Wasp will return?\"",
+          "significance": "An unsettling, darkly comedic snapshot of the silent post-Snap world."
+        }
+      ],
+      "openQuestionsAtThisPoint": [
+        "How could Scott Lang possibly escape the Quantum Realm with nobody left on the outside to pull him up?",
+        "Who was Sonny Burch's anonymous high-level buyer?",
+        "What exactly happens if someone enters one of Janet's \"time vortexes\"?"
+      ]
+    }
+  },
+  {
+    "id": "captain-marvel",
+    "releaseIndex": 21,
+    "movieNumber": 21,
+    "tvSeason": null,
+    "title": "Captain Marvel",
+    "type": "movie",
+    "phase": 3,
+    "releaseDate": "2019-03-08",
+    "chronologicalPlacement": "June 1995 (mid-credits in 2018)",
+    "chronologicalOrder": 2,
+    "tier": "bridge",
+    "runtimeOrEpisodes": "123 min",
+    "keyCast": [
+      { "actor": "Brie Larson", "character": "Carol Danvers / Captain Marvel" },
+      { "actor": "Samuel L. Jackson", "character": "Nick Fury" },
+      { "actor": "Ben Mendelsohn", "character": "Talos" },
+      { "actor": "Jude Law", "character": "Yon-Rogg" },
+      { "actor": "Lashana Lynch", "character": "Maria Rambeau" },
+      { "actor": "Akira Akbar", "character": "Monica Rambeau" },
+      { "actor": "Annette Bening", "character": "Mar-Vell" },
+      { "actor": "Clark Gregg", "character": "Agent Phil Coulson" },
+      { "actor": "Lee Pace", "character": "Ronan" },
+      { "actor": "Djimon Hounsou", "character": "Korath" }
+    ],
+    "preWatchRefresher": [
+      "Remember the post-credits scene of Avengers: Infinity War (#19): Nick Fury triggered a retro 1990s pager bearing a star emblem right before dusting away.",
+      "Now rewind to 1995—before Iron Man (#1), before the Avengers, and while Nick Fury still had both eyes."
+    ],
+    "creditsAlert": "Special Opening Tribute + 1 Mid-Credits Scene, 1 Post-Credits Scene — Stay to the very end.",
+    "afterWatchDebrief": {
+      "headlineTakeaways": [
+        "In 1995, amnesiac Kree warrior \"Vers\" crash-lands in Los Angeles, teams with young S.H.I.E.L.D. agents Nick Fury and Phil Coulson, and uncovers her real past as U.S. Air Force pilot Carol Danvers.",
+        "Carol absorbed immense cosmic power from the Tesseract in 1989 while trying to destroy Dr. Wendy Lawson's (Mar-Vell's) experimental light-speed engine.",
+        "Shapeshifting Skrull commander Talos reveals his people are actually persecuted refugees, not invaders; Goose the Flerken swallows the Tesseract and scratches out Nick Fury's left eye.",
+        "Removing her Kree limiter, Carol unlocks her full powers, drives off Ronan the Accuser, defeats Yon-Rogg, upgrades Fury's pager for emergencies, and flies into space to find the Skrulls a safe home.",
+        "Inspired by Carol's old fighter call sign—\"Avenger\"—Nick Fury drafts the Avengers Initiative."
+      ],
+      "callbacksToPrevious": [
+        {
+          "fromEntryId": "avengers-infinity-war",
+          "connectionText": "Explains the origin of the 1990s star-emblem pager Nick Fury triggered right before turning to dust."
+        },
+        {
+          "fromEntryId": "guardians-of-the-galaxy",
+          "connectionText": "Brings back younger versions of Kree zealot Ronan and Korath."
+        },
+        {
+          "fromEntryId": "captain-america-first-avenger",
+          "connectionText": "Fills in where the Tesseract spent part of the 1980s and 1990s before returning to S.H.I.E.L.D."
+        }
+      ],
+      "newConceptsIntroduced": [
+        {
+          "term": "Skrulls",
+          "explanation": "A displaced shapeshifting alien species hunted by the Kree Empire, led on Earth by Talos."
+        },
+        {
+          "term": "Flerken",
+          "explanation": "An alien creature resembling an Earth cat (Goose) capable of storing pocket dimensions—and the Tesseract—inside its stomach."
+        },
+        {
+          "term": "Origin of \"Avenger\"",
+          "explanation": "Fury names his future team initiative after Carol Danvers's Air Force call sign."
+        }
+      ],
+      "creditsBreakdown": [
+        {
+          "index": 1,
+          "timing": "mid-credits",
+          "label": "Mid-Credits Scene",
+          "summary": "In 2018 at Avengers HQ, Natasha, Steve, Bruce, and Rhodey watch the dying pager Fury dropped—until Carol Danvers suddenly materializes behind them asking, \"Where's Fury?\"",
+          "significance": "Brings one of the universe's strongest heroes straight into the surviving Avengers' room."
+        },
+        {
+          "index": 2,
+          "timing": "post-credits",
+          "label": "Post-Credits Scene",
+          "summary": "Back in 1995, Goose hops onto Nick Fury's empty office desk and calmly coughs up the glowing blue Tesseract.",
+          "significance": "Explains how S.H.I.E.L.D. quietly regained possession of the Tesseract before Thor and The Avengers."
+        }
+      ],
+      "openQuestionsAtThisPoint": [
+        "How will Carol Danvers help the surviving Avengers respond to Thanos?",
+        "Did Carol succeed in finding a peaceful new planet for Talos and the Skrulls during the decades after 1995?"
+      ]
+    }
+  },
+  {
+    "id": "avengers-endgame",
+    "releaseIndex": 22,
+    "movieNumber": 22,
+    "tvSeason": null,
+    "title": "Avengers: Endgame",
+    "type": "movie",
+    "phase": 3,
+    "releaseDate": "2019-04-26",
+    "chronologicalPlacement": "May 2018 – October 2023",
+    "chronologicalOrder": 22,
+    "tier": "essential",
+    "runtimeOrEpisodes": "181 min",
+    "keyCast": [
+      { "actor": "Robert Downey Jr.", "character": "Tony Stark / Iron Man" },
+      { "actor": "Chris Evans", "character": "Steve Rogers / Captain America" },
+      { "actor": "Chris Hemsworth", "character": "Thor" },
+      { "actor": "Mark Ruffalo", "character": "Bruce Banner / Smart Hulk" },
+      { "actor": "Scarlett Johansson", "character": "Natasha Romanoff / Black Widow" },
+      { "actor": "Jeremy Renner", "character": "Clint Barton / Hawkeye" },
+      { "actor": "Paul Rudd", "character": "Scott Lang / Ant-Man" },
+      { "actor": "Karen Gillan", "character": "Nebula" },
+      { "actor": "Bradley Cooper", "character": "Rocket (voice)" },
+      { "actor": "Don Cheadle", "character": "James Rhodes / War Machine" },
+      { "actor": "Brie Larson", "character": "Carol Danvers / Captain Marvel" },
+      { "actor": "Josh Brolin", "character": "Thanos" },
+      { "actor": "Zoe Saldaña", "character": "2014 Gamora" },
+      { "actor": "Gwyneth Paltrow", "character": "Pepper Potts" },
+      { "actor": "Anthony Mackie", "character": "Sam Wilson / Falcon" },
+      { "actor": "Benedict Cumberbatch", "character": "Doctor Strange" },
+      { "actor": "Tom Holland", "character": "Peter Parker / Spider-Man" },
+      { "actor": "Chadwick Boseman", "character": "T'Challa / Black Panther" },
+      { "actor": "Elizabeth Olsen", "character": "Wanda Maximoff" },
+      { "actor": "Tessa Thompson", "character": "Valkyrie" },
+      { "actor": "Tilda Swinton", "character": "The Ancient One" },
+      { "actor": "Tom Hiddleston", "character": "2012 Loki" }
+    ],
+    "preWatchRefresher": [
+      "Remember the three critical threads left hanging: Thanos succeeded in erasing half of all life (#19), Scott Lang is trapped in the Quantum Realm (#20), and Carol Danvers just arrived at Avengers HQ asking for Fury (#21).",
+      "Be prepared for a three-hour culmination of the entire 22-film story so far, with quiet closure after the final credits."
+    ],
+    "creditsAlert": "1 Audio-Only Stinger after all credits (original 2019 cut) — No mid-credits scene.",
+    "afterWatchDebrief": {
+      "headlineTakeaways": [
+        "Learning Thanos destroyed the Infinity Stones, Thor decapitates him in 2018; five years later (October 2023), a rat frees Scott Lang from the Quantum Realm, inspiring a Time Heist to borrow the six Stones from past timelines.",
+        "Four heist teams revisit 2012 New York (where 2012 Loki escapes with the Tesseract!), 1970 Camp Lehigh, 2013 Asgard, and 2014 Morag/Vormir—where Natasha Romanoff sacrifices herself so Clint can claim the Soul Stone.",
+        "Smart Hulk snaps everyone erased in 2018 back to life (The Blip), right as 2014 Thanos—tipped off through Nebula's linked memory—invades 2023; Steve Rogers lifts Mjolnir and Doctor Strange's portals unite every returned hero alongside a defecting 2014 Gamora.",
+        "Tony Stark steals all six Stones into his nanotech glove, utters \"I am Iron Man,\" snaps Thanos's army to dust, and dies from the cosmic surge.",
+        "Thor names Valkyrie King of New Asgard and departs with the Guardians; Steve returns the Stones and chooses to stay in the past with Peggy Carter, reappearing as an elderly man to pass his shield to Sam Wilson."
+      ],
+      "callbacksToPrevious": [
+        {
+          "fromEntryId": "iron-man",
+          "connectionText": "Full-circle echo of Tony Stark's iconic \"I am Iron Man\" line and the sound of him forging the Mark I."
+        },
+        {
+          "fromEntryId": "the-avengers",
+          "connectionText": "Revisits the 2012 Battle of New York—with one major divergence as 2012 Loki slips away with the Tesseract."
+        },
+        {
+          "fromEntryId": "thor-dark-world",
+          "connectionText": "Gives Thor one last heartfelt conversation with his mother Frigga in 2013 Asgard."
+        },
+        {
+          "fromEntryId": "ant-man-and-the-wasp",
+          "connectionText": "Turns the Quantum Realm's time properties into the key that saves half the universe."
+        },
+        {
+          "fromEntryId": "captain-america-first-avenger",
+          "connectionText": "Finally gives Steve Rogers his promised dance and lifetime with Peggy Carter."
+        }
+      ],
+      "newConceptsIntroduced": [
+        {
+          "term": "The Blip",
+          "explanation": "Smart Hulk's 2023 snap restoring everyone dusted five years earlier—creating sudden global chaos as billions reappear five years behind."
+        },
+        {
+          "term": "Branched Timelines",
+          "explanation": "As explained by Bruce Banner and The Ancient One, altering the past does not erase your present; removing an Infinity Stone spawns an alternate branch."
+        },
+        {
+          "term": "Time Heist",
+          "explanation": "The Avengers' Quantum Realm mission to borrow and then return all six Infinity Stones."
+        }
+      ],
+      "creditsBreakdown": [
+        {
+          "index": 1,
+          "timing": "audio-only",
+          "label": "Post-Credits Audio Stinger (Original April 2019 Cut)",
+          "summary": "Six resonant metallic clangs of a hammer striking iron echo over the final Marvel logo—evoking Tony Stark forging the Mark I armor in Iron Man (#1).",
+          "significance": "A solemn, commemorative bookend closing the chapter on the original six Avengers."
+        },
+        {
+          "index": 2,
+          "timing": "re-release",
+          "label": "Theatrical Re-Release Notes",
+          "summary": "The June 2019 re-release added a Stan Lee tribute, an unfinished Hulk scene, and a preview of the next Spider-Man film. Years later, a September 25, 2026 theatrical re-release titled Avengers: Endgame – Encore added promotional bridge footage aimed at a future Phase 6 event (details omitted here to preserve your spoiler horizon).",
+          "significance": "Documents alternate theatrical cuts without revealing any future plot twists."
+        }
+      ],
+      "openQuestionsAtThisPoint": [
+        "Where did the 2012 version of Loki vanish to after picking up the Tesseract?",
+        "Where did the displaced 2014 Gamora disappear after the final battle?",
+        "Who will step up as Earth's defenders now that Tony Stark, Natasha Romanoff, and Steve Rogers are gone from the front lines?"
+      ]
+    }
+  },
+  {
+    "id": "spider-man-far-from-home",
+    "releaseIndex": 23,
+    "movieNumber": 23,
+    "tvSeason": null,
+    "title": "Spider-Man: Far From Home",
+    "type": "movie",
+    "phase": 3,
+    "releaseDate": "2019-07-02",
+    "chronologicalPlacement": "Summer 2024",
+    "chronologicalOrder": 26,
+    "tier": "essential",
+    "runtimeOrEpisodes": "129 min",
+    "keyCast": [
+      { "actor": "Tom Holland", "character": "Peter Parker / Spider-Man" },
+      { "actor": "Jake Gyllenhaal", "character": "Quentin Beck / Mysterio" },
+      { "actor": "Zendaya", "character": "MJ" },
+      { "actor": "Jacob Batalon", "character": "Ned Leeds" },
+      { "actor": "Jon Favreau", "character": "Happy Hogan" },
+      { "actor": "Samuel L. Jackson", "character": "\"Nick Fury\" / Talos" },
+      { "actor": "Ben Mendelsohn", "character": "Talos" },
+      { "actor": "Cobie Smulders", "character": "\"Maria Hill\" / Soren" },
+      { "actor": "Sharon Blynn", "character": "Soren" },
+      { "actor": "Marisa Tomei", "character": "Aunt May" },
+      { "actor": "J.K. Simmons", "character": "J. Jonah Jameson (mid-credits)" }
+    ],
+    "preWatchRefresher": [
+      "Remember Avengers: Endgame (#22) ended with Tony Stark's death and half the world's population returning five years later during The Blip.",
+      "Also recall Talos and the shapeshifting Skrulls introduced in Captain Marvel (#21).",
+      "Stay for both a massive mid-credits scene and a surprising post-credits scene."
+    ],
+    "creditsAlert": "1 Mid-Credits Scene, 1 Post-Credits Scene — Stay to the very end.",
+    "afterWatchDebrief": {
+      "headlineTakeaways": [
+        "Eight months after Endgame, a grieving Peter Parker wants a quiet European school trip with friends—until \"Nick Fury\" drafts him alongside Quentin Beck (Mysterio), who claims to come from another universe and labels the MCU \"Earth-616.\"",
+        "Trusting Beck, Peter hands over Tony Stark's E.D.I.T.H. orbital drone glasses—only to discover Beck is a bitter former Stark scientist leading ex-employees (including William Ginter Riva from Iron Man) using holographic illusions.",
+        "Overcoming his self-doubt with Happy Hogan's encouragement, Peter defeats Beck on Tower Bridge in London; Beck dies from a stray drone shot, though Riva escapes with files.",
+        "Back in New York, Peter and MJ officially begin dating."
+      ],
+      "callbacksToPrevious": [
+        {
+          "fromEntryId": "avengers-endgame",
+          "connectionText": "Shows the everyday human fallout of The Blip (five-year age gaps) and Peter coping with Tony Stark's death."
+        },
+        {
+          "fromEntryId": "iron-man",
+          "connectionText": "Brings back Obadiah Stane's disgruntled scientist William Ginter Riva as part of Mysterio's illusion crew."
+        },
+        {
+          "fromEntryId": "captain-marvel",
+          "connectionText": "Reunites Skrull commander Talos (with his wife Soren) working secretly alongside Nick Fury."
+        }
+      ],
+      "newConceptsIntroduced": [
+        {
+          "term": "Earth-616",
+          "explanation": "The numerical universe label Mysterio uses when claiming to hail from another reality (even though his story turns out to be a hoax)."
+        },
+        {
+          "term": "E.D.I.T.H.",
+          "explanation": "Even Dead, I'm The Hero—Tony Stark's augmented-reality satellite-drone defense glasses bequeathed to Peter."
+        }
+      ],
+      "creditsBreakdown": [
+        {
+          "index": 1,
+          "timing": "mid-credits",
+          "label": "Mid-Credits Scene",
+          "summary": "A giant Times Square broadcast from TheDailyBugle.net hosted by J. Jonah Jameson plays doctored footage from Beck framing Spider-Man for murder—and publicly exposes him as Peter Parker.",
+          "significance": "Destroys Peter's secret identity in front of the entire world."
+        },
+        {
+          "index": 2,
+          "timing": "post-credits",
+          "label": "Post-Credits Scene",
+          "summary": "Driving away, \"Nick Fury\" and \"Maria Hill\" shapeshift back into Skrulls Talos and Soren, who phone the real Nick Fury—relaxing on a holographic beach before walking across a massive orbital space station staffed by Skrulls.",
+          "significance": "Reveals Fury has been off-world running a secret orbital operation while Talos covered for him on Earth."
+        }
+      ],
+      "openQuestionsAtThisPoint": [
+        "How can Peter Parker possibly survive being framed for murder and publicly outed as Spider-Man?",
+        "What is the real Nick Fury building aboard that massive Skrull space station?",
+        "What will William Ginter Riva do with the drone and footage files he escaped with?"
+      ]
+    }
+  }
+]

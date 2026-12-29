@@ -1,0 +1,650 @@
+[
+  {
+    "id": "ant-man-quantumania",
+    "releaseIndex": 36,
+    "movieNumber": 31,
+    "tvSeason": null,
+    "title": "Ant-Man and the Wasp: Quantumania",
+    "type": "movie",
+    "phase": 5,
+    "releaseDate": "2023-02-17",
+    "chronologicalPlacement": "Summer 2026",
+    "chronologicalOrder": 37,
+    "tier": "supplementary",
+    "runtimeOrEpisodes": "124 min",
+    "keyCast": [
+      { "actor": "Paul Rudd", "character": "Scott Lang / Ant-Man" },
+      { "actor": "Evangeline Lilly", "character": "Hope van Dyne / Wasp" },
+      { "actor": "Jonathan Majors", "character": "Kang the Conqueror" },
+      { "actor": "Michelle Pfeiffer", "character": "Janet van Dyne" },
+      { "actor": "Michael Douglas", "character": "Hank Pym" },
+      { "actor": "Kathryn Newton", "character": "Cassie Lang" },
+      { "actor": "Corey Stoll", "character": "Darren Cross / M.O.D.O.K." },
+      { "actor": "Tom Hiddleston", "character": "Loki (post-credits)" },
+      { "actor": "Owen Wilson", "character": "Mobius (post-credits)" }
+    ],
+    "preWatchRefresher": [
+      "Remember Ant-Man (#12) sent Darren Cross shrinking into the Quantum Realm, and Ant-Man and the Wasp (#20) rescued Janet van Dyne after 30 years down there.",
+      "Recall Loki S1 (#26) introduced He Who Remains—and his warning about far worse variants waiting if he died.",
+      "Stay for both a mid-credits scene and a post-credits scene."
+    ],
+    "creditsAlert": "1 Mid-Credits Scene, 1 Post-Credits Scene — Stay to the very end.",
+    "afterWatchDebrief": {
+      "headlineTakeaways": [
+        "Cassie Lang's quantum mapping signal accidentally pulls Scott, Hope, Hank, Janet, and Cassie straight into the subatomic Quantum Realm.",
+        "Janet reveals she secretly spent part of her 30 years exiled alongside ruthless time-traveler Kang the Conqueror before sabotaging his Multiversal Engine Core.",
+        "Mutated into the giant-headed M.O.D.O.K., Darren Cross helps Kang before turning hero in his final moments; Hank's hyper-evolved ants overwhelm Kang's army.",
+        "Scott and Hope defeat Kang by knocking him into his imploding core and escape back to Earth—though Scott quietly worries Kang may not truly be gone."
+      ],
+      "callbacksToPrevious": [
+        {
+          "fromEntryId": "ant-man",
+          "connectionText": "Resolves what happened to Darren Cross after disappearing subatomic inside the Yellowjacket suit."
+        },
+        {
+          "fromEntryId": "ant-man-and-the-wasp",
+          "connectionText": "Pulls back the curtain on Janet van Dyne's 30 missing years inside the Quantum Realm."
+        },
+        {
+          "fromEntryId": "loki-s1",
+          "connectionText": "Introduces one of the dangerous variants of He Who Remains warned about before the Sacred Timeline shattered."
+        }
+      ],
+      "newConceptsIntroduced": [
+        {
+          "term": "Kang the Conqueror",
+          "explanation": "A tyrannical time-traveling variant exiled to the Quantum Realm by his own counterparts."
+        },
+        {
+          "term": "Council of Kangs",
+          "explanation": "Thousands of Kang variants gathering across dimensions in the mid-credits scene."
+        }
+      ],
+      "creditsBreakdown": [
+        {
+          "index": 1,
+          "timing": "mid-credits",
+          "label": "Mid-Credits Scene",
+          "summary": "Three prominent variants (Immortus, Rama-Tut, and Scarlet Centurion) note the exiled Kang is gone and summon thousands of cheering Kang variants inside a vast cosmic arena.",
+          "significance": "Shows an organized multitude of Kang variants taking notice of Earth-616's interference."
+        },
+        {
+          "index": 2,
+          "timing": "post-credits",
+          "label": "Post-Credits Scene",
+          "summary": "In an 1893 Chicago theater, Loki and Mobius stare anxiously at a mild-mannered inventor variant named Victor Timely pitching temporal technology on stage.",
+          "significance": "Reunites Loki and Mobius in the past tracking a new variant."
+        }
+      ],
+      "openQuestionsAtThisPoint": [
+        "Did Kang truly die in the imploding core, or is he trapped somewhere worse?",
+        "What are Loki and Mobius tracking down with Victor Timely in 1893?",
+        "What will the Council of Kangs do about Earth's heroes interfering in their affairs?"
+      ]
+    }
+  },
+  {
+    "id": "guardians-of-the-galaxy-vol-3",
+    "releaseIndex": 37,
+    "movieNumber": 32,
+    "tvSeason": null,
+    "title": "Guardians of the Galaxy Vol. 3",
+    "type": "movie",
+    "phase": 5,
+    "releaseDate": "2023-05-05",
+    "chronologicalPlacement": "Early 2026",
+    "chronologicalOrder": 36,
+    "tier": "supplementary",
+    "runtimeOrEpisodes": "150 min",
+    "keyCast": [
+      { "actor": "Chris Pratt", "character": "Peter Quill / Star-Lord" },
+      { "actor": "Bradley Cooper", "character": "Rocket (voice)" },
+      { "actor": "Zoe Saldaña", "character": "2014 Gamora" },
+      { "actor": "Karen Gillan", "character": "Nebula" },
+      { "actor": "Dave Bautista", "character": "Drax" },
+      { "actor": "Pom Klementieff", "character": "Mantis" },
+      { "actor": "Vin Diesel", "character": "Groot (voice)" },
+      { "actor": "Sean Gunn", "character": "Kraglin" },
+      { "actor": "Maria Bakalova", "character": "Cosmo (voice)" },
+      { "actor": "Chukwudi Iwuji", "character": "High Evolutionary" },
+      { "actor": "Will Poulter", "character": "Adam Warlock" },
+      { "actor": "Elizabeth Debicki", "character": "Ayesha" },
+      { "actor": "Kai Zen", "character": "Phyla" }
+    ],
+    "preWatchRefresher": [
+      "Remember Guardians Vol. 2 (#15)'s mid-credits scene teased Ayesha's golden pod containing \"Adam.\"",
+      "Recall Avengers: Endgame (#22) left the original Gamora dead and a displaced 2014 Gamora wandering the galaxy.",
+      "Stay for both a mid-credits scene and a post-credits scene."
+    ],
+    "creditsAlert": "1 Mid-Credits Scene, 1 Post-Credits Scene — Stay to the very end.",
+    "afterWatchDebrief": {
+      "headlineTakeaways": [
+        "When Sovereign warrior Adam Warlock attacks Knowhere and critically wounds Rocket, the Guardians—joined by Ravager 2014 Gamora—race to find Rocket's kill-switch override code.",
+        "Flashbacks reveal Rocket's tragic origin under the sadistic High Evolutionary, who murdered Rocket's childhood friends Lylla, Teefs, and Floor.",
+        "Saving Rocket and freeing hundreds of imprisoned Star Children (including powerful Phyla), the team defeats the High Evolutionary and spares Adam Warlock, who turns hero.",
+        "The original Guardians peacefully go separate ways: Peter Quill returns to Earth to reunite with his elderly grandfather; Nebula and Drax stay to lead Knowhere; Mantis leaves to discover herself; 2014 Gamora returns to the Ravagers.",
+        "Rocket steps up as captain of a new Guardians squad."
+      ],
+      "callbacksToPrevious": [
+        {
+          "fromEntryId": "guardians-of-the-galaxy-vol-2",
+          "connectionText": "Pays off Ayesha's golden birthing pod by introducing Will Poulter's Adam Warlock and continues Kraglin's journey with Yondu's arrow."
+        },
+        {
+          "fromEntryId": "guardians-of-the-galaxy",
+          "connectionText": "Closes the original team's story circle on Knowhere with Cosmo the Spacedog now a full crew member."
+        },
+        {
+          "fromEntryId": "avengers-endgame",
+          "connectionText": "Gives Peter Quill bittersweet closure with 2014 Gamora."
+        }
+      ],
+      "newConceptsIntroduced": [
+        {
+          "term": "Adam Warlock",
+          "explanation": "A powerful Sovereign creation pulled from his pod too early, now reforming alongside the new Guardians."
+        },
+        {
+          "term": "Rocket's New Guardians",
+          "explanation": "A fresh space team led by Captain Rocket with Groot, Kraglin, Cosmo, Adam Warlock, Phyla, and Blurp."
+        }
+      ],
+      "creditsBreakdown": [
+        {
+          "index": 1,
+          "timing": "mid-credits",
+          "label": "Mid-Credits Scene",
+          "summary": "On a dusty alien planet, Captain Rocket leads Groot, Kraglin, Cosmo, Adam Warlock, Phyla, and Blurp into action to \"Come and Get Your Love.\"",
+          "significance": "Confirms the Guardians name lives on under Rocket's leadership."
+        },
+        {
+          "index": 2,
+          "timing": "post-credits",
+          "label": "Post-Credits Scene",
+          "summary": "Over breakfast in Missouri, Peter Quill chats cheerfully with his grandfather. Title card reads: \"The Legendary Star-Lord will return.\"",
+          "significance": "Places Peter Quill comfortably back on Earth after decades in space."
+        }
+      ],
+      "openQuestionsAtThisPoint": [
+        "What adventures await Peter Quill back on Earth?",
+        "Where will Captain Rocket's new Guardians squad travel next?"
+      ]
+    }
+  },
+  {
+    "id": "secret-invasion-s1",
+    "releaseIndex": 38,
+    "movieNumber": null,
+    "tvSeason": "Season 1",
+    "title": "Secret Invasion",
+    "type": "tv",
+    "phase": 5,
+    "releaseDate": "2023-06-21",
+    "releaseDateDisplay": "Jun 21 – Jul 26, 2023",
+    "chronologicalPlacement": "Late 2026",
+    "chronologicalOrder": 38,
+    "tier": "essential",
+    "runtimeOrEpisodes": "6 episodes",
+    "keyCast": [
+      { "actor": "Samuel L. Jackson", "character": "Nick Fury" },
+      { "actor": "Ben Mendelsohn", "character": "Talos" },
+      { "actor": "Kingsley Ben-Adir", "character": "Gravik" },
+      { "actor": "Emilia Clarke", "character": "G'iah" },
+      { "actor": "Olivia Colman", "character": "Sonya Falsworth" },
+      { "actor": "Don Cheadle", "character": "James Rhodes / Raava" },
+      { "actor": "Cobie Smulders", "character": "Maria Hill" }
+    ],
+    "preWatchRefresher": [
+      "Remember Captain Marvel (#21) introduced Talos and promised the displaced Skrulls a new home.",
+      "Recall Spider-Man: Far From Home (#23)'s post-credits scene revealed Nick Fury was running a massive orbital Skrull space station while Talos covered for him on Earth.",
+      "There are no mid-credits or post-credits scenes in the finale."
+    ],
+    "skipTvRecap": "Returning to Earth from his orbital station, Nick Fury confronts radical Skrull rebel Gravik, angry that Fury never found the Skrulls a homeworld. Gravik's infiltration claims the lives of both Maria Hill and Talos, while exposing that James Rhodes (and Everett Ross) had been replaced by Skrull impostors. Talos's daughter G'iah absorbs the Avengers' DNA \"Harvest\" to defeat Gravik and teams with MI6's Sonya Falsworth. As paranoid global anti-alien sentiment boils over, Fury heads back up to his S.A.B.E.R. space station.",
+    "creditsAlert": "No mid-credits or post-credits scenes in the Season 1 finale.",
+    "afterWatchDebrief": {
+      "headlineTakeaways": [
+        "Decades after promising to find them a home, Nick Fury returns to Earth to face radicalized Skrull insurgents led by Gravik—losing longtime allies Maria Hill and Talos in the process.",
+        "Shocking replacements are exposed: James Rhodes (Rhodey) and Everett Ross were both kidnapped and impersonated by Skrulls (though both are rescued alive from Gravik's pods).",
+        "Using \"The Harvest\" (collected Avengers DNA), Talos's daughter G'iah becomes a Super-Skrull and defeats Gravik before partnering with sharp MI6 chief Sonya Falsworth.",
+        "With global anti-alien paranoia exploding, Fury boards a shuttle back up to his S.A.B.E.R. space station alongside his Skrull wife Varra."
+      ],
+      "callbacksToPrevious": [
+        {
+          "fromEntryId": "captain-marvel",
+          "connectionText": "Confronts the unfulfilled 1995 promise to find Talos and the Skrulls a safe world of their own."
+        },
+        {
+          "fromEntryId": "spider-man-far-from-home",
+          "connectionText": "Explains Fury's return from his orbital Skrull station—now officially identified as S.A.B.E.R."
+        }
+      ],
+      "newConceptsIntroduced": [
+        {
+          "term": "S.A.B.E.R.",
+          "explanation": "Nick Fury's orbital space defense station staffed alongside Skrull allies."
+        },
+        {
+          "term": "The Harvest & G'iah",
+          "explanation": "A vial of DNA swept from the Endgame battlefield; absorbed by G'iah, granting immense combined powers."
+        }
+      ],
+      "creditsBreakdown": [],
+      "openQuestionsAtThisPoint": [
+        "How long was Rhodey actually replaced by a Skrull impostor?",
+        "Will G'iah and Sonya Falsworth be able to calm Earth's rising anti-alien panic?",
+        "What crisis awaits Nick Fury back aboard S.A.B.E.R.?"
+      ]
+    }
+  },
+  {
+    "id": "loki-s2",
+    "releaseIndex": 39,
+    "movieNumber": null,
+    "tvSeason": "Season 2",
+    "title": "Loki",
+    "type": "tv",
+    "phase": 5,
+    "releaseDate": "2023-10-05",
+    "releaseDateDisplay": "Oct 5 – Nov 9, 2023",
+    "chronologicalPlacement": "Outside Time (End of Time)",
+    "chronologicalOrder": 39,
+    "tier": "essential",
+    "runtimeOrEpisodes": "6 episodes",
+    "keyCast": [
+      { "actor": "Tom Hiddleston", "character": "Loki / God Loki" },
+      { "actor": "Owen Wilson", "character": "Mobius" },
+      { "actor": "Sophia Di Martino", "character": "Sylvie" },
+      { "actor": "Ke Huy Quan", "character": "Ouroboros (\"OB\")" },
+      { "actor": "Wunmi Mosaku", "character": "Hunter B-15" },
+      { "actor": "Jonathan Majors", "character": "Victor Timely / He Who Remains" },
+      { "actor": "Gugu Mbatha-Raw", "character": "Ravonna Renslayer" }
+    ],
+    "preWatchRefresher": [
+      "Remember Loki S1 (#26) ended with Sylvie killing He Who Remains, fracturing the Sacred Timeline, and leaving Loki in a TVA where nobody recognized him.",
+      "Recall Quantumania (#31)'s post-credits scene spotted Loki and Mobius tracking Victor Timely in 1893 Chicago.",
+      "There are no mid-credits or post-credits scenes in the finale."
+    ],
+    "skipTvRecap": "Suffering from painful \"time-slipping\" through the TVA's past and future, Loki recruits engineer Ouroboros (OB), Mobius, and 1893 inventor Victor Timely to stabilize the overloaded Temporal Loom before all branching timelines explode. Realizing the Loom is rigged to force an endless choice between pruning everyone or dying, Loki masters time-slipping, walks out onto the collapsing catwalk, destroys the Loom, and uses his own magic to weave every dying timeline into a living cosmic tree—Yggdrasil. He takes the throne at the End of Time alone as God Loki, holding the entire Multiverse alive forever.",
+    "creditsAlert": "No mid-credits or post-credits scenes in the Season 2 finale.",
+    "afterWatchDebrief": {
+      "headlineTakeaways": [
+        "Loki's violent time-slipping pulls him alongside Mobius, Hunter B-15, Sylvie, and quirky TVA engineer Ouroboros (OB) to save the exploding Temporal Loom.",
+        "They recruit gentle 1893 inventor Victor Timely, but after centuries of failed attempts, Loki realizes He Who Remains designed the Loom to fail—forcing Loki to either kill Sylvie or lose every branch.",
+        "Choosing a third path nobody expected, Loki destroys the Temporal Loom, gathers every dying thread of reality with his own hands, and ascends the throne at the End of Time as God Loki.",
+        "Loki now sustains the entire branching Multiverse as a colossal glowing world-tree resembling Yggdrasil—freeing Mobius, Sylvie, and the reformed TVA under Hunter B-15 to live freely and monitor dangerous threats."
+      ],
+      "callbacksToPrevious": [
+        {
+          "fromEntryId": "loki-s1",
+          "connectionText": "Resolves Loki's mysterious arrival in the alternate TVA and completes his transformation from villain to self-sacrificing guardian."
+        },
+        {
+          "fromEntryId": "ant-man-quantumania",
+          "connectionText": "Integrates the 1893 Chicago Victor Timely post-credits scene directly into Episode 3."
+        }
+      ],
+      "newConceptsIntroduced": [
+        {
+          "term": "God Loki & Yggdrasil",
+          "explanation": "Loki's new cosmic role sitting forever at the End of Time, physically holding every universe and timeline branch alive as a luminous tree."
+        },
+        {
+          "term": "Temporal Loom & Reformed TVA",
+          "explanation": "Destroyed by Loki; the TVA now operates under Hunter B-15 to protect free will and keep watch over multiversal threats."
+        }
+      ],
+      "creditsBreakdown": [],
+      "openQuestionsAtThisPoint": [
+        "What happens if anyone ever tries to reach or disrupt God Loki's throne at the End of Time?",
+        "How effective will Hunter B-15's reformed TVA be at monitoring rogue threats across the Multiverse?"
+      ]
+    }
+  },
+  {
+    "id": "the-marvels",
+    "releaseIndex": 40,
+    "movieNumber": 33,
+    "tvSeason": null,
+    "title": "The Marvels",
+    "type": "movie",
+    "phase": 5,
+    "releaseDate": "2023-11-10",
+    "chronologicalPlacement": "Autumn 2026",
+    "chronologicalOrder": 40,
+    "tier": "bridge",
+    "runtimeOrEpisodes": "105 min",
+    "keyCast": [
+      { "actor": "Brie Larson", "character": "Carol Danvers / Captain Marvel" },
+      { "actor": "Teyonah Parris", "character": "Monica Rambeau" },
+      { "actor": "Iman Vellani", "character": "Kamala Khan / Ms. Marvel" },
+      { "actor": "Samuel L. Jackson", "character": "Nick Fury" },
+      { "actor": "Zawe Ashton", "character": "Dar-Benn" },
+      { "actor": "Tessa Thompson", "character": "Valkyrie (cameo)" },
+      { "actor": "Hailee Steinfeld", "character": "Kate Bishop (pre-credits)" },
+      { "actor": "Lashana Lynch", "character": "Maria Rambeau / Binary (mid-credits)" },
+      { "actor": "Kelsey Grammer", "character": "Dr. Hank McCoy / Beast (mid-credits)" }
+    ],
+    "preWatchRefresher": [
+      "Remember Ms. Marvel (#33)'s mid-credits scene abruptly swapped Kamala Khan and Carol Danvers through Kamala's glowing bangle.",
+      "Recall Monica Rambeau gained light powers in WandaVision (#24) and was summoned into space for Nick Fury, who returned to S.A.B.E.R. in Secret Invasion (#38).",
+      "Watch for a pre-credits scene, a massive mid-credits scene, and an audio-only stinger at the very end."
+    ],
+    "creditsAlert": "1 Pre-Credits Scene, 1 Mid-Credits Scene, 1 Audio-Only Stinger — Stay to the very end.",
+    "afterWatchDebrief": {
+      "headlineTakeaways": [
+        "Kree Accuser Dar-Benn finds the matching twin to Kamala's bangle—one of two ancient Quantum Bands—quantum-entangling Carol, Monica, and Kamala so they swap places whenever using their powers together.",
+        "Dar-Benn rips resources from other planets (and evacuates a Skrull colony to New Asgard via Valkyrie) to revive dying Hala, blaming Carol for ruining the Kree world decades ago.",
+        "Wielding both Quantum Bands, Dar-Benn tears a glowing hole directly into another universe before disintegrating; Monica flies through to seal the rift from the other side, trapping herself outside Earth-616.",
+        "Carol flies into Hala's dead sun to reignite it, giving Hala new life."
+      ],
+      "callbacksToPrevious": [
+        {
+          "fromEntryId": "ms-marvel-s1",
+          "connectionText": "Resolves the exact moment Kamala swapped places with Carol Danvers and confirms her bangle is a Quantum Band."
+        },
+        {
+          "fromEntryId": "wandavision-s1",
+          "connectionText": "Follows Monica Rambeau's recruitment onto Nick Fury's space station with her fully developed light powers."
+        },
+        {
+          "fromEntryId": "secret-invasion-s1",
+          "connectionText": "Finds Nick Fury back in command aboard S.A.B.E.R."
+        },
+        {
+          "fromEntryId": "hawkeye-s1",
+          "connectionText": "Brings back Kate Bishop in the pre-credits recruiting scene."
+        }
+      ],
+      "newConceptsIntroduced": [
+        {
+          "term": "Quantum Bands (Pair)",
+          "explanation": "Twin ancient artifacts capable of generating jump points and even tearing holes between alternate universes."
+        },
+        {
+          "term": "Young Hero Initiative",
+          "explanation": "Kamala Khan's enthusiastic effort to recruit fellow young heroes starting with Kate Bishop (and mentioning Cassie Lang)."
+        }
+      ],
+      "creditsBreakdown": [
+        {
+          "index": 1,
+          "timing": "pre-credits",
+          "label": "Pre-Credits Scene",
+          "summary": "Waiting in Kate Bishop's darkened apartment, Kamala Khan smoothly pitches Kate on forming a team of young heroes—dropping Scott Lang's daughter Cassie as another potential recruit.",
+          "significance": "Plants the first formal seed of a next-generation young Avengers team."
+        },
+        {
+          "index": 2,
+          "timing": "mid-credits",
+          "label": "Mid-Credits Scene",
+          "summary": "Monica Rambeau wakes inside a sleek medical bay beside an alternate version of her mother, Maria Rambeau (Binary). Blue-furred genius Dr. Hank McCoy (Beast) enters and mentions he needs to go update \"Charles.\"",
+          "significance": "Confirms Monica is trapped in a parallel universe inhabited by the X-Men."
+        },
+        {
+          "index": 3,
+          "timing": "audio-only",
+          "label": "Post-Credits Audio Stinger",
+          "summary": "Audio-only sound of a Flerken meowing, followed by unmistakable chomping and swallowing noises over the final logo.",
+          "significance": "A brief, playful comic button celebrating Goose and the Flerkittens."
+        }
+      ],
+      "openQuestionsAtThisPoint": [
+        "How will Monica Rambeau ever return home to Earth-616 from this X-Men parallel universe?",
+        "Who else will Kamala Khan and Kate Bishop recruit into their young team?"
+      ]
+    }
+  },
+  {
+    "id": "deadpool-and-wolverine",
+    "releaseIndex": 41,
+    "movieNumber": 34,
+    "tvSeason": null,
+    "title": "Deadpool & Wolverine",
+    "type": "movie",
+    "phase": 5,
+    "releaseDate": "2024-07-26",
+    "chronologicalPlacement": "2024 on Earth-10005 (plus TVA / Void outside time)",
+    "chronologicalOrder": 41,
+    "tier": "bridge",
+    "runtimeOrEpisodes": "127 min",
+    "keyCast": [
+      { "actor": "Ryan Reynolds", "character": "Wade Wilson / Deadpool" },
+      { "actor": "Hugh Jackman", "character": "Logan / Wolverine" },
+      { "actor": "Emma Corrin", "character": "Cassandra Nova" },
+      { "actor": "Matthew Macfadyen", "character": "Mr. Paradox" },
+      { "actor": "Wunmi Mosaku", "character": "Hunter B-15" },
+      { "actor": "Dafne Keen", "character": "Laura / X-23" },
+      { "actor": "Jennifer Garner", "character": "Elektra" },
+      { "actor": "Wesley Snipes", "character": "Blade" },
+      { "actor": "Channing Tatum", "character": "Gambit" },
+      { "actor": "Chris Evans", "character": "Johnny Storm / Human Torch" },
+      { "actor": "Jon Favreau", "character": "Happy Hogan (cameo)" }
+    ],
+    "preWatchRefresher": [
+      "Remember Loki S1 (#26) and S2 (#39) introduced the TVA, Hunter B-15, pruning, and The Void at the end of time.",
+      "Also note this film primarily takes place inside the separate 20th Century Fox X-Men universe.",
+      "Stay after all credits for one final humorous scene."
+    ],
+    "creditsAlert": "Integrated Opening Fight + Tribute Montage during Credits + 1 Post-Credits Scene.",
+    "afterWatchDebrief": {
+      "headlineTakeaways": [
+        "Rogue TVA bureaucrat Mr. Paradox informs Wade Wilson that Earth-10005 is slowly decaying because its \"Anchor Being\" (Wolverine) died—and plans to mercy-kill it early with a Time Ripper.",
+        "Recruiting a guilt-ridden Wolverine variant, Wade is pruned with Logan into The Void, ruled by Charles Xavier's telepathic twin sister Cassandra Nova.",
+        "After encountering Johnny Storm (brutally killed by Cassandra) and uniting with forgotten resistance fighters Elektra, Blade, Gambit, and X-23, Deadpool and Wolverine escape back to Earth-10005.",
+        "Together, the duo destroys Cassandra Nova and the Time Ripper; Hunter B-15 arrests Paradox and confirms their heroic act regenerated Earth-10005.",
+        "Earlier at the TVA, Wade spotted a bizarre monitor glimpse showing Thor crying over a wounded Deadpool."
+      ],
+      "callbacksToPrevious": [
+        {
+          "fromEntryId": "loki-s1",
+          "connectionText": "Brings the TVA, pruning sticks, Alioth, and The Void straight onto the big screen."
+        },
+        {
+          "fromEntryId": "loki-s2",
+          "connectionText": "Features Hunter B-15 stepping in as the principled TVA leader arresting rogue agents."
+        }
+      ],
+      "newConceptsIntroduced": [
+        {
+          "term": "Anchor Being",
+          "explanation": "A pivotal entity whose death causes their home universe to slowly unravel across centuries."
+        },
+        {
+          "term": "Earth-10005",
+          "explanation": "The official MCU numerical designation for the 20th Century Fox X-Men / Deadpool universe."
+        }
+      ],
+      "creditsBreakdown": [
+        {
+          "index": 1,
+          "timing": "opening",
+          "label": "Opening Credits Fight",
+          "summary": "Wade cheerfully dances to NSYNC's \"Bye Bye Bye\" while dispatching TVA Minutemen using Logan's adamantine skeleton.",
+          "significance": "Sets the irreverent meta tone immediately."
+        },
+        {
+          "index": 2,
+          "timing": "post-credits",
+          "label": "Post-Credits Scene",
+          "summary": "Back inside the TVA monitor room, Deadpool plays uncut security footage proving Johnny Storm really did deliver the outrageous profanity-laced rant about Cassandra Nova word-for-word.",
+          "significance": "A pure comedic punchline clearing Wade's name."
+        }
+      ],
+      "openQuestionsAtThisPoint": [
+        "Why was Thor crying over Deadpool on that mysterious TVA monitor?",
+        "What became of Blade, Elektra, and Gambit left behind in The Void?"
+      ]
+    }
+  },
+  {
+    "id": "captain-america-brave-new-world",
+    "releaseIndex": 42,
+    "movieNumber": 35,
+    "tvSeason": null,
+    "title": "Captain America: Brave New World",
+    "type": "movie",
+    "phase": 5,
+    "releaseDate": "2025-02-14",
+    "chronologicalPlacement": "Spring 2027",
+    "chronologicalOrder": 42,
+    "tier": "essential",
+    "runtimeOrEpisodes": "118 min",
+    "keyCast": [
+      { "actor": "Anthony Mackie", "character": "Sam Wilson / Captain America" },
+      { "actor": "Harrison Ford", "character": "President Thaddeus \"Thunderbolt\" Ross / Red Hulk" },
+      { "actor": "Tim Blake Nelson", "character": "Dr. Samuel Sterns / The Leader" },
+      { "actor": "Danny Ramirez", "character": "Joaquin Torres / Falcon" },
+      { "actor": "Carl Lumbly", "character": "Isaiah Bradley" },
+      { "actor": "Shira Haas", "character": "Ruth Bat-Seraph" },
+      { "actor": "Giancarlo Esposito", "character": "Seth Voelkel / Sidewinder" },
+      { "actor": "Liv Tyler", "character": "Betty Ross" },
+      { "actor": "Sebastian Stan", "character": "Bucky Barnes (cameo)" }
+    ],
+    "preWatchRefresher": [
+      "Remember The Incredible Hulk (#2): Gen. Thaddeus Ross pursued Bruce Banner, Betty Ross was caught in the middle, and Dr. Samuel Sterns's forehead began mutating from gamma blood.",
+      "Recall Eternals (#26) left petrified Celestial Tiamut protruding from the Indian Ocean, and The Falcon and the Winter Soldier (#25) gave Sam the shield, Joaquin the Falcon wings, and honored Isaiah Bradley.",
+      "Stay after all credits for one ominous post-credits scene."
+    ],
+    "creditsAlert": "1 Post-Credits Scene — No mid-credits scene.",
+    "afterWatchDebrief": {
+      "headlineTakeaways": [
+        "Newly elected President Thaddeus Ross negotiates a treaty over Adamantium—an indestructible new metal discovered inside \"Celestial Island\" (the petrified body of Tiamut)—and asks Sam Wilson to rebuild the Avengers.",
+        "When Isaiah Bradley and sleeper agents mysteriously try to assassinate Ross, Sam and Joaquin Torres uncover that Ross secretly imprisoned Dr. Samuel Sterns (now the gamma-mutated genius The Leader) for 16 years to exploit his intellect.",
+        "Seeking revenge, Sterns spiked Ross's heart pills with gamma radiation; confronted publicly, Ross transforms into the rampaging Red Hulk and tears through the White House grounds.",
+        "Refusing to kill Ross, Sam talks Red Hulk back down using cherry-blossom memories of his estranged daughter Betty Ross.",
+        "Ross resigns, locks himself inside The Raft (reconciling gently with Betty), and Sam resolves to assemble a new Avengers team with Joaquin Torres."
+      ],
+      "callbacksToPrevious": [
+        {
+          "fromEntryId": "incredible-hulk",
+          "connectionText": "Resolves 17-year-old threads by bringing back Thaddeus Ross, Betty Ross, and the mutated Samuel Sterns."
+        },
+        {
+          "fromEntryId": "eternals",
+          "connectionText": "Turns the giant petrified Tiamut protruding from the Indian Ocean into the epicenter of a global Adamantium resource treaty."
+        },
+        {
+          "fromEntryId": "falcon-winter-soldier-s1",
+          "connectionText": "Continues Sam's tenure as Captain America, Joaquin Torres flying as Falcon, and Isaiah Bradley's hard-won freedom."
+        }
+      ],
+      "newConceptsIntroduced": [
+        {
+          "term": "Adamantium",
+          "explanation": "A nearly indestructible newly mined metal extracted from Celestial Island."
+        },
+        {
+          "term": "The Leader (Samuel Sterns)",
+          "explanation": "The gamma-mutated, hyper-intelligent strategist who manipulated Ross's presidency and gamma pills."
+        },
+        {
+          "term": "Red Hulk",
+          "explanation": "President Thaddeus Ross's furious, heat-radiating gamma transformation."
+        }
+      ],
+      "creditsBreakdown": [
+        {
+          "index": 1,
+          "timing": "post-credits",
+          "label": "Post-Credits Scene",
+          "summary": "Visiting Samuel Sterns inside The Raft, Sam Wilson listens as Sterns claims his probability models show colliding worlds approaching: \"We'll see what happens when you have to protect this place... from the others.\"",
+          "significance": "A chilling direct warning that threats from outside worlds are heading straight toward Earth-616."
+        }
+      ],
+      "openQuestionsAtThisPoint": [
+        "Who are \"the others\" Samuel Sterns's probability models detected coming from other worlds?",
+        "How fast can Sam Wilson actually rebuild the Avengers?",
+        "Will Sidewinder remain at large?"
+      ]
+    }
+  },
+  {
+    "id": "thunderbolts",
+    "releaseIndex": 43,
+    "movieNumber": 36,
+    "tvSeason": null,
+    "title": "Thunderbolts*",
+    "type": "movie",
+    "phase": 5,
+    "releaseDate": "2025-05-02",
+    "chronologicalPlacement": "Mid-2027 (post-credits: Late 2028)",
+    "chronologicalOrder": 43,
+    "tier": "essential",
+    "runtimeOrEpisodes": "127 min",
+    "keyCast": [
+      { "actor": "Florence Pugh", "character": "Yelena Belova" },
+      { "actor": "Sebastian Stan", "character": "Congressman Bucky Barnes" },
+      { "actor": "David Harbour", "character": "Red Guardian" },
+      { "actor": "Wyatt Russell", "character": "John Walker / U.S. Agent" },
+      { "actor": "Hannah John-Kamen", "character": "Ava Starr / Ghost" },
+      { "actor": "Lewis Pullman", "character": "Robert \"Bob\" Reynolds / Sentry / The Void" },
+      { "actor": "Julia Louis-Dreyfus", "character": "CIA Director Valentina Allegra de Fontaine" },
+      { "actor": "Geraldine Viswanathan", "character": "Mel" },
+      { "actor": "Olga Kurylenko", "character": "Taskmaster" }
+    ],
+    "preWatchRefresher": [
+      "Remember these antiheroes from earlier entries: Yelena, Red Guardian, and Taskmaster (Black Widow #24), Ghost (Ant-Man and the Wasp #20), U.S. Agent (TFATWS #25), and CIA Director Valentina (Black Widow, TFATWS, Wakanda Forever).",
+      "Also recall the lingering mystery from Spider-Man: Homecoming (#16): who bought Avengers Tower?",
+      "Stay for both a funny mid-credits scene and a major post-credits scene."
+    ],
+    "creditsAlert": "1 Mid-Credits Scene, 1 Post-Credits Scene — Stay to the very end.",
+    "afterWatchDebrief": {
+      "headlineTakeaways": [
+        "Facing impeachment led by Congressman Bucky Barnes, CIA Director Valentina lures Yelena, John Walker, Ghost, and Taskmaster into an O.X.E. vault to kill each other; Ghost kills Taskmaster, and the survivors escape with mysterious test subject Bob Reynolds.",
+        "Uniting with Red Guardian and Bucky, the ragtag team confronts Valentina—who is revealed to have bought Avengers Tower (renamed \"The Watchtower\").",
+        "Valentina grooms Bob as the golden superhuman \"Sentry,\" until his repressed depression erupts as The Void, blanketing Manhattan in shadow \"shame rooms.\"",
+        "Instead of brute force, Yelena leads the team into the Void's shadows to embrace Bob emotionally and help him pull back from darkness.",
+        "Dodging arrest with a PR stunt, Valentina hijacks a live press conference to unveil them as \"The New Avengers\"—explaining the asterisk in the film's title."
+      ],
+      "callbacksToPrevious": [
+        {
+          "fromEntryId": "spider-man-homecoming",
+          "connectionText": "Solves the 8-year mystery of who purchased Avengers Tower from Tony Stark."
+        },
+        {
+          "fromEntryId": "black-widow",
+          "connectionText": "Resolves Yelena, Red Guardian, and Taskmaster's arcs—ending with Taskmaster's sudden death."
+        },
+        {
+          "fromEntryId": "ant-man-and-the-wasp",
+          "connectionText": "Brings back Ava Starr / Ghost working under Valentina."
+        },
+        {
+          "fromEntryId": "captain-america-brave-new-world",
+          "connectionText": "Creates a direct friction point with Sam Wilson's effort to rebuild the Avengers."
+        }
+      ],
+      "newConceptsIntroduced": [
+        {
+          "term": "The New Avengers",
+          "explanation": "Valentina's officially branded team of former outcasts operating out of The Watchtower (formerly Avengers Tower)."
+        },
+        {
+          "term": "Sentry & The Void",
+          "explanation": "Bob Reynolds—an impossibly powerful golden hero haunted by a destructive dark persona fueled by shame and depression."
+        }
+      ],
+      "creditsBreakdown": [
+        {
+          "index": 1,
+          "timing": "mid-credits",
+          "label": "Mid-Credits Scene",
+          "summary": "A clean-shaven Red Guardian enthusiastically tries to convince an unimpressed grocery shopper to buy a box of Wheaties featuring \"The New Avengers\" on the cover.",
+          "significance": "A hilarious look at Alexei enjoying his newfound public fame."
+        },
+        {
+          "index": 2,
+          "timing": "post-credits",
+          "label": "Post-Credits Scene (14 Months Later)",
+          "summary": "At the Watchtower, Yelena, Bucky, Walker, Ghost, Red Guardian, and Bob debate Sam Wilson suing them over the Avengers name—when alarms spot an extradimensional spacecraft bearing a giant blue \"4\" entering Earth-616's atmosphere. Card reads: \"The New Avengers and Bob will return.\"",
+          "significance": "Marks the sudden arrival of an unknown spacecraft from outside Earth-616."
+        }
+      ],
+      "openQuestionsAtThisPoint": [
+        "Who is aboard the extradimensional spacecraft bearing the giant blue \"4\"?",
+        "Will Sam Wilson and Bucky Barnes resolve their rival Avengers rift?",
+        "Can Bob Reynolds keep The Void safely suppressed?"
+      ]
+    }
+  }
+]

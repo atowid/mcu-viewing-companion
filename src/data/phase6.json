@@ -1,0 +1,321 @@
+[
+  {
+    "id": "fantastic-four-first-steps",
+    "releaseIndex": 44,
+    "movieNumber": 37,
+    "tvSeason": null,
+    "title": "The Fantastic Four: First Steps",
+    "type": "movie",
+    "phase": 6,
+    "releaseDate": "2025-07-25",
+    "chronologicalPlacement": "Retro-futuristic 1964–1965 on Earth-828 (mid-credits: +4 yrs)",
+    "chronologicalOrder": 44,
+    "tier": "essential",
+    "runtimeOrEpisodes": "115 min",
+    "keyCast": [
+      { "actor": "Pedro Pascal", "character": "Reed Richards / Mister Fantastic" },
+      { "actor": "Vanessa Kirby", "character": "Sue Storm / Invisible Woman" },
+      { "actor": "Joseph Quinn", "character": "Johnny Storm / Human Torch" },
+      { "actor": "Ebon Moss-Bachrach", "character": "Ben Grimm / The Thing" },
+      { "actor": "Ralph Ineson", "character": "Galactus" },
+      { "actor": "Julia Garner", "character": "Shalla-Bal / Silver Surfer" },
+      { "actor": "Paul Walter Hauser", "character": "Mole Man" },
+      { "actor": "Natasha Lyonne", "character": "Rachel Rozman" },
+      { "actor": "Sarah Niles", "character": "Lynne Nichols" },
+      { "actor": "Matthew Wood", "character": "H.E.R.B.I.E. (voice)" },
+      { "actor": "Robert Downey Jr.", "character": "Doctor Doom (mid-credits cameo)" }
+    ],
+    "preWatchRefresher": [
+      "Remember Thunderbolts* (#36)'s post-credits scene ended with a giant extradimensional ship bearing a blue \"4\" entering Earth-616's atmosphere.",
+      "Now step into a separate, retro-futuristic 1960s universe—where Marvel's First Family are already world-famous heroes.",
+      "Stay for both a pivotal mid-credits scene and a fun post-credits scene."
+    ],
+    "creditsAlert": "Opening TV Intro + 1 Mid-Credits Scene, 1 Post-Credits Scene — Stay to the very end.",
+    "afterWatchDebrief": {
+      "headlineTakeaways": [
+        "On retro-futuristic 1960s Earth-828, beloved heroes Reed Richards, Sue Storm, Johnny Storm, and Ben Grimm face a planet-eating threat: Galactus, heralded by Shalla-Bal (Silver Surfer).",
+        "Galactus demands Reed and Sue's newborn son Franklin Richards to spare Earth; refusing, the team tries shifting Earth away via massive teleportation tech before confronting Galactus directly in Times Square.",
+        "A redeemed Shalla-Bal helps banish both herself and Galactus through a teleporter deep into space.",
+        "Pushed past her limits during the fight, Sue Storm seemingly dies—until baby Franklin touches her chest and miraculously resurrects her, revealing immense cosmic power."
+      ],
+      "callbacksToPrevious": [
+        {
+          "fromEntryId": "thunderbolts",
+          "connectionText": "Introduces the family associated with the giant blue \"4\" emblem spotted approaching Earth-616."
+        },
+        {
+          "fromEntryId": "doctor-strange-multiverse-of-madness",
+          "connectionText": "Expands the alternate-universe roster following Earth-838's brief Reed Richards variant."
+        }
+      ],
+      "newConceptsIntroduced": [
+        {
+          "term": "Earth-828 & The Fantastic Four",
+          "explanation": "A bright, atomic-age parallel universe home to Reed, Sue, Johnny, Ben, and their robot helper H.E.R.B.I.E.—plus an empty Latveria chair at the Future Foundation."
+        },
+        {
+          "term": "Galactus & Shalla-Bal",
+          "explanation": "A colossal planet-devouring entity and his redeemed herald, both exiled into deep space."
+        },
+        {
+          "term": "Franklin Richards",
+          "explanation": "Reed and Sue's newborn son, displaying astonishing life-restoring cosmic power."
+        },
+        {
+          "term": "Doctor Doom (Victor von Doom)",
+          "explanation": "A green-cloaked figure holding a metallic mask seen kneeling beside young Franklin in the mid-credits scene."
+        }
+      ],
+      "creditsBreakdown": [
+        {
+          "index": 1,
+          "timing": "mid-credits",
+          "label": "Mid-Credits Scene (4 Years Later)",
+          "summary": "Inside the Baxter Building, Sue Storm steps back into the room to find a hooded figure in a green cloak holding a metallic mask beside preschool-aged Franklin Richards: Victor von Doom / Doctor Doom. (Note: Doom's face is NOT fully shown to the audience in this scene.)",
+          "significance": "Reveals Doctor Doom has infiltrated Earth-828 and taken a sinister interest in Franklin Richards."
+        },
+        {
+          "index": 2,
+          "timing": "post-credits",
+          "label": "Post-Credits Scene",
+          "summary": "An in-universe 1960s animated Fantastic Four cartoon intro shows the team battling Red Ghost and his Super-Apes, ending with Ben yelling \"It's clobberin' time!\" before H.E.R.B.I.E. walks over and turns off the TV.",
+          "significance": "A charming throwback gag closing the film's retro tone."
+        }
+      ],
+      "openQuestionsAtThisPoint": [
+        "Why is Doctor Doom interested in young Franklin Richards—and what happens next on Earth-828?",
+        "How do the Fantastic Four end up piloting a ship into Earth-616?",
+        "Could Galactus and Shalla-Bal ever return from deep space?"
+      ]
+    }
+  },
+  {
+    "id": "spider-man-brand-new-day",
+    "releaseIndex": 45,
+    "movieNumber": 38,
+    "tvSeason": null,
+    "title": "Spider-Man: Brand New Day",
+    "type": "movie",
+    "phase": 6,
+    "releaseDate": "2026-07-31",
+    "chronologicalPlacement": "Late 2028",
+    "chronologicalOrder": 45,
+    "tier": "supplementary",
+    "runtimeOrEpisodes": "141 min",
+    "keyCast": [
+      { "actor": "Tom Holland", "character": "Peter Parker / Spider-Man" },
+      { "actor": "Zendaya", "character": "MJ" },
+      { "actor": "Sadie Sink", "character": "Jean Grey" },
+      { "actor": "Jacob Batalon", "character": "Ned Leeds" },
+      { "actor": "Jon Bernthal", "character": "Frank Castle / The Punisher" },
+      { "actor": "Mark Ruffalo", "character": "Bruce Banner / Savage Hulk" },
+      { "actor": "Michael Mando", "character": "Mac Gargan / Scorpion" },
+      { "actor": "Tramell Tillman", "character": "William \"Bill\" Metzger" },
+      { "actor": "Florence Pugh", "character": "Yelena Belova" },
+      { "actor": "Marvin \"Krondon\" Jones III", "character": "Lonnie Lincoln / Tombstone" },
+      { "actor": "Liza Colón-Zayas", "character": "Det. Jean DeWolff" },
+      { "actor": "Marisa Tomei", "character": "Aunt May (archival/memory)" },
+      { "actor": "Benedict Cumberbatch", "character": "Doctor Strange (extended re-release only)" },
+      { "actor": "Benedict Wong", "character": "Wong (extended re-release only)" }
+    ],
+    "preWatchRefresher": [
+      "Remember Spider-Man: No Way Home (#27) ended with everyone on Earth forgetting Peter Parker existed—leaving him completely isolated.",
+      "Recall Mac Gargan vowed revenge in Homecoming (#16)'s mid-credits scene, and Yelena Belova became a New Avenger in Thunderbolts* (#36).",
+      "Note: The extended re-release (Spider-Man: [Brand New] Brand New Day) swaps in completely different credits scenes from the original July 2026 theatrical cut."
+    ],
+    "creditsAlert": "Original cut: 1 Post-Credits Scene — Extended re-release: 1 Mid-Credits Scene, 1 Post-Credits Scene.",
+    "afterWatchDebrief": {
+      "headlineTakeaways": [
+        "Four years after No Way Home, profound isolation triggers an unexpected biological evolution in Peter Parker, granting organic webbing.",
+        "Crossing paths with Frank Castle (The Punisher), Yelena Belova, and Detective Jean DeWolff, Peter uncovers a DODC facility led by Director William \"Bill\" Metzger conducting secret mutant experiments.",
+        "A stealthily introduced young mutant telepath—Jean Grey—uses her expanding powers to puppet Mac Gargan (Scorpion) and strip Bruce Banner's gamma inhibitor, unleashing the Savage Hulk.",
+        "Peter takes a bullet protecting Jean, finds honest emotional closure with MJ despite her lack of memories, and finally decides to stop hiding—approaching Ned Leeds (who built a \"Spidey-Tracker\" app) to reconnect."
+      ],
+      "callbacksToPrevious": [
+        {
+          "fromEntryId": "spider-man-no-way-home",
+          "connectionText": "Explores the lonely four-year toll of Strange's memory-erasing spell on Peter, MJ, and Ned."
+        },
+        {
+          "fromEntryId": "spider-man-homecoming",
+          "connectionText": "Brings back Michael Mando's Mac Gargan finally operating as Scorpion."
+        },
+        {
+          "fromEntryId": "thunderbolts",
+          "connectionText": "Features Yelena Belova crossing paths with street-level New York."
+        },
+        {
+          "fromEntryId": "ms-marvel-s1",
+          "connectionText": "Expands the Earth-616 mutant presence first signaled by Kamala Khan's genetic mutation."
+        }
+      ],
+      "newConceptsIntroduced": [
+        {
+          "term": "Earth-616 Jean Grey",
+          "explanation": "A powerful young telepathic/telekinetic mutant searching for her sister Sara inside DODC custody."
+        },
+        {
+          "term": "William \"Bill\" Metzger & DODC Genetics",
+          "explanation": "The DODC director running clandestine mutant experimentation programs."
+        },
+        {
+          "term": "Savage Hulk (Return)",
+          "explanation": "With his inhibitor removed by Jean Grey, Bruce Banner reverts from calm Smart Hulk back to uncontrolled Savage Hulk."
+        }
+      ],
+      "creditsBreakdown": [
+        {
+          "index": 1,
+          "timing": "post-credits",
+          "label": "Post-Credits Scene (Original July 2026 Cut)",
+          "summary": "Ned's \"Spidey Tracker\" app zooms past the Moon straight out into deep space, flashing \"Spider-Man found.\" Title card reads: \"Spider-Man Will Return.\"",
+          "significance": "Leaves Peter's off-world location a complete mystery."
+        },
+        {
+          "index": 2,
+          "timing": "re-release",
+          "label": "Mid-Credits Scene (Extended Re-Release: [Brand New] Brand New Day)",
+          "summary": "A surviving William \"Bill\" Metzger flees New York in an SUV carrying Peter Parker's power-inhibitor chip while a radio broadcast leaks classified DODC mutant genetics files.",
+          "significance": "Escalates mutant paranoia inside Earth-616 using Peter's own stolen technology."
+        },
+        {
+          "index": 3,
+          "timing": "re-release",
+          "label": "Post-Credits Scene (Extended Re-Release: [Brand New] Brand New Day)",
+          "summary": "Inside the Sanctum Sanctorum, a panicked Doctor Strange bursts back in to warn Wong that someone implied to be Doctor Doom is causing incursions and abducting heavy-hitters including Bruce Banner and Carol Danvers—right before a green energy flash breaches the Sanctum.",
+          "significance": "Drops the Spidey Tracker in favor of a direct multiversal crisis alarm."
+        }
+      ],
+      "openQuestionsAtThisPoint": [
+        "How did Spider-Man end up tracked far past the Moon in the original cut?",
+        "What will Bill Metzger do with Peter's inhibitor chip and leaked mutant files?",
+        "What happened to Bruce Banner, Carol Danvers, Doctor Strange, and Wong after the green energy flash?"
+      ]
+    }
+  },
+  {
+    "id": "avengers-doomsday",
+    "releaseIndex": 46,
+    "movieNumber": 39,
+    "tvSeason": null,
+    "title": "Avengers: Doomsday",
+    "type": "movie",
+    "phase": 6,
+    "releaseDate": "2026-12-18",
+    "chronologicalPlacement": "Late 2028 / Multiversal Collapse",
+    "chronologicalOrder": 46,
+    "tier": "essential",
+    "runtimeOrEpisodes": "165 min",
+    "keyCast": [
+      { "actor": "Robert Downey Jr.", "character": "Victor von Doom / Doctor Doom & Tony Stark (Earth-1438)" },
+      { "actor": "Chris Evans", "character": "Steve Rogers / Nomad" },
+      { "actor": "Chris Hemsworth", "character": "Thor" },
+      { "actor": "Pedro Pascal", "character": "Reed Richards" },
+      { "actor": "Vanessa Kirby", "character": "Sue Storm" },
+      { "actor": "Joseph Quinn", "character": "Johnny Storm" },
+      { "actor": "Ebon Moss-Bachrach", "character": "Ben Grimm" },
+      { "actor": "Paul Rudd", "character": "Scott Lang / Ant-Man" },
+      { "actor": "Anthony Mackie", "character": "Sam Wilson / Captain America" },
+      { "actor": "Florence Pugh", "character": "Yelena Belova" },
+      { "actor": "Sebastian Stan", "character": "Bucky Barnes" },
+      { "actor": "Lewis Pullman", "character": "Bob / Sentry" },
+      { "actor": "Simu Liu", "character": "Shang-Chi" },
+      { "actor": "Letitia Wright", "character": "Shuri" },
+      { "actor": "Winston Duke", "character": "M'Baku" },
+      { "actor": "Tenoch Huerta", "character": "Namor" },
+      { "actor": "Danny Ramirez", "character": "Joaquin Torres" },
+      { "actor": "Hayley Atwell", "character": "Peggy Carter" },
+      { "actor": "Tom Hiddleston", "character": "God Loki" },
+      { "actor": "Elizabeth Olsen", "character": "Wanda Maximoff" },
+      { "actor": "Hugh Jackman", "character": "Wolverine" },
+      { "actor": "Ryan Reynolds", "character": "Deadpool" },
+      { "actor": "Tobey Maguire", "character": "Spider-Man (Earth-1127)" },
+      { "actor": "Patrick Stewart", "character": "Professor X (final film role)" },
+      { "actor": "Ian McKellen", "character": "Magneto" },
+      { "actor": "James Marsden", "character": "Cyclops" },
+      { "actor": "Kelsey Grammer", "character": "Beast" },
+      { "actor": "Alan Cumming", "character": "Nightcrawler" },
+      { "actor": "Rebecca Romijn", "character": "Mystique" },
+      { "actor": "Channing Tatum", "character": "Gambit" }
+    ],
+    "preWatchRefresher": [
+      "Remember the three critical pillars converging here: God Loki holding the Multiverse at the End of Time (Loki S2 #39), Doctor Doom eyeing Franklin Richards on Earth-828 (First Steps #37), and Earth-10005 surviving via Deadpool & Wolverine (#34).",
+      "Recall Sam Wilson's Avengers (#35) and Yelena Belova's New Avengers (#36) have been split over the Avengers name, while Doctor Strange warned of Incursions (#28, #38).",
+      "Note: Stay for a poignant mid-credits tribute and one wild post-credits scene (expanded to all standard theaters Dec 22, 2026)."
+    ],
+    "creditsAlert": "Final Pre-Credits Scene + 1 Mid-Credits Tribute + 1 Post-Credits Scene — Stay to the very end.",
+    "afterWatchDebrief": {
+      "headlineTakeaways": [
+        "Cascading Incursions wipe out Earth-1438 (as an escape pod launches free) and Tobey Maguire's Earth-1127 (note: TVA monitors label this Earth-1127, diverging from older handbook designation Earth-96283), leaving only Earth-10005, Earth-828, and Earth-616.",
+        "On Earth-828, Victor von Doom discovers Steve Rogers and Peggy Carter living there with son James Rogers—learning their arrival triggered the accident that killed Doom's wife and son—driving Doom to collapse the Multiverse.",
+        "At the End of Time, Steve and Thor find the TVA shattered and God Loki dead, his \"World Heart\" ripped out by Doom to power his spell.",
+        "Doom hijacks the heroes' defense cannons and Sentinels: Scott Lang dies sacrificing himself inside Earth-828's cannon (after one last call to Cassie); Cyclops, Beast, and Nightcrawler die as Earth-10005 falls (Mystique goes missing/presumed lost, body never recovered); Professor X is severely incapacitated/fallen during a mystic witch assault; Thor rips off Doom's mask, freezes seeing Tony Stark's exact face, and is fatally blasted through the chest.",
+        "Consuming James Rogers's soul/essence in his ritual alongside Loki's World Heart and Wanda's drained magic, Doom fuses the remnants of reality into Battleworld—ruling as God Emperor Doom over brainwashed Fantastic Four and gladiator Steve Rogers (\"Nomad\")."
+      ],
+      "callbacksToPrevious": [
+        {
+          "fromEntryId": "avengers-endgame",
+          "connectionText": "Shows the devastating unforeseen consequence of Steve Rogers remaining in the past with Peggy Carter."
+        },
+        {
+          "fromEntryId": "loki-s2",
+          "connectionText": "Destroys the exact End-of-Time throne where God Loki held Yggdrasil alive."
+        },
+        {
+          "fromEntryId": "fantastic-four-first-steps",
+          "connectionText": "Escalates Doctor Doom's arrival on Earth-828 into full multiversal collapse."
+        },
+        {
+          "fromEntryId": "deadpool-and-wolverine",
+          "connectionText": "Unites Deadpool, Wolverine, and Gambit back alongside Earth-10005's X-Men."
+        },
+        {
+          "fromEntryId": "captain-america-brave-new-world",
+          "connectionText": "Fulfills Samuel Sterns's post-credits warning about colliding worlds and \"the others.\""
+        }
+      ],
+      "newConceptsIntroduced": [
+        {
+          "term": "Battleworld",
+          "explanation": "A single patchwork planet forged from the ruins of dead universes, ruled by God Emperor Doom."
+        },
+        {
+          "term": "World Heart",
+          "explanation": "Loki's ripped-out core used by Doom to rewrite collapsing reality."
+        },
+        {
+          "term": "Earth-1438 & Stark Solutions",
+          "explanation": "A destroyed alternate universe whose lone Tony Stark variant escapes in a \"Stark Solutions\" pod."
+        }
+      ],
+      "creditsBreakdown": [
+        {
+          "index": 1,
+          "timing": "pre-credits",
+          "label": "Final Pre-Credits Scene",
+          "summary": "The battered \"Stark Solutions\" escape pod from Earth-1438 crash-lands onto Battleworld. The canopy opens to reveal a surviving Earth-1438 Tony Stark variant waking to AC/DC's \"Back in Black.\"",
+          "significance": "Introduces an unexpected heroic Tony Stark variant stranded directly inside God Emperor Doom's domain."
+        },
+        {
+          "index": 2,
+          "timing": "mid-credits",
+          "label": "Mid-Credits Tribute Card",
+          "summary": "A dignified memorial portrait honoring Sir Patrick Stewart reading: \"Our professor. Our captain. Our friend.\"",
+          "significance": "Pays tribute to the late actor's final screen performance as Charles Xavier."
+        },
+        {
+          "index": 3,
+          "timing": "post-credits",
+          "label": "Post-Credits Scene",
+          "summary": "In a prehistoric domain of Battleworld, armored barbarian Red Hulks ride straight into battle atop giant T. rexes. (Note: Gated to Infinity Vision screens Dec 18, 2026; expanded to all standard theaters Dec 22, 2026.)",
+          "significance": "Offers a wild first glimpse of the brutal, patchwork domains spanning Battleworld."
+        }
+      ],
+      "openQuestionsAtThisPoint": [
+        "Why does Victor von Doom share Tony Stark's exact scarred face?",
+        "Why did Steve Rogers suddenly lose the ability to lift Mjolnir?",
+        "What happened to missing Earth-616 heroes like Spider-Man, Doctor Strange, Clea, and Monica Rambeau—and can Earth-1438 Tony Stark rally a rebellion on Battleworld?"
+      ]
+    }
+  }
+]

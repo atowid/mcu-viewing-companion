@@ -1,0 +1,542 @@
+[
+  {
+    "id": "iron-man-3",
+    "releaseIndex": 7,
+    "movieNumber": 7,
+    "tvSeason": null,
+    "title": "Iron Man 3",
+    "type": "movie",
+    "phase": 2,
+    "releaseDate": "2013-05-03",
+    "chronologicalPlacement": "December 2013",
+    "chronologicalOrder": 8,
+    "tier": "supplementary",
+    "runtimeOrEpisodes": "130 min",
+    "keyCast": [
+      { "actor": "Robert Downey Jr.", "character": "Tony Stark / Iron Man" },
+      { "actor": "Gwyneth Paltrow", "character": "Pepper Potts" },
+      { "actor": "Don Cheadle", "character": "Col. James Rhodes / Iron Patriot" },
+      { "actor": "Guy Pearce", "character": "Aldrich Killian" },
+      { "actor": "Ben Kingsley", "character": "Trevor Slattery (\"The Mandarin\")" },
+      { "actor": "Rebecca Hall", "character": "Dr. Maya Hansen" },
+      { "actor": "Jon Favreau", "character": "Happy Hogan" },
+      { "actor": "Ty Simpkins", "character": "Harley Keener" },
+      { "actor": "Mark Ruffalo", "character": "Bruce Banner (cameo)" }
+    ],
+    "preWatchRefresher": [
+      "Remember Tony Stark's near-death trip through the wormhole in The Avengers (#6)—that battle shook his sense of safety.",
+      "Also recall the Ten Rings group that captured Tony in Iron Man (#1).",
+      "Chronology note: Marvel's Official Timeline places this story in December 2013 (reconciling on-screen dates over a \"13 years\" line referencing New Year's Eve 1999)."
+    ],
+    "creditsAlert": "1 Post-Credits Scene — Stay to the very end.",
+    "afterWatchDebrief": {
+      "headlineTakeaways": [
+        "Haunted by anxiety and panic attacks after the Battle of New York, Tony obsessively builds dozens of specialized Iron Man suits (the Iron Legion).",
+        "When broadcasts from a terrorist called \"The Mandarin\" (claiming Ten Rings ties) leave Happy Hogan injured, Tony foolishly gives out his home address—and helicopters destroy his Malibu mansion.",
+        "Crash-landing in Tennessee and helped by resourceful kid Harley Keener, Tony uncovers A.I.M. (led by Aldrich Killian and Maya Hansen) and Extremis, a volatile bio-treatment granting extreme heat and regeneration.",
+        "Tony learns \"The Mandarin\" is actually Trevor Slattery, a clueless British actor hired by Killian to mask Extremis explosions while plotting to kidnap President Matthew Ellis using Rhodey's rebranded Iron Patriot suit.",
+        "Using the remote-controlled House Party Protocol, Tony and an Extremis-infected Pepper defeat Killian; Tony then destroys his obsessive suit fleet (Clean Slate Protocol), stabilizes Pepper, and has surgery to permanently remove his chest shrapnel and Arc Reactor."
+      ],
+      "callbacksToPrevious": [
+        {
+          "fromEntryId": "the-avengers",
+          "connectionText": "Tony's panic attacks and sleepless engineering spring directly from his trip through the wormhole above Manhattan."
+        },
+        {
+          "fromEntryId": "iron-man",
+          "connectionText": "Revisits the Ten Rings name and closes the chapter on the chest shrapnel Tony lived with since Afghanistan."
+        }
+      ],
+      "newConceptsIntroduced": [
+        {
+          "term": "Extremis",
+          "explanation": "An experimental bio-enhancement created by Maya Hansen and weaponized by A.I.M. that heals injuries and generates lethal heat—sometimes causing unstable subjects to explode."
+        },
+        {
+          "term": "A.I.M. (Advanced Idea Mechanics)",
+          "explanation": "Aldrich Killian's privately funded think tank behind Extremis and the staged Mandarin threat."
+        },
+        {
+          "term": "Clean Slate Protocol",
+          "explanation": "Tony's decision to self-destruct his obsessive Iron Legion fleet as a fresh start."
+        }
+      ],
+      "creditsBreakdown": [
+        {
+          "index": 1,
+          "timing": "post-credits",
+          "label": "Post-Credits Scene",
+          "summary": "The movie's narration turns out to be Tony venting on a couch to a dozing Bruce Banner, who reminds him he is \"not that kind of doctor.\" Title card reads: \"Tony Stark will return.\"",
+          "significance": "A comedic capper underscoring the growing friendship between Tony Stark and Bruce Banner."
+        }
+      ],
+      "openQuestionsAtThisPoint": [
+        "Without a chest Arc Reactor or his fleet of suits, what kind of Iron Man will Tony Stark be going forward?",
+        "How will the genuine Ten Rings organization feel about Killian and Trevor Slattery appropriating their name?"
+      ]
+    }
+  },
+  {
+    "id": "thor-dark-world",
+    "releaseIndex": 8,
+    "movieNumber": 8,
+    "tvSeason": null,
+    "title": "Thor: The Dark World",
+    "type": "movie",
+    "phase": 2,
+    "releaseDate": "2013-11-08",
+    "chronologicalPlacement": "Late 2013",
+    "chronologicalOrder": 9,
+    "tier": "supplementary",
+    "runtimeOrEpisodes": "112 min",
+    "keyCast": [
+      { "actor": "Chris Hemsworth", "character": "Thor" },
+      { "actor": "Natalie Portman", "character": "Jane Foster" },
+      { "actor": "Tom Hiddleston", "character": "Loki" },
+      { "actor": "Anthony Hopkins", "character": "Odin" },
+      { "actor": "Christopher Eccleston", "character": "Malekith" },
+      { "actor": "Rene Russo", "character": "Frigga" },
+      { "actor": "Idris Elba", "character": "Heimdall" },
+      { "actor": "Stellan Skarsgård", "character": "Dr. Erik Selvig" },
+      { "actor": "Kat Dennings", "character": "Darcy Lewis" },
+      { "actor": "Jaimie Alexander", "character": "Lady Sif" },
+      { "actor": "Ray Stevenson", "character": "Volstagg" },
+      { "actor": "Benicio del Toro", "character": "Taneleer Tivan / The Collector (mid-credits)" }
+    ],
+    "preWatchRefresher": [
+      "Remember Thor (#4) left the Bifrost shattered and Thor separated from Jane Foster.",
+      "In The Avengers (#6), Thor used the Tesseract to return home with Loki as a prisoner.",
+      "Stay for both a mid-credits scene and a post-credits scene."
+    ],
+    "creditsAlert": "1 Mid-Credits Scene, 1 Post-Credits Scene — Stay to the very end.",
+    "afterWatchDebrief": {
+      "headlineTakeaways": [
+        "Millennia ago, Odin's father Bor stopped Malekith and the Dark Elves from unleashing the Aether—a fluid dark-matter weapon—during the Convergence, a rare alignment of the Nine Realms.",
+        "In London, Jane Foster stumbles into a portal and absorbs the Aether; Thor brings her to Asgard for protection, drawing Malekith's raid in which Queen Frigga is killed defending Jane.",
+        "Desperate to stop Malekith, Thor breaks Loki out of prison; during a confrontation on Svartalfheim, Malekith extracts the Aether and Loki appears to die protecting Thor.",
+        "Using Dr. Selvig's gravitational devices during the Convergence in Greenwich, Thor defeats Malekith and seals the Aether safely away.",
+        "Thor declines the throne of Asgard to live on Earth with Jane—unaware that Loki faked his death, usurped the throne, and is now secretly impersonating Odin."
+      ],
+      "callbacksToPrevious": [
+        {
+          "fromEntryId": "thor",
+          "connectionText": "Resolves Thor's separation from Jane Foster and continues the fragile dynamic between Thor, Loki, and Odin."
+        },
+        {
+          "fromEntryId": "the-avengers",
+          "connectionText": "Opens with Loki being sentenced by Odin for his attack on New York and confirms Asgard currently stores the Tesseract."
+        }
+      ],
+      "newConceptsIntroduced": [
+        {
+          "term": "The Aether",
+          "explanation": "A fluid, destructive dark-matter relic pursued by Malekith during the Nine Realms' Convergence."
+        },
+        {
+          "term": "Infinity Stones",
+          "explanation": "Named for the first time in the mid-credits scene, where Volstagg confirms both the Tesseract and the Aether are Infinity Stones."
+        },
+        {
+          "term": "The Collector (Taneleer Tivan)",
+          "explanation": "An eccentric cosmic curator who accepts custody of the Aether from Volstagg and Lady Sif."
+        },
+        {
+          "term": "The Convergence",
+          "explanation": "A once-every-5,000-years alignment of the Nine Realms that weakens barriers between worlds."
+        }
+      ],
+      "creditsBreakdown": [
+        {
+          "index": 1,
+          "timing": "mid-credits",
+          "label": "Mid-Credits Scene",
+          "summary": "Volstagg and Lady Sif deliver the Aether to Taneleer Tivan, The Collector, explaining it is unwise to keep two Infinity Stones close together with the Tesseract in Asgard. Once they leave, The Collector murmurs, \"One down, five to go.\"",
+          "significance": "Explicitly confirms there are six Infinity Stones across the cosmos—and that the Tesseract and Aether are two of them."
+        },
+        {
+          "index": 2,
+          "timing": "post-credits",
+          "label": "Post-Credits Scene",
+          "summary": "Thor returns to Jane's London apartment to reunite with her, while a stray Jotunheim frost beast chases pigeons through an empty industrial lot.",
+          "significance": "Confirms Thor is back on Earth alongside Jane and leaves a humorous Convergence leftover loose in London."
+        }
+      ],
+      "openQuestionsAtThisPoint": [
+        "What happened to the real Odin now that Loki is impersonating him on Asgard's throne?",
+        "Why does The Collector want all six Infinity Stones, and where are the other four?",
+        "Will Thor ever learn that his brother survived and deceived him again?"
+      ]
+    }
+  },
+  {
+    "id": "captain-america-winter-soldier",
+    "releaseIndex": 9,
+    "movieNumber": 9,
+    "tvSeason": null,
+    "title": "Captain America: The Winter Soldier",
+    "type": "movie",
+    "phase": 2,
+    "releaseDate": "2014-04-04",
+    "chronologicalPlacement": "Spring 2014",
+    "chronologicalOrder": 10,
+    "tier": "essential",
+    "runtimeOrEpisodes": "136 min",
+    "keyCast": [
+      { "actor": "Chris Evans", "character": "Steve Rogers / Captain America" },
+      { "actor": "Scarlett Johansson", "character": "Natasha Romanoff / Black Widow" },
+      { "actor": "Anthony Mackie", "character": "Sam Wilson / Falcon" },
+      { "actor": "Sebastian Stan", "character": "Bucky Barnes / The Winter Soldier" },
+      { "actor": "Samuel L. Jackson", "character": "Nick Fury" },
+      { "actor": "Robert Redford", "character": "Alexander Pierce" },
+      { "actor": "Cobie Smulders", "character": "Agent Maria Hill" },
+      { "actor": "Emily VanCamp", "character": "Sharon Carter / Agent 13" },
+      { "actor": "Frank Grillo", "character": "Brock Rumlow" },
+      { "actor": "Toby Jones", "character": "Dr. Arnim Zola" },
+      { "actor": "Thomas Kretschmann", "character": "Baron Wolfgang von Strucker (mid-credits)" },
+      { "actor": "Elizabeth Olsen", "character": "Wanda Maximoff (mid-credits)" },
+      { "actor": "Aaron Taylor-Johnson", "character": "Pietro Maximoff (mid-credits)" }
+    ],
+    "preWatchRefresher": [
+      "Remember Steve Rogers woke up in modern times in Captain America: The First Avenger (#5) after losing his best friend Bucky Barnes and fighting HYDRA and Dr. Arnim Zola.",
+      "Recall that Steve and Natasha Romanoff teamed up under Nick Fury and Maria Hill in The Avengers (#6), where S.H.I.E.L.D.'s secrecy already caused friction.",
+      "Stay for both a mid-credits scene and a post-credits scene."
+    ],
+    "creditsAlert": "1 Mid-Credits Scene, 1 Post-Credits Scene — Stay to the very end.",
+    "afterWatchDebrief": {
+      "headlineTakeaways": [
+        "Working for S.H.I.E.L.D. in Washington, D.C., Steve befriends veteran Sam Wilson (Falcon) and questions Project Insight—three armed Helicarriers built to eliminate threats preemptively.",
+        "Ambushed by a cybernetic assassin called the Winter Soldier, Nick Fury warns Steve \"Don't trust anyone\" and fakes his own death to uncover a conspiracy at the highest level.",
+        "Framed by senior official Alexander Pierce, Steve and Natasha discover the digitized mind of Dr. Arnim Zola at Camp Lehigh, learning HYDRA secretly grew inside S.H.I.E.L.D. since its founding and murdered Howard and Maria Stark in 1991.",
+        "Steve learns the Winter Soldier is his brainwashed WWII best friend, Bucky Barnes; alongside Sam Wilson, Maria Hill, and Fury, Steve and Natasha wreck the Insight Helicarriers and dump all S.H.I.E.L.D./HYDRA files online, dismantling S.H.I.E.L.D.",
+        "Refusing to fight his old friend, Steve falls into the Potomac where Bucky pulls him to safety and disappears; Fury goes underground, Brock Rumlow survives severe burns, and Steve and Sam begin searching for Bucky."
+      ],
+      "callbacksToPrevious": [
+        {
+          "fromEntryId": "captain-america-first-avenger",
+          "connectionText": "Directly resurrects Dr. Arnim Zola's legacy, HYDRA, and Bucky Barnes—revealing Bucky survived his fall from the train."
+        },
+        {
+          "fromEntryId": "iron-man-2",
+          "connectionText": "Recontextualizes Howard Stark's founding role in S.H.I.E.L.D. and exposes that Howard and Maria Stark's 1991 deaths were a HYDRA assassination."
+        },
+        {
+          "fromEntryId": "the-avengers",
+          "connectionText": "Continues the tension around S.H.I.E.L.D.'s secrecy and brings back Nick Fury, Maria Hill, and Natasha Romanoff."
+        }
+      ],
+      "newConceptsIntroduced": [
+        {
+          "term": "Project Insight & Zola's Algorithm",
+          "explanation": "A predictive targeting network built to eliminate millions of potential HYDRA threats before they act—briefly name-dropping \"Stephen Strange\" among targets."
+        },
+        {
+          "term": "Sam Wilson / Falcon",
+          "explanation": "A former pararescue airman piloting an EXO-7 winged flight pack who becomes Steve's trusted ally."
+        },
+        {
+          "term": "The Winter Soldier",
+          "explanation": "HYDRA's decades-long brainwashed assassin, revealed to be Bucky Barnes with a cybernetic arm."
+        },
+        {
+          "term": "Collapse of S.H.I.E.L.D.",
+          "explanation": "With its files exposed publicly, S.H.I.E.L.D. ceases to operate as the world's central peacekeeping spy agency."
+        }
+      ],
+      "creditsBreakdown": [
+        {
+          "index": 1,
+          "timing": "mid-credits",
+          "label": "Mid-Credits Scene",
+          "summary": "Inside a Sokovian fortress, HYDRA leader Baron Wolfgang von Strucker and Dr. List walk past Loki's Scepter toward two enhanced test subjects—Pietro (moving at blazing speed) and Wanda (manipulating energy)—as Strucker proclaims, \"It's the age of miracles.\"",
+          "significance": "Reveals that a surviving HYDRA cell possesses Loki's Scepter and is already creating enhanced humans."
+        },
+        {
+          "index": 2,
+          "timing": "post-credits",
+          "label": "Post-Credits Scene",
+          "summary": "Wearing civilian clothes, Bucky Barnes quietly visits the Captain America exhibit at the Smithsonian, staring up at his own memorial panel as fragments of memory return.",
+          "significance": "Confirms Bucky is starting to remember who he truly is after breaking free from active HYDRA control."
+        }
+      ],
+      "openQuestionsAtThisPoint": [
+        "What will the world look like without S.H.I.E.L.D. holding global threats in check?",
+        "Who are Wanda and Pietro, and what else is Baron von Strucker doing with Loki's Scepter?",
+        "Where will Steve and Sam's search for Bucky lead—and will Tony Stark learn the truth about his parents' deaths?"
+      ]
+    }
+  },
+  {
+    "id": "guardians-of-the-galaxy",
+    "releaseIndex": 10,
+    "movieNumber": 10,
+    "tvSeason": null,
+    "title": "Guardians of the Galaxy",
+    "type": "movie",
+    "phase": 2,
+    "releaseDate": "2014-08-01",
+    "chronologicalPlacement": "Mid-2014",
+    "chronologicalOrder": 11,
+    "tier": "essential",
+    "runtimeOrEpisodes": "121 min",
+    "keyCast": [
+      { "actor": "Chris Pratt", "character": "Peter Quill / Star-Lord" },
+      { "actor": "Zoe Saldaña", "character": "Gamora" },
+      { "actor": "Dave Bautista", "character": "Drax" },
+      { "actor": "Bradley Cooper", "character": "Rocket (voice)" },
+      { "actor": "Vin Diesel", "character": "Groot (voice)" },
+      { "actor": "Lee Pace", "character": "Ronan the Accuser" },
+      { "actor": "Michael Rooker", "character": "Yondu Udonta" },
+      { "actor": "Karen Gillan", "character": "Nebula" },
+      { "actor": "Benicio del Toro", "character": "The Collector" },
+      { "actor": "Josh Brolin", "character": "Thanos" },
+      { "actor": "Djimon Hounsou", "character": "Korath" },
+      { "actor": "Glenn Close", "character": "Nova Prime" }
+    ],
+    "preWatchRefresher": [
+      "Remember the mid-credits scene of Thor: The Dark World (#8): The Collector was handed the Aether and teased six Infinity Stones.",
+      "Also remember Thanos from The Avengers (#6)'s mid-credits scene—this film finally pulls back the curtain on deep space."
+    ],
+    "creditsAlert": "1 Mid-Credits Scene, 1 Post-Credits Scene — Stay to the very end.",
+    "afterWatchDebrief": {
+      "headlineTakeaways": [
+        "Abducted from Earth in 1988 by Yondu's Ravagers, scavenger Peter Quill (Star-Lord) steals a metallic Orb on Morag and becomes hunted by Kree zealot Ronan the Accuser, who works alongside Thanos's adopted daughters Gamora and Nebula.",
+        "Thrown together in prison, Quill, Gamora, Rocket, Groot, and Drax bring the Orb to The Collector on Knowhere (the severed head of a dead Celestial), where he explains the six Infinity Stones and identifies the Orb as the purple Power Stone.",
+        "Betraying Thanos to claim the Power Stone himself, Ronan assaults Xandar; Groot sacrifices himself to shield his friends while Quill survives holding the raw stone by sharing its surge across the team to destroy Ronan.",
+        "With the Power Stone locked in Nova Corps custody on Xandar, Nova Prime reveals Quill is only half-human—his father belongs to an ancient, unknown species.",
+        "Rocket plants a salvaged twig that grows into Baby Groot as the team officially becomes the Guardians of the Galaxy."
+      ],
+      "callbacksToPrevious": [
+        {
+          "fromEntryId": "thor-dark-world",
+          "connectionText": "Brings back The Collector and expands his brief mention of six Infinity Stones into a full cosmic history."
+        },
+        {
+          "fromEntryId": "the-avengers",
+          "connectionText": "Gives Thanos (now voiced/performed by Josh Brolin) his first speaking role and ties him directly to Gamora, Nebula, and the hunt for the Stones."
+        }
+      ],
+      "newConceptsIntroduced": [
+        {
+          "term": "The Six Infinity Stones",
+          "explanation": "Six cosmic singularities forged at the dawn of creation—including the Power Stone (Orb), alongside the Aether (Reality Stone) previously handed to The Collector."
+        },
+        {
+          "term": "Celestials",
+          "explanation": "Ancient, colossal cosmic beings depicted wielding the Power Stone; Knowhere is built inside the severed skull of one."
+        },
+        {
+          "term": "Guardians of the Galaxy",
+          "explanation": "The unlikely cosmic crew of Star-Lord, Gamora, Drax, Rocket, and Groot."
+        },
+        {
+          "term": "Kree & Nova Corps",
+          "explanation": "Rival alien powers locked in a fragile peace treaty disrupted by Ronan the Accuser."
+        }
+      ],
+      "creditsBreakdown": [
+        {
+          "index": 1,
+          "timing": "mid-credits",
+          "label": "Mid-Credits Scene",
+          "summary": "A potted Baby Groot dances cheerfully to \"I Want You Back,\" instantly freezing like an ordinary houseplant whenever Drax glances over.",
+          "significance": "Confirms Groot survived in a tiny regrown form with a playful personality."
+        },
+        {
+          "index": 2,
+          "timing": "post-credits",
+          "label": "Post-Credits Scene",
+          "summary": "Amid the smoking ruins of his Knowhere museum, a battered Collector is licked by a spacesuit-wearing dog (Cosmo) while a talking duck in a suit (Howard the Duck) sips a drink and asks why he lets it lick him.",
+          "significance": "A surreal comic Easter egg showing the Collector survived the Orb explosion."
+        }
+      ],
+      "openQuestionsAtThisPoint": [
+        "Who is Peter Quill's mysterious non-human father?",
+        "Where did Nebula escape to after cutting off her hand and fleeing Xandar?",
+        "How will Thanos react now that Ronan failed to bring him the Power Stone?"
+      ]
+    }
+  },
+  {
+    "id": "avengers-age-of-ultron",
+    "releaseIndex": 11,
+    "movieNumber": 11,
+    "tvSeason": null,
+    "title": "Avengers: Age of Ultron",
+    "type": "movie",
+    "phase": 2,
+    "releaseDate": "2015-05-01",
+    "chronologicalPlacement": "Spring 2015",
+    "chronologicalOrder": 13,
+    "tier": "essential",
+    "runtimeOrEpisodes": "141 min",
+    "keyCast": [
+      { "actor": "Robert Downey Jr.", "character": "Tony Stark / Iron Man" },
+      { "actor": "Chris Evans", "character": "Steve Rogers / Captain America" },
+      { "actor": "Chris Hemsworth", "character": "Thor" },
+      { "actor": "Mark Ruffalo", "character": "Bruce Banner / Hulk" },
+      { "actor": "Scarlett Johansson", "character": "Natasha Romanoff / Black Widow" },
+      { "actor": "Jeremy Renner", "character": "Clint Barton / Hawkeye" },
+      { "actor": "James Spader", "character": "Ultron" },
+      { "actor": "Elizabeth Olsen", "character": "Wanda Maximoff" },
+      { "actor": "Aaron Taylor-Johnson", "character": "Pietro Maximoff" },
+      { "actor": "Paul Bettany", "character": "Vision" },
+      { "actor": "Don Cheadle", "character": "James Rhodes / War Machine" },
+      { "actor": "Anthony Mackie", "character": "Sam Wilson / Falcon" },
+      { "actor": "Samuel L. Jackson", "character": "Nick Fury" },
+      { "actor": "Andy Serkis", "character": "Ulysses Klaue" },
+      { "actor": "Claudia Kim", "character": "Dr. Helen Cho" }
+    ],
+    "preWatchRefresher": [
+      "Recall Captain America: The Winter Soldier (#9)'s mid-credits scene: HYDRA leader Baron von Strucker holds Loki's Scepter and is experimenting on twins Wanda and Pietro in Sokovia.",
+      "From Iron Man 3 (#7), remember Tony Stark's deep fear of another alien invasion, and from Guardians (#10), remember the six Infinity Stones.",
+      "Stay for one mid-credits scene—there is no scene after the final credits."
+    ],
+    "creditsAlert": "1 Mid-Credits Scene — No post-credits scene.",
+    "afterWatchDebrief": {
+      "headlineTakeaways": [
+        "Raiding Strucker's Sokovian HYDRA base for Loki's Scepter, the Avengers face twins Pietro and Wanda Maximoff; Wanda's vision of dead Avengers triggers Tony and Bruce Banner to secretly build Ultron, a global defense AI derived from the Scepter's gem.",
+        "Ultron instantly turns rogue, consumes J.A.R.V.I.S., buys Vibranium from black-market dealer Ulysses Klaue (who mentions Wakanda), and plans humanity's extinction; Wanda's mind tricks provoke a devastating Hulk rampage stopped by Tony's Hulkbuster armor.",
+        "In the Water of Sight, Thor confirms four Infinity Stones are active—including the yellow Mind Stone inside Loki's Scepter (and realizes the Tesseract is the Space Stone).",
+        "When Ultron prints a Vibranium synthetic body to hold his mind, Wanda and Pietro defect; Tony uploads surviving J.A.R.V.I.S. and Thor channels lightning to birth Vision, who calmly proves worthy to lift Mjolnir.",
+        "In the Battle of Sokovia, Ultron lifts the capital skyward; Nick Fury evacuates civilians on a Helicarrier, Pietro dies saving Hawkeye, the city is destroyed, Hulk vanishes into exile aboard a Quinjet, Thor leaves to investigate the Stones, and Steve and Natasha train a new Avengers roster (War Machine, Falcon, Vision, Wanda)."
+      ],
+      "callbacksToPrevious": [
+        {
+          "fromEntryId": "captain-america-winter-soldier",
+          "connectionText": "Resolves the mid-credits teaser by sending the Avengers straight into Baron von Strucker's Sokovian base to recover Loki's Scepter."
+        },
+        {
+          "fromEntryId": "the-avengers",
+          "connectionText": "Reveals the true nature of the gem inside Loki's Scepter and fulfills Tony's lingering nightmare of cosmic invasion."
+        },
+        {
+          "fromEntryId": "iron-man-3",
+          "connectionText": "Shows Tony back in armor with a new \"Iron Legion\" drone concept driven by his post-New York paranoia."
+        },
+        {
+          "fromEntryId": "guardians-of-the-galaxy",
+          "connectionText": "Connects Thor's vision directly to the wider cosmic pattern of the six Infinity Stones."
+        }
+      ],
+      "newConceptsIntroduced": [
+        {
+          "term": "Mind Stone & Space Stone",
+          "explanation": "Thor's vision identifies the gem inside Loki's Scepter as the yellow Mind Stone, and the Tesseract as the blue Space Stone—marking four known Infinity Stones."
+        },
+        {
+          "term": "Vision",
+          "explanation": "A Vibranium synthezoid powered by the Mind Stone and infused with J.A.R.V.I.S., capable of lifting Mjolnir."
+        },
+        {
+          "term": "Wakanda",
+          "explanation": "An elusive nation named by arms dealer Ulysses Klaue as the true source of Vibranium."
+        },
+        {
+          "term": "Infinity Gauntlet",
+          "explanation": "A golden glove retrieved by Thanos in the mid-credits scene."
+        }
+      ],
+      "creditsBreakdown": [
+        {
+          "index": 1,
+          "timing": "mid-credits",
+          "label": "Mid-Credits Scene",
+          "summary": "A vault opens and Thanos slips his left hand into an empty golden gauntlet, saying simply: \"Fine. I'll do it myself.\"",
+          "significance": "Marks Thanos stepping out of the shadows to personally pursue the Infinity Stones."
+        }
+      ],
+      "openQuestionsAtThisPoint": [
+        "Where did the Hulk go after launching away in the stealth Quinjet?",
+        "How will global governments respond to the destruction of Sokovia?",
+        "What is the true nature of Wakanda, and how soon will Thanos begin hunting the Stones?"
+      ]
+    }
+  },
+  {
+    "id": "ant-man",
+    "releaseIndex": 12,
+    "movieNumber": 12,
+    "tvSeason": null,
+    "title": "Ant-Man",
+    "type": "movie",
+    "phase": 2,
+    "releaseDate": "2015-07-17",
+    "chronologicalPlacement": "Summer 2015",
+    "chronologicalOrder": 14,
+    "tier": "bridge",
+    "runtimeOrEpisodes": "117 min",
+    "keyCast": [
+      { "actor": "Paul Rudd", "character": "Scott Lang / Ant-Man" },
+      { "actor": "Michael Douglas", "character": "Dr. Hank Pym" },
+      { "actor": "Evangeline Lilly", "character": "Hope van Dyne" },
+      { "actor": "Corey Stoll", "character": "Darren Cross / Yellowjacket" },
+      { "actor": "Michael Peña", "character": "Luis" },
+      { "actor": "Abby Ryder Fortson", "character": "Cassie Lang" },
+      { "actor": "Anthony Mackie", "character": "Sam Wilson / Falcon (cameo)" },
+      { "actor": "John Slattery", "character": "Howard Stark" },
+      { "actor": "Hayley Atwell", "character": "Peggy Carter" },
+      { "actor": "Chris Evans", "character": "Steve Rogers (post-credits)" },
+      { "actor": "Sebastian Stan", "character": "Bucky Barnes (post-credits)" }
+    ],
+    "preWatchRefresher": [
+      "Remember Howard Stark and Peggy Carter from Captain America: The First Avenger (#5)—this film opens with a glimpse of their S.H.I.E.L.D. years in 1989.",
+      "Recall Sam Wilson (Falcon) is now part of the new Avengers roster established at the end of Age of Ultron (#11).",
+      "Stay for both a mid-credits scene and a post-credits scene."
+    ],
+    "creditsAlert": "1 Mid-Credits Scene, 1 Post-Credits Scene — Stay to the very end.",
+    "afterWatchDebrief": {
+      "headlineTakeaways": [
+        "In 1989, scientist Hank Pym resigns from S.H.I.E.L.D. after catching Howard Stark and Mitchell Carson trying to copy his shrinking Pym Particles.",
+        "In 2015, Hank and his estranged daughter Hope van Dyne recruit ex-con engineer Scott Lang to wear the Ant-Man suit and steal the weaponized Yellowjacket tech before Hank's protégé Darren Cross sells it to HYDRA and Ten Rings buyers.",
+        "Hank reveals Hope's mother Janet van Dyne (the original Wasp) vanished in 1987 inside the subatomic Quantum Realm—a place where time and space become irrelevant.",
+        "On a supply heist at the new Avengers Compound, Scott clashes briefly with Falcon, impressing Sam enough to put him on the Avengers' radar.",
+        "While Mitchell Carson flees with a vial of Cross's particles, Scott shrinks subatomic to defeat Yellowjacket and manages to return from the Quantum Realm alive, proving escape is possible."
+      ],
+      "callbacksToPrevious": [
+        {
+          "fromEntryId": "captain-america-first-avenger",
+          "connectionText": "Features older versions of Howard Stark and Peggy Carter during their 1989 S.H.I.E.L.D. leadership."
+        },
+        {
+          "fromEntryId": "captain-america-winter-soldier",
+          "connectionText": "Reinforces HYDRA's quiet survival via Mitchell Carson and leaves Steve and Sam still chasing Bucky."
+        },
+        {
+          "fromEntryId": "avengers-age-of-ultron",
+          "connectionText": "Visits the newly built Upstate New York Avengers Compound guarded by Falcon."
+        }
+      ],
+      "newConceptsIntroduced": [
+        {
+          "term": "Pym Particles",
+          "explanation": "A subatomic formula invented by Hank Pym that changes the distance between atoms, shrinking or enlarging objects and people."
+        },
+        {
+          "term": "Quantum Realm",
+          "explanation": "A microscopic dimension beneath subatomic reality where concepts of time and space break down."
+        }
+      ],
+      "creditsBreakdown": [
+        {
+          "index": 1,
+          "timing": "mid-credits",
+          "label": "Mid-Credits Scene",
+          "summary": "Hank Pym unveils a sleek prototype Wasp suit he and Janet worked on years ago and offers it to Hope van Dyne, who smiles: \"It's about damn time.\"",
+          "significance": "Marks Hope van Dyne preparing to step into her mother's heroic mantle."
+        },
+        {
+          "index": 2,
+          "timing": "post-credits",
+          "label": "Post-Credits Scene",
+          "summary": "In a garage, Steve Rogers and Sam Wilson stand over Bucky Barnes with his metal arm locked in a vice. Steve warns they can't call Tony because of \"the Accords,\" and Sam replies, \"I know a guy.\"",
+          "significance": "Shows Steve and Sam have finally found Bucky—and hints at friction over new rules restricting the Avengers."
+        }
+      ],
+      "openQuestionsAtThisPoint": [
+        "If Scott Lang survived and escaped the Quantum Realm, could Janet van Dyne still be alive down there?",
+        "What are \"the Accords\" Steve mentioned, and why can't he call Tony Stark for help with Bucky?",
+        "Where did Mitchell Carson take the stolen vial of Yellowjacket particles?"
+      ]
+    }
+  }
+]

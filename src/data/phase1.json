@@ -1,0 +1,506 @@
+[
+  {
+    "id": "iron-man",
+    "releaseIndex": 1,
+    "movieNumber": 1,
+    "tvSeason": null,
+    "title": "Iron Man",
+    "type": "movie",
+    "phase": 1,
+    "releaseDate": "2008-05-02",
+    "chronologicalPlacement": "2008",
+    "chronologicalOrder": 3,
+    "tier": "essential",
+    "runtimeOrEpisodes": "126 min",
+    "keyCast": [
+      { "actor": "Robert Downey Jr.", "character": "Tony Stark / Iron Man" },
+      { "actor": "Gwyneth Paltrow", "character": "Virginia \"Pepper\" Potts" },
+      { "actor": "Terrence Howard", "character": "Lt. Col. James \"Rhodey\" Rhodes" },
+      { "actor": "Jeff Bridges", "character": "Obadiah Stane / Iron Monger" },
+      { "actor": "Clark Gregg", "character": "Agent Phil Coulson" },
+      { "actor": "Paul Bettany", "character": "J.A.R.V.I.S. (voice)" },
+      { "actor": "Jon Favreau", "character": "Harold \"Happy\" Hogan" },
+      { "actor": "Shaun Toub", "character": "Ho Yinsen" },
+      { "actor": "Samuel L. Jackson", "character": "Nick Fury" }
+    ],
+    "preWatchRefresher": [
+      "This is the very first film in the Marvel Cinematic Universe—no prior viewing is required.",
+      "Keep an eye out for subtle details about Stark Industries, Tony's father Howard Stark, and a persistent government agent asking for a debrief.",
+      "Stay all the way through the end of the scrolling credits for a brief bonus scene."
+    ],
+    "creditsAlert": "1 Post-Credits Scene — Stay to the very end.",
+    "afterWatchDebrief": {
+      "headlineTakeaways": [
+        "Billionaire weapons designer Tony Stark is ambushed in Afghanistan by the Ten Rings cell using his own Stark Industries missiles, leaving shrapnel near his heart.",
+        "With captive surgeon Ho Yinsen (who sacrifices himself for the escape), Tony builds a miniaturized Arc Reactor and the crude Mark I armor to break free.",
+        "Returning home, Tony shuts down Stark Industries' weapons division, refines the Mark II and Mark III suits with his AI J.A.R.V.I.S., and flies back to Afghanistan to destroy stolen weapons.",
+        "Tony uncovers that his longtime mentor Obadiah Stane orchestrated the abduction and dealt weapons to the Ten Rings; Tony and Pepper Potts defeat Stane's massive Iron Monger suit by overloading the full-scale Arc Reactor.",
+        "Defying a covert agency cover story at his press conference, Tony publicly declares, \"I am Iron Man,\" abandoning secret identities from day one."
+      ],
+      "callbacksToPrevious": [],
+      "newConceptsIntroduced": [
+        {
+          "term": "Arc Reactor",
+          "explanation": "A clean, high-output energy generator originally built at industrial scale by Howard Stark and miniaturized by Tony to power both his chest electromagnet and his armored suits."
+        },
+        {
+          "term": "S.H.I.E.L.D.",
+          "explanation": "Strategic Homeland Intervention, Enforcement and Logistics Division—a shadowy government agency represented by Agent Phil Coulson and led by Director Nick Fury."
+        },
+        {
+          "term": "Ten Rings",
+          "explanation": "A militant cell operating in Afghanistan that captured Tony Stark using Stark Industries weapons obtained through Obadiah Stane."
+        },
+        {
+          "term": "J.A.R.V.I.S.",
+          "explanation": "Just A Rather Very Intelligent System—Tony Stark's home and armor artificial intelligence."
+        },
+        {
+          "term": "Avenger Initiative",
+          "explanation": "A mysterious project referenced by Nick Fury hinting at a larger world of extraordinary individuals beyond Tony Stark."
+        }
+      ],
+      "creditsBreakdown": [
+        {
+          "index": 1,
+          "timing": "post-credits",
+          "label": "Post-Credits Scene",
+          "summary": "Tony returns to his dark Malibu mansion to find Nick Fury, Director of S.H.I.E.L.D., waiting by the window. Fury tells Tony he isn't the only hero in the world, says he has \"become part of a bigger universe; you just don't know it yet,\" and mentions the \"Avenger Initiative.\"",
+          "significance": "Confirms that Tony Stark does not operate alone and introduces Nick Fury and the existence of other enhanced individuals."
+        }
+      ],
+      "openQuestionsAtThisPoint": [
+        "Who else exists in the \"bigger universe\" Nick Fury mentioned, and what exactly is the Avenger Initiative?",
+        "How far does the Ten Rings organization extend beyond the cell Tony fought in Afghanistan?",
+        "What role will the U.S. government and S.H.I.E.L.D. take now that Tony Stark has publicly announced he is Iron Man?"
+      ]
+    }
+  },
+  {
+    "id": "incredible-hulk",
+    "releaseIndex": 2,
+    "movieNumber": 2,
+    "tvSeason": null,
+    "title": "The Incredible Hulk",
+    "type": "movie",
+    "phase": 1,
+    "releaseDate": "2008-06-13",
+    "chronologicalPlacement": "Spring 2010",
+    "chronologicalOrder": 5,
+    "tier": "supplementary",
+    "runtimeOrEpisodes": "112 min",
+    "keyCast": [
+      { "actor": "Edward Norton", "character": "Dr. Bruce Banner / Hulk" },
+      { "actor": "Liv Tyler", "character": "Dr. Betty Ross" },
+      { "actor": "Tim Roth", "character": "Emil Blonsky / Abomination" },
+      { "actor": "William Hurt", "character": "Gen. Thaddeus \"Thunderbolt\" Ross" },
+      { "actor": "Tim Blake Nelson", "character": "Dr. Samuel Sterns" },
+      { "actor": "Robert Downey Jr.", "character": "Tony Stark (cameo)" }
+    ],
+    "preWatchRefresher": [
+      "Recall from Iron Man (#1) that Stark Industries is a major defense contractor whose legacy lingers across the U.S. military.",
+      "Also remember Nick Fury's hint that Tony Stark is not the only extraordinary figure out there.",
+      "Pay close attention to the opening credits montage—it packs quick military and agency file flashes—and note there are no scenes after the closing credits."
+    ],
+    "creditsAlert": "Opening Credits Montage (story context) + Final Scene plays before credits — No post-credits scene.",
+    "afterWatchDebrief": {
+      "headlineTakeaways": [
+        "Scientist Bruce Banner attempted to recreate a World War II Super Soldier program using gamma radiation under Gen. Thaddeus Ross; the accident turned him into the rage-triggered Hulk and drove him into hiding for five years.",
+        "Hiding in Brazil, Banner secretly collaborates online with biologist Dr. Samuel Sterns (\"Mr. Blue\") to find a cure, until a drop of gamma-tainted blood contaminates a soda bottle and draws Ross's strike team.",
+        "Veteran soldier Emil Blonsky takes a military replica of the Super Soldier Serum to match the Hulk, then forces Sterns to inject him with Banner's synthesized gamma blood—mutating Blonsky into the monstrous Abomination.",
+        "During the lab chaos, Banner's gamma blood drips into an open wound on Samuel Sterns's forehead, causing his cranium to visibly swell and mutate.",
+        "Banner defeats Abomination in Harlem, spares him at Betty Ross's plea, and retreats to exile in British Columbia, where he begins learning to trigger the transformation intentionally."
+      ],
+      "callbacksToPrevious": [
+        {
+          "fromEntryId": "iron-man",
+          "connectionText": "Stark Industries sonic cannons are deployed by Gen. Ross at Culver University, and Tony Stark appears in the final bar scene referencing \"putting a team together.\""
+        }
+      ],
+      "newConceptsIntroduced": [
+        {
+          "term": "Super Soldier Program",
+          "explanation": "A classified World War II-era project referenced in military files (noting a \"Dr. Reinstein\") whose serum Gen. Ross sought to recreate using gamma radiation."
+        },
+        {
+          "term": "Gamma Radiation Mutation",
+          "explanation": "Volatile biological exposure that transforms Bruce Banner into the Hulk when his heart rate spikes, and turns serum-enhanced Emil Blonsky into Abomination."
+        },
+        {
+          "term": "Culver University Incident",
+          "explanation": "A public campus battle between the Hulk and Gen. Ross's forces that brings the creature into open view."
+        }
+      ],
+      "creditsBreakdown": [
+        {
+          "index": 1,
+          "timing": "opening",
+          "label": "Opening Credits Montage",
+          "summary": "Summarizes Banner's failed gamma experiment, his first transformation, Betty's injury, and Ross's manhunt. Flashed military dossiers mention Dr. Reinstein, Stark Industries sonic hardware, and Nick Fury monitoring the case.",
+          "significance": "Establishes Banner's origin and subtly links his military case to the same covert agency seen at the end of Iron Man."
+        },
+        {
+          "index": 2,
+          "timing": "pre-credits",
+          "label": "Final Scene (Before Credits)",
+          "summary": "In a bar, Tony Stark approaches a drinking Gen. Ross and remarks that they are \"putting a team together.\" Ross asks who \"we\" is, and Tony simply smiles before the credits roll.",
+          "significance": "Connects Banner's military conflict directly to the team-building effort teased by Nick Fury in Iron Man."
+        }
+      ],
+      "openQuestionsAtThisPoint": [
+        "What happened to Dr. Samuel Sterns after his head began mutating from Banner's gamma blood?",
+        "Will Gen. Ross keep Emil Blonsky contained, or cooperate with Tony Stark's mention of a team?",
+        "Can Bruce Banner truly control the Hulk while living in isolation?"
+      ]
+    }
+  },
+  {
+    "id": "iron-man-2",
+    "releaseIndex": 3,
+    "movieNumber": 3,
+    "tvSeason": null,
+    "title": "Iron Man 2",
+    "type": "movie",
+    "phase": 1,
+    "releaseDate": "2010-05-07",
+    "chronologicalPlacement": "Spring 2010",
+    "chronologicalOrder": 4,
+    "tier": "supplementary",
+    "runtimeOrEpisodes": "124 min",
+    "keyCast": [
+      { "actor": "Robert Downey Jr.", "character": "Tony Stark / Iron Man" },
+      { "actor": "Gwyneth Paltrow", "character": "Pepper Potts" },
+      { "actor": "Don Cheadle", "character": "Lt. Col. James \"Rhodey\" Rhodes / War Machine" },
+      { "actor": "Scarlett Johansson", "character": "Natasha Romanoff / Black Widow" },
+      { "actor": "Mickey Rourke", "character": "Ivan Vanko / Whiplash" },
+      { "actor": "Sam Rockwell", "character": "Justin Hammer" },
+      { "actor": "Samuel L. Jackson", "character": "Nick Fury" },
+      { "actor": "Clark Gregg", "character": "Agent Phil Coulson" },
+      { "actor": "John Slattery", "character": "Howard Stark" }
+    ],
+    "preWatchRefresher": [
+      "Remember Tony Stark ended Iron Man (#1) by publicly declaring his identity, putting Stark Industries under scrutiny.",
+      "Nick Fury and Agent Coulson of S.H.I.E.L.D. are already aware of Tony and spoke of an \"Avenger Initiative.\"",
+      "In The Incredible Hulk (#2), a Culver University clash involving a massive green creature made military headlines."
+    ],
+    "creditsAlert": "1 Post-Credits Scene — Stay to the very end.",
+    "afterWatchDebrief": {
+      "headlineTakeaways": [
+        "Six months after going public, Tony faces Senate pressure to hand over his armor while secretly dying from palladium poisoning caused by his chest Arc Reactor; he names Pepper Potts CEO of Stark Industries.",
+        "Russian physicist Ivan Vanko (whose father Anton co-designed the Arc Reactor with Howard Stark) builds energized whips and attacks Tony in Monaco, then partners with rival contractor Justin Hammer to build unmanned armored drones.",
+        "Nick Fury reveals that Tony's new assistant \"Natalie Rushman\" is actually undercover S.H.I.E.L.D. operative Natasha Romanoff (Black Widow) and discloses that Howard Stark was a founding member of S.H.I.E.L.D.",
+        "After a reckless birthday incident, Rhodey confiscates the Mark II armor, which Hammer equips with heavy weapons to create War Machine; together, Iron Man and War Machine defeat Vanko's hijacked drones at the Stark Expo.",
+        "Decoding a hidden blueprint inside the 1974 Stark Expo diorama, Tony synthesizes a non-toxic replacement element that cures his poisoning, while Fury brings him on solely as a consultant to the Avenger Initiative."
+      ],
+      "callbacksToPrevious": [
+        {
+          "fromEntryId": "iron-man",
+          "connectionText": "Follows directly from Tony's \"I am Iron Man\" confession and Nick Fury's post-credits pitch; expands Howard Stark's legacy."
+        },
+        {
+          "fromEntryId": "incredible-hulk",
+          "connectionText": "A S.H.I.E.L.D. briefing screen behind Fury replays live news footage of the Culver University battle."
+        }
+      ],
+      "newConceptsIntroduced": [
+        {
+          "term": "War Machine",
+          "explanation": "Heavily armed U.S. Air Force armor piloted by Lt. Col. James Rhodes, adapted from Tony's Mark II suit."
+        },
+        {
+          "term": "Black Widow (Natasha Romanoff)",
+          "explanation": "An elite covert S.H.I.E.L.D. agent skilled in espionage and hand-to-hand combat."
+        },
+        {
+          "term": "Howard Stark's Notebook",
+          "explanation": "Old S.H.I.E.L.D. files containing diagrams of a glowing cube-like artifact alongside Howard's designs for a clean new element."
+        }
+      ],
+      "creditsBreakdown": [
+        {
+          "index": 1,
+          "timing": "post-credits",
+          "label": "Post-Credits Scene",
+          "summary": "After leaving Tony's mansion earlier for an urgent assignment, Agent Coulson drives through the New Mexico desert to a guarded impact crater. He calls Fury and says, \"Sir, we found it,\" as the camera reveals a massive engraved hammer resting in the dirt.",
+          "significance": "Introduces a strange, seemingly mythological artifact on Earth that lies far outside Stark's science and technology."
+        }
+      ],
+      "openQuestionsAtThisPoint": [
+        "What is the strange hammer Agent Coulson found in the New Mexico desert?",
+        "What was the glowing cube sketched inside Howard Stark's old notebooks?",
+        "Will Tony Stark ever move past \"consultant\" status with the Avenger Initiative, and what are the other pins on Fury's world map?"
+      ]
+    }
+  },
+  {
+    "id": "thor",
+    "releaseIndex": 4,
+    "movieNumber": 4,
+    "tvSeason": null,
+    "title": "Thor",
+    "type": "movie",
+    "phase": 1,
+    "releaseDate": "2011-05-06",
+    "chronologicalPlacement": "Spring 2010",
+    "chronologicalOrder": 6,
+    "tier": "essential",
+    "runtimeOrEpisodes": "115 min",
+    "keyCast": [
+      { "actor": "Chris Hemsworth", "character": "Thor Odinson" },
+      { "actor": "Tom Hiddleston", "character": "Loki" },
+      { "actor": "Natalie Portman", "character": "Jane Foster" },
+      { "actor": "Anthony Hopkins", "character": "Odin" },
+      { "actor": "Stellan Skarsgård", "character": "Dr. Erik Selvig" },
+      { "actor": "Kat Dennings", "character": "Darcy Lewis" },
+      { "actor": "Idris Elba", "character": "Heimdall" },
+      { "actor": "Clark Gregg", "character": "Agent Phil Coulson" },
+      { "actor": "Jeremy Renner", "character": "Clint Barton / Hawkeye (cameo)" },
+      { "actor": "Rene Russo", "character": "Frigga" },
+      { "actor": "Jaimie Alexander", "character": "Lady Sif" },
+      { "actor": "Samuel L. Jackson", "character": "Nick Fury" }
+    ],
+    "preWatchRefresher": [
+      "Remember the post-credits scene of Iron Man 2 (#3): Agent Coulson was pulled off Tony Stark's case to investigate a mysterious hammer found in a New Mexico crater.",
+      "So far, this universe has been grounded in human tech and gamma science—prepare for a dramatic expansion in scale."
+    ],
+    "creditsAlert": "1 Post-Credits Scene — Stay to the very end.",
+    "afterWatchDebrief": {
+      "headlineTakeaways": [
+        "Introduces Asgard, an advanced civilization regarded as Norse gods on Earth (Midgard), connected to the Nine Realms via the Bifrost wormhole bridge guarded by Heimdall.",
+        "After Thor arrogantly reignites a conflict with the Frost Giants of Jotunheim, King Odin strips his power, exiles him to Earth, and enchants his hammer Mjolnir so only the worthy may wield it.",
+        "Befriending astrophysicist Jane Foster, Erik Selvig, and Darcy Lewis in New Mexico, Thor discovers he cannot lift Mjolnir while S.H.I.E.L.D. (including Agent Coulson and sharp-eyed archer Clint Barton) locks down the crater.",
+        "On Asgard, Loki learns he is the abandoned son of Frost Giant king Laufey, seizes the throne while Odin enters the Odinsleep, and sends the armored Destroyer to Earth—prompting Thor to sacrifice himself, prove worthy, and reclaim Mjolnir.",
+        "Returning to Asgard, Thor shatters the Rainbow Bridge to stop Loki from wiping out Jotunheim, stranding himself from Jane; Loki refuses Thor's hand and falls into the cosmic abyss."
+      ],
+      "callbacksToPrevious": [
+        {
+          "fromEntryId": "iron-man-2",
+          "connectionText": "Resolves Coulson's abrupt departure from Tony Stark's mansion and explains the mysterious hammer in the New Mexico desert crater."
+        }
+      ],
+      "newConceptsIntroduced": [
+        {
+          "term": "Asgard & The Nine Realms",
+          "explanation": "Extraterrestrial realms linked by the Bifrost bridge where advanced energy science appears to humans as magic and myth."
+        },
+        {
+          "term": "Mjolnir",
+          "explanation": "Thor's enchanted hammer, bound by Odin's spell: \"Whosoever holds this hammer, if he be worthy, shall possess the power of Thor.\""
+        },
+        {
+          "term": "The Tesseract",
+          "explanation": "A glowing blue energy cube kept in S.H.I.E.L.D. custody, shown to Dr. Erik Selvig in the post-credits scene."
+        },
+        {
+          "term": "Clint Barton (Hawkeye)",
+          "explanation": "A cool-headed S.H.I.E.L.D. bowman assigned to overwatch during Thor's infiltration of the crater base."
+        }
+      ],
+      "creditsBreakdown": [
+        {
+          "index": 1,
+          "timing": "post-credits",
+          "label": "Post-Credits Scene",
+          "summary": "Nick Fury brings Dr. Erik Selvig into an underground S.H.I.E.L.D. facility and opens a briefcase containing the glowing blue Tesseract. Reflected in a mirror, an invisible Loki whispers, \"Well, I guess that's worth a look,\" and Selvig repeats the line verbatim.",
+          "significance": "Reveals that Loki survived his fall into deep space, can influence human minds from afar, and has fixed his sights on S.H.I.E.L.D.'s glowing blue cube."
+        }
+      ],
+      "openQuestionsAtThisPoint": [
+        "How did Loki survive his fall from the Bifrost, and how is he influencing Dr. Selvig?",
+        "What is the glowing blue cube S.H.I.E.L.D. is keeping locked underground?",
+        "With the Bifrost destroyed, how will Thor ever return to Earth or see Jane Foster again?"
+      ]
+    }
+  },
+  {
+    "id": "captain-america-first-avenger",
+    "releaseIndex": 5,
+    "movieNumber": 5,
+    "tvSeason": null,
+    "title": "Captain America: The First Avenger",
+    "type": "movie",
+    "phase": 1,
+    "releaseDate": "2011-07-22",
+    "chronologicalPlacement": "1942–1945 (framing in 2011)",
+    "chronologicalOrder": 1,
+    "tier": "essential",
+    "runtimeOrEpisodes": "124 min",
+    "keyCast": [
+      { "actor": "Chris Evans", "character": "Steve Rogers / Captain America" },
+      { "actor": "Hayley Atwell", "character": "Agent Peggy Carter" },
+      { "actor": "Sebastian Stan", "character": "Sgt. James Buchanan \"Bucky\" Barnes" },
+      { "actor": "Hugo Weaving", "character": "Johann Schmidt / Red Skull" },
+      { "actor": "Dominic Cooper", "character": "Howard Stark" },
+      { "actor": "Stanley Tucci", "character": "Dr. Abraham Erskine" },
+      { "actor": "Tommy Lee Jones", "character": "Col. Chester Phillips" },
+      { "actor": "Toby Jones", "character": "Dr. Arnim Zola" },
+      { "actor": "Samuel L. Jackson", "character": "Nick Fury" }
+    ],
+    "preWatchRefresher": [
+      "Remember that Iron Man 2 (#3) revealed Tony's father, Howard Stark, had a long history in defense and helped found S.H.I.E.L.D.",
+      "In The Incredible Hulk (#2), files referenced a lost World War II Super Soldier project tied to a \"Dr. Reinstein.\"",
+      "In Thor (#4), a glowing blue cube called the Tesseract appeared in S.H.I.E.L.D.'s underground vault—now step back to World War II."
+    ],
+    "creditsAlert": "1 Post-Credits Scene (with theatrical teaser) — Stay to the very end.",
+    "afterWatchDebrief": {
+      "headlineTakeaways": [
+        "In 1942, Johann Schmidt (Red Skull), leader of the rogue deep-science division HYDRA, steals the glowing Tesseract from Norway and uses scientist Arnim Zola to weaponize its energy.",
+        "German defector Dr. Abraham Erskine selects moral Brooklyn underdog Steve Rogers for Project Rebirth; aided by young Howard Stark, the Super Soldier Serum transforms Steve into Captain America right before a HYDRA spy kills Erskine and destroys the formula.",
+        "Armed with a Vibranium shield crafted by Howard Stark and supported by Peggy Carter, Steve leads the Howling Commandos against HYDRA; during a train ambush to capture Zola, his best friend Bucky Barnes falls into a freezing gorge and is presumed dead.",
+        "Aboard Schmidt's bomber headed for New York, Schmidt grabs the bare Tesseract, which opens a blinding cosmic beam and seemingly vaporizes him; unable to land safely, Steve crashes the plane into the Arctic ice after a tearful farewell to Peggy.",
+        "Nearly 70 years later, search teams recover Steve from the ice—he wakes in modern-day Times Square, where Nick Fury informs him he missed nearly seven decades."
+      ],
+      "callbacksToPrevious": [
+        {
+          "fromEntryId": "incredible-hulk",
+          "connectionText": "Shows the original World War II Super Soldier Serum and Dr. Abraham Erskine (previously referenced as \"Dr. Reinstein\")."
+        },
+        {
+          "fromEntryId": "iron-man-2",
+          "connectionText": "Brings Howard Stark's youth and early obsession with the glowing blue cube to life."
+        },
+        {
+          "fromEntryId": "thor",
+          "connectionText": "Reveals the Tesseract's World War II history before it ended up in modern S.H.I.E.L.D. custody."
+        }
+      ],
+      "newConceptsIntroduced": [
+        {
+          "term": "Super Soldier Serum",
+          "explanation": "Dr. Erskine's formula that amplifies a person's physical and moral traits alike—making good great and bad worse."
+        },
+        {
+          "term": "HYDRA",
+          "explanation": "Johann Schmidt's Nazi deep-science division that broke away to pursue world domination using Tesseract-powered weaponry."
+        },
+        {
+          "term": "Vibranium",
+          "explanation": "An exceedingly rare, vibration-absorbing metal used by Howard Stark to forge Captain America's circular shield."
+        },
+        {
+          "term": "The Tesseract (Origins)",
+          "explanation": "Described by Red Skull as \"the jewel of Odin's treasure room,\" later recovered from the ocean floor by Howard Stark."
+        }
+      ],
+      "creditsBreakdown": [
+        {
+          "index": 1,
+          "timing": "post-credits",
+          "label": "Post-Credits Scene",
+          "summary": "In a dimly lit gym, Steve Rogers punches a heavy bag clean off its chain. Nick Fury approaches and asks if he wants to save the world again. This transitions into a fast-cut preview showing Steve alongside Iron Man, Thor, Black Widow, Hawkeye, and a newly cast Bruce Banner.",
+          "significance": "Confirms Steve Rogers is being recruited into S.H.I.E.L.D.'s team alongside the heroes introduced so far."
+        }
+      ],
+      "openQuestionsAtThisPoint": [
+        "Did the Tesseract actually kill Red Skull, or send him somewhere into deep space?",
+        "How will Steve Rogers—a man nearly 70 years out of time—adapt to the modern world and work alongside Tony Stark and Thor?",
+        "What threat will require Fury to finally assemble all of these heroes together?"
+      ]
+    }
+  },
+  {
+    "id": "the-avengers",
+    "releaseIndex": 6,
+    "movieNumber": 6,
+    "tvSeason": null,
+    "title": "The Avengers",
+    "type": "movie",
+    "phase": 1,
+    "releaseDate": "2012-05-04",
+    "chronologicalPlacement": "May 2012",
+    "chronologicalOrder": 7,
+    "tier": "essential",
+    "runtimeOrEpisodes": "143 min",
+    "keyCast": [
+      { "actor": "Robert Downey Jr.", "character": "Tony Stark / Iron Man" },
+      { "actor": "Chris Evans", "character": "Steve Rogers / Captain America" },
+      { "actor": "Chris Hemsworth", "character": "Thor" },
+      { "actor": "Mark Ruffalo", "character": "Dr. Bruce Banner / Hulk" },
+      { "actor": "Scarlett Johansson", "character": "Natasha Romanoff / Black Widow" },
+      { "actor": "Jeremy Renner", "character": "Clint Barton / Hawkeye" },
+      { "actor": "Tom Hiddleston", "character": "Loki" },
+      { "actor": "Samuel L. Jackson", "character": "Nick Fury" },
+      { "actor": "Clark Gregg", "character": "Agent Phil Coulson" },
+      { "actor": "Cobie Smulders", "character": "Agent Maria Hill" },
+      { "actor": "Stellan Skarsgård", "character": "Dr. Erik Selvig" },
+      { "actor": "Alexis Denisof", "character": "The Other" },
+      { "actor": "Damion Poitier", "character": "Thanos (cameo)" }
+    ],
+    "preWatchRefresher": [
+      "Recall all five Phase One heroes now in play: Tony Stark (consultant), Bruce Banner (in exile), Natasha Romanoff and Clint Barton (S.H.I.E.L.D. agents), Steve Rogers (just woken in the modern era), and Thor (stranded on Asgard).",
+      "From Thor (#4)'s post-credits scene, remember Loki survived his fall and was mentally influencing Dr. Erik Selvig around S.H.I.E.L.D.'s glowing blue cube, the Tesseract.",
+      "Stay for both a mid-credits scene and a post-credits scene after the very end."
+    ],
+    "creditsAlert": "1 Mid-Credits Scene, 1 Post-Credits Scene — Stay to the very end.",
+    "afterWatchDebrief": {
+      "headlineTakeaways": [
+        "Loki bargains with an alien emissary called The Other: in exchange for Earth's Tesseract, Loki receives a glowing blue Scepter and command of the alien Chitauri army.",
+        "Arriving at S.H.I.E.L.D.'s Project P.E.G.A.S.U.S. facility, Loki steals the Tesseract and uses the Scepter to brainwash Clint Barton and Dr. Erik Selvig, forcing Nick Fury to activate the Avengers Initiative.",
+        "Aboard S.H.I.E.L.D.'s flying Helicarrier, the volatile heroes clash—fuelled by the discovery that S.H.I.E.L.D. (under the World Security Council) was building Phase 2 weapons from the Tesseract—until Loki attacks and fatally stabs Agent Phil Coulson.",
+        "United by Coulson's loss, Iron Man, Captain America, Thor, Hulk, Black Widow, and Hawkeye defend Manhattan from the Chitauri invasion pouring through a Tesseract wormhole above Stark Tower; Tony intercepts a rogue nuclear missile and flies it through the portal to destroy the mothership.",
+        "In the aftermath, Thor returns to Asgard with Loki and the Tesseract, leaving Loki's Scepter in S.H.I.E.L.D. custody as the Avengers disperse and Stark Tower is prepared for a new chapter."
+      ],
+      "callbacksToPrevious": [
+        {
+          "fromEntryId": "thor",
+          "connectionText": "Picks up directly from Loki's survival and mind-control influence over Dr. Erik Selvig around the Tesseract."
+        },
+        {
+          "fromEntryId": "captain-america-first-avenger",
+          "connectionText": "Explains why S.H.I.E.L.D. weaponized the Tesseract and brings Steve Rogers into active modern leadership."
+        },
+        {
+          "fromEntryId": "incredible-hulk",
+          "connectionText": "Follows Bruce Banner's exile and growing ability to intentionally summon the Hulk (\"I'm always angry\")."
+        },
+        {
+          "fromEntryId": "iron-man-2",
+          "connectionText": "Teams Tony Stark back up with Natasha Romanoff and Nick Fury after Tony was initially brought on as a consultant."
+        }
+      ],
+      "newConceptsIntroduced": [
+        {
+          "term": "The Avengers",
+          "explanation": "Earth's six-hero strike team—Iron Man, Captain America, Thor, Hulk, Black Widow, and Hawkeye—forged during the Battle of New York."
+        },
+        {
+          "term": "Chitauri",
+          "explanation": "A cybernetic alien invasion force unleashed through a wormhole opened by the Tesseract."
+        },
+        {
+          "term": "Loki's Scepter",
+          "explanation": "A weapon housing a glowing blue gem capable of enslaving human minds and closing the Tesseract's portal."
+        },
+        {
+          "term": "World Security Council",
+          "explanation": "The shadowy governing body overseeing S.H.I.E.L.D. that authorized Phase 2 weaponry and fired a nuclear missile at Manhattan."
+        },
+        {
+          "term": "Thanos",
+          "explanation": "The imposing cosmic warlord revealed in the mid-credits scene as the master behind Loki's invasion."
+        }
+      ],
+      "creditsBreakdown": [
+        {
+          "index": 1,
+          "timing": "mid-credits",
+          "label": "Mid-Credits Scene",
+          "summary": "The Other kneels before his unseen master, warning that challenging humans is \"to court Death.\" A towering, purple-skinned alien rises and smiles menacingly: Thanos.",
+          "significance": "Reveals a far greater cosmic mastermind pulled the strings behind Loki's invasion of Earth."
+        },
+        {
+          "index": 2,
+          "timing": "post-credits",
+          "label": "Post-Credits Scene",
+          "summary": "All six exhausted Avengers sit silently eating at a battered Shawarma Palace restaurant while staff sweep debris around them. (Note: Included in U.S. theatrical releases and home media; absent from some earlier international theatrical prints.)",
+          "significance": "A lighthearted comedic button paying off Tony's remark during the battle."
+        }
+      ],
+      "openQuestionsAtThisPoint": [
+        "Who is Thanos, and how will he respond after Loki failed to deliver the Tesseract?",
+        "What happens to Loki's Scepter now that S.H.I.E.L.D. has taken it into custody?",
+        "How will the world—and Tony Stark personally—react to the revelation of hostile alien empires?"
+      ]
+    }
+  }
+]
